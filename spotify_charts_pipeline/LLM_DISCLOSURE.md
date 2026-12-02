@@ -68,5 +68,3 @@ The repository link was supplied with the request.
 | 6 | LLM | Wrote the new `DATA_DICTIONARY.md` and summarised the findings and open points. |
 | 7 | Author | Asked for this disclosure document. |
 | 8 | LLM | Wrote this file. |
-
-*This disclosure was itself drafted by the LLM from the conversation and should be reviewed by the author before it is committed.*
