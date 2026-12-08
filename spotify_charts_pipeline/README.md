@@ -1,5 +1,8 @@
 # Spotify Charts Pipeline
 
+The [Streamlit dashboard guide](dashboard/README.md) adds metric views, filters, CSV downloads, and snapshot publication.
+The dashboard uses port 8501 in the existing Compose stack.
+
 Data pipeline for the Kaggle dataset [Spotify Charts (Daily Updated)](https://www.kaggle.com/datasets/gonzalopezgil/spotify-charts-daily-updated).
 Airflow downloads the data and loads it into a raw Postgres database; dbt builds a star schema in a
 DuckDB warehouse that answers five business questions. Both layers are browsed with CloudBeaver
@@ -38,6 +41,12 @@ for dbt).
  │   int_*           all logic                  │
  │   mart_* / dim_*  star schema                │   gold (tables)
  └──────────────────────────────────────────────┘
+                │  DAG dbt_transform: publish_dashboard
+                ▼
+ data/dashboard/versions/ (validated Parquet snapshots)
+                │  read-only
+                ▼
+ Streamlit dashboard (http://localhost:8501)
 
  airflow-db (Postgres): Airflow's own metadata
  cloudbeaver: browser UI to look at both databases (http://localhost:8978)
@@ -65,7 +74,9 @@ spotify_charts_pipeline/
 ├── .env.example                # settings with defaults; copy to .env to change them
 ├── dags/
 │   ├── kaggle_to_raw.py        # DAG 1: Kaggle -> raw Postgres, quality checks
-│   └── dbt_transform.py        # DAG 2: dbt build (stg -> int -> mart) in DuckDB
+│   └── dbt_transform.py        # DAG 2: dbt build, then dashboard publication
+├── dashboard/                 # Streamlit app, tests, and validation evidence
+├── scripts/                   # Snapshot publisher and internal refresh service
 ├── sql/
 │   ├── create_raw_tables.sql   # raw schema, applied when raw-db is first created
 │   └── queries/                # the five business-question queries

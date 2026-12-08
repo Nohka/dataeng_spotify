@@ -1,0 +1,154 @@
+{
+  "checked_at_utc": "2026-12-08T09:45:10.466659+00:00",
+  "status": "passed",
+  "ingestion": {
+    "dag_id": "kaggle_to_raw",
+    "run_id": "dashboard_refresh__20261208T093051818189Z_41f0acd1",
+    "state": "success",
+    "start_date": "2026-12-08 09:30:58.761831+00:00",
+    "end_date": "2026-12-08 09:41:48.942929+00:00",
+    "conf": {
+      "start_date": "2026-01-01",
+      "dataset_version": "latest"
+    },
+    "tasks": [
+      {
+        "task_id": "check_raw_quality",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:41:14.907558+00:00",
+        "end_date": "2026-12-08 09:41:47.120925+00:00"
+      },
+      {
+        "task_id": "download_files",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:30:59.096583+00:00",
+        "end_date": "2026-12-08 09:38:43.839459+00:00"
+      },
+      {
+        "task_id": "load_artists",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:38:47.383610+00:00",
+        "end_date": "2026-12-08 09:38:48.057464+00:00"
+      },
+      {
+        "task_id": "load_charts_artists_daily",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:40:27.189505+00:00",
+        "end_date": "2026-12-08 09:41:13.824424+00:00"
+      },
+      {
+        "task_id": "load_charts_songs_daily",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:38:48.456568+00:00",
+        "end_date": "2026-12-08 09:40:26.281181+00:00"
+      },
+      {
+        "task_id": "load_songs",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:38:44.387780+00:00",
+        "end_date": "2026-12-08 09:38:46.111557+00:00"
+      },
+      {
+        "task_id": "trigger_dbt_transform",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:41:48.125821+00:00",
+        "end_date": "2026-12-08 09:41:48.495024+00:00"
+      }
+    ]
+  },
+  "transformation": {
+    "dag_id": "dbt_transform",
+    "run_id": "manual__2026-12-08T09:41:48.368371+00:00",
+    "state": "success",
+    "start_date": "2026-12-08 09:41:48.929403+00:00",
+    "end_date": "2026-12-08 09:45:04.559153+00:00",
+    "conf": {
+      "start_date": "2026-01-01",
+      "dataset_version": "183"
+    },
+    "tasks": [
+      {
+        "task_id": "dbt_build",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:41:49.165552+00:00",
+        "end_date": "2026-12-08 09:45:00.157059+00:00"
+      },
+      {
+        "task_id": "publish_dashboard",
+        "state": "success",
+        "try_number": 2,
+        "start_date": "2026-12-08 09:45:01.457783+00:00",
+        "end_date": "2026-12-08 09:45:04.423432+00:00"
+      }
+    ]
+  },
+  "resolved_dataset_version": "183",
+  "dag_import_errors": 0,
+  "dbt": {
+    "invocation_id": "8b1cafcc-001b-46f6-a153-792838637266",
+    "elapsed_time_seconds": 186.93362951278687,
+    "statuses": {
+      "success": 19,
+      "pass": 42
+    }
+  },
+  "snapshot": {
+    "format_version": 1,
+    "snapshot_id": "4a9842368c874fd09ab4cafa142db75a",
+    "published_at": "2026-12-08T09:45:04.344494+00:00",
+    "dbt_generated_at": "2026-12-08T09:44:59.017845Z",
+    "dbt_invocation_id": "8b1cafcc-001b-46f6-a153-792838637266",
+    "dag_run_id": "manual__2026-12-08T09:41:48.368371+00:00",
+    "dataset_version": "183",
+    "analysis_start_date": "2026-01-01",
+    "latest_chart_date": "2026-12-06",
+    "table_rows": {
+      "dim_artist": 74517,
+      "dim_country": 250,
+      "dim_song": 219464,
+      "mart_artist_country_weekly_presence": 749058,
+      "mart_song_chart_lifespan": 35054,
+      "mart_songs_weekly": 886248
+    },
+    "dbt_test_count": 42
+  },
+  "raw_tables": {
+    "songs": {
+      "rows": 219455
+    },
+    "artists": {
+      "rows": 74517
+    },
+    "charts_songs_daily": {
+      "rows": 4770483,
+      "first_date": "2026-01-01",
+      "last_date": "2026-12-06"
+    },
+    "charts_artists_daily": {
+      "rows": 4739686,
+      "first_date": "2026-01-01",
+      "last_date": "2026-12-06"
+    }
+  },
+  "service_health": {
+    "dashboard": {
+      "http_status": 200
+    },
+    "airflow": {
+      "http_status": 200,
+      "scheduler": "healthy",
+      "metadata_database": "healthy"
+    },
+    "cloudbeaver": {
+      "http_status": 200
+    }
+  }
+}

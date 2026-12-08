@@ -1,0 +1,22 @@
+# Keep only the evidence listed below.
+/*
+!/.gitignore
+!/README.md
+!/source-refresh-queries/
+!/source-refresh-run.json
+!/source-refresh-availability.json
+!/source-refresh-progress.log
+!/three-page-unit-tests.txt
+!/three-page-warehouse-parity.json
+!/three-page-layout-validation.json
+!/three-page-compose.json
+!/publication-freshness-validation.json
+!/filter-persistence-attempt-1.txt
+!/publication-freshness-initial-failure.log
+!/docker-cli-sandbox.txt
+!/three-page-market-overview-1280x720-popover-final.png
+!/three-page-discovery-and-reach-1280x720-popover-final.png
+!/three-page-labels-and-lifespan-1280x720-popover-final.png
+!/three-page-data-updates-final.png
+!/three-page-metric-guide-final.png
+!/three-page-mobile-heatmap.png

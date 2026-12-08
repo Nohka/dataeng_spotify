@@ -1,0 +1,2239 @@
+{
+  "record_type": "condensed_browser_validation",
+  "provenance": {
+    "source_commit": "17ed8d027a335d3b3d7059d3b8b2427ca46d417a",
+    "source_path": "spotify_charts_pipeline/dashboard/evidence/three-page-layout-validation.json",
+    "source_sha256": "76430916ae0c68758a29266b7cfbf0308688d0ae57d5b2fc51b86498f3207e05",
+    "summary_date": "2026-12-08",
+    "description": "This summary retains observations from several prior test passes. No new test run occurred.",
+    "omitted": "Repeated card text, axis-label bounds, archived screenshot paths, and intermediate file references."
+  },
+  "checked_at": "2026-12-08T11:26:12.801Z",
+  "source_update_clicked": false,
+  "page_errors": [],
+  "console_errors": [],
+  "checks": {
+    "three_main_tabs": true,
+    "estonian_flag_visible": true,
+    "flag_and_text_share_toggle_label": true,
+    "repository_links": true,
+    "five_visible_analysis_cards": true,
+    "paired_cards_side_by_side": true,
+    "no_analysis_selector": true,
+    "hero_grouped_with_song_chart": true,
+    "scale_beside_trend": true,
+    "two_linear_scale_options": true,
+    "zero_scale_includes_zero": true,
+    "scoped_zero_scale_includes_zero": true,
+    "scope_persists": true,
+    "scoped_header_title": true,
+    "scoped_card_titles": true,
+    "label_months_valid": true,
+    "label_rows_visible": true,
+    "month_labels_do_not_overlap": true,
+    "label_cells": true,
+    "laptop_market_charts_fit": true,
+    "market_metrics_restore": true,
+    "metric_guide_after_charts": true,
+    "metric_guide_has_grouped_lists": true,
+    "data_updates_snapshot_rows": true,
+    "data_updates_source_steps": true,
+    "data_updates_groups": true,
+    "update_button_full_width": true,
+    "update_button_disabled": true,
+    "no_redundant_load_button": true,
+    "complete_weeks_label_visible": true,
+    "final_main_charts_fit": true,
+    "country_persists_across_pages": true,
+    "country_restores_to_estonia": true,
+    "no_final_exceptions": true,
+    "no_final_horizontal_overflow": true,
+    "no_final_browser_errors": true,
+    "mobile": true
+  },
+  "default": {
+    "Market overview": {
+      "scope": false,
+      "header": {
+        "title": "Spotify Charts",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 184.546875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Market overview": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 1416,
+          "bottom": 830.953125,
+          "width": 1392,
+          "height": 720.5625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "#1 · Last Christmas"
+          ],
+          "metrics": [
+            "2,283,109",
+            "278",
+            "+6.6%"
+          ],
+          "charts": [
+            {
+              "left": 24,
+              "top": 358.828125,
+              "right": 634.65625,
+              "bottom": 696.828125,
+              "width": 610.65625,
+              "height": 338,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 0,
+              "rect_count": 0,
+              "axis_labels": [
+                "Sep 20",
+                "Sep 27",
+                "Oct 04",
+                "Oct 11",
+                "Oct 18",
+                "Oct 25",
+                "November",
+                "Nov 08",
+                "Nov 15",
+                "Nov 22",
+                "Nov 29",
+                "2.1M",
+                "2.2M",
+                "2.3M",
+                "2.4M"
+              ],
+              "axes": [
+                "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+                "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 2.1M to 2.5M"
+              ]
+            },
+            {
+              "left": 650.65625,
+              "top": 330.8125,
+              "right": 1416,
+              "bottom": 716.8125,
+              "width": 765.34375,
+              "height": 386,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 20,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "10,000",
+                "20,000",
+                "30,000",
+                "40,000"
+              ],
+              "axes": [
+                "X-axis for a linear scale with values from 0 to 40,000"
+              ]
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Discovery & reach": {
+      "scope": false,
+      "header": {
+        "title": "Spotify Charts",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 184.546875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Breakouts": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 738.765625,
+          "bottom": 809.046875,
+          "width": 714.765625,
+          "height": 698.65625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Breakouts"
+          ],
+          "metrics": [],
+          "charts": [
+            {
+              "left": 40,
+              "top": 324.921875,
+              "right": 722.765625,
+              "bottom": 656.921875,
+              "width": 682.765625,
+              "height": 332,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 10,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "2,000",
+                "4,000",
+                "6,000",
+                "8,000"
+              ],
+              "axes": [
+                "X-axis for a linear scale with values from 0 to 9,000"
+              ]
+            }
+          ]
+        },
+        "Artist reach": {
+          "left": 754.765625,
+          "top": 110.390625,
+          "right": 1416,
+          "bottom": 921.484375,
+          "width": 661.234375,
+          "height": 811.09375,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Artist reach"
+          ],
+          "metrics": [
+            "🇵🇭 Philippines",
+            "70"
+          ],
+          "charts": [
+            {
+              "left": 770.765625,
+              "top": 446.1875,
+              "right": 1062.390625,
+              "bottom": 716.1875,
+              "width": 291.625,
+              "height": 270,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 10,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "20,000",
+                "40,000",
+                "60,000",
+                "80,000",
+                "🇵🇭 Philippines",
+                "🇸🇬 Singapore",
+                "🇦🇺 Australia",
+                "🇨🇦 Canada",
+                "🇬🇧 United Kingdom",
+                "🇺🇸 United States",
+                "🇳🇿 New Zealand",
+                "🇲🇾 Malaysia",
+                "🇦🇹 Austria",
+                "🇩🇪 Germany"
+              ],
+              "axes": [
+                "X-axis titled 'Presence points' for a linear scale with values from 0 to 81,901",
+                "Y-axis for a discrete scale with 10 values: 🇵🇭 Philippines, 🇸🇬 Singapore, 🇦🇺 Australia, 🇨🇦 Canada, 🇬🇧 United Kingdom, ending with 🇩🇪 Germany"
+              ]
+            },
+            {
+              "left": 1078.390625,
+              "top": 446.1875,
+              "right": 1400,
+              "bottom": 706.1875,
+              "width": 321.609375,
+              "height": 260,
+              "fully_visible": true,
+              "shape_count": 242,
+              "bar_count": 0,
+              "rect_count": 0,
+              "axis_labels": [],
+              "axes": []
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Labels & lifespan": {
+      "scope": false,
+      "header": {
+        "title": "Spotify Charts",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 184.546875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Label consistency": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 738.765625,
+          "bottom": 810.140625,
+          "width": 714.765625,
+          "height": 699.75,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Label consistency"
+          ],
+          "metrics": [
+            "12",
+            "Alda Music",
+            "100.0%"
+          ],
+          "charts": [
+            {
+              "left": 40,
+              "top": 393.78125,
+              "right": 722.765625,
+              "bottom": 663.78125,
+              "width": 682.765625,
+              "height": 270,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 0,
+              "rect_count": 180,
+              "axis_labels": [
+                "Dec 25",
+                "Jan 26",
+                "Feb 26",
+                "Mar 26",
+                "Apr 26",
+                "May 26",
+                "Jun 26",
+                "Jul 26",
+                "Aug 26",
+                "Sep 26",
+                "Oct 26",
+                "Nov 26",
+                "100.0% · Alda Music",
+                "100.0% · WM Finland",
+                "100.0% · WEA Latina",
+                "100.0% · Columbia",
+                "100.0% · Universal Music Oy",
+                "100.0% · Astro Music Group",
+                "91.7% · Minos - EMI SA Distribution …",
+                "91.7% · Warner Music",
+                "91.7% · Sony Music Entertainment",
+                "91.7% · Atlantic Records",
+                "91.7% · Urban",
+                "83.3% · Universal Music A/S",
+                "83.3% · Universal Music Italia srL.",
+                "83.3% · Black Money Records",
+                "83.3% · WM Czech Republic"
+              ],
+              "axes": [
+                "X-axis for a discrete scale with 12 values: Dec 25, Jan 26, Feb 26, Mar 26, Apr 26, ending with Nov 26",
+                "Y-axis for a discrete scale with 15 values: 100.0% · Alda Music, 100.0% · WM Finland, 100.0% · WEA Latina, 100.0% · Columbia, 100.0% · Universal Music Oy, ending with 83.3% · WM Czech Republic"
+              ]
+            }
+          ]
+        },
+        "Chart lifespan": {
+          "left": 754.765625,
+          "top": 110.390625,
+          "right": 1416,
+          "bottom": 920.125,
+          "width": 661.234375,
+          "height": 809.734375,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Chart lifespan"
+          ],
+          "metrics": [
+            "595",
+            "534",
+            "10.3%"
+          ],
+          "charts": [
+            {
+              "left": 770.765625,
+              "top": 465.390625,
+              "right": 1400,
+              "bottom": 705.390625,
+              "width": 629.234375,
+              "height": 240,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 6,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "2",
+                "4",
+                "6",
+                "8",
+                "10",
+                "12",
+                "14",
+                "16",
+                "18",
+                "20",
+                "22",
+                "24",
+                "26",
+                "28",
+                "30",
+                "32",
+                "34",
+                "1 day",
+                "2–7 days",
+                "8–14 days",
+                "15–30 days",
+                "31–90 days",
+                "91+ days"
+              ],
+              "axes": [
+                "X-axis titled 'Share of the selected histories (%)' for a linear scale with values from 0 to 35",
+                "Y-axis titled 'Observed chart days' for a discrete scale with 6 values: 1 day, 2–7 days, 8–14 days, 15–30 days, 31–90 days, 91+ days"
+              ]
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    }
+  },
+  "estonian": {
+    "Market overview": {
+      "scope": true,
+      "header": {
+        "title": "Spotify Charts · Estonian artists",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 378.046875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Market overview": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 1416,
+          "bottom": 830.953125,
+          "width": 1392,
+          "height": 720.5625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "#1 · ütle mulle"
+          ],
+          "metrics": [
+            "707,492",
+            "75",
+            "-10.2%"
+          ],
+          "charts": [
+            {
+              "left": 24,
+              "top": 358.828125,
+              "right": 634.65625,
+              "bottom": 696.828125,
+              "width": 610.65625,
+              "height": 338,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 0,
+              "rect_count": 0,
+              "axis_labels": [
+                "Sep 20",
+                "Sep 27",
+                "Oct 04",
+                "Oct 11",
+                "Oct 18",
+                "Oct 25",
+                "November",
+                "Nov 08",
+                "Nov 15",
+                "Nov 22",
+                "Nov 29",
+                "0.8M",
+                "0.9M",
+                "1M",
+                "1.1M"
+              ],
+              "axes": [
+                "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+                "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 0.7M to 1.2M"
+              ]
+            },
+            {
+              "left": 650.65625,
+              "top": 330.8125,
+              "right": 1416,
+              "bottom": 716.8125,
+              "width": 765.34375,
+              "height": 386,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 20,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "10,000",
+                "20,000",
+                "30,000",
+                "40,000"
+              ],
+              "axes": [
+                "X-axis for a linear scale with values from 0 to 40,000"
+              ]
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Discovery & reach": {
+      "scope": true,
+      "header": {
+        "title": "Spotify Charts · Estonian artists",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 378.046875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Breakouts": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 738.765625,
+          "bottom": 809.046875,
+          "width": 714.765625,
+          "height": 698.65625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Breakouts · Estonian artists"
+          ],
+          "metrics": [],
+          "charts": [
+            {
+              "left": 40,
+              "top": 324.921875,
+              "right": 722.765625,
+              "bottom": 656.921875,
+              "width": 682.765625,
+              "height": 332,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 10,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "1,000",
+                "2,000",
+                "3,000",
+                "4,000",
+                "5,000"
+              ],
+              "axes": [
+                "X-axis for a linear scale with values from 0 to 5,000"
+              ]
+            }
+          ]
+        },
+        "Artist reach": {
+          "left": 754.765625,
+          "top": 110.390625,
+          "right": 1416,
+          "bottom": 868.953125,
+          "width": 661.234375,
+          "height": 758.5625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Artist reach · Estonian artists"
+          ],
+          "metrics": [
+            "46",
+            "5",
+            "322,497",
+            "0.61%"
+          ],
+          "charts": [
+            {
+              "left": 770.765625,
+              "top": 462.59375,
+              "right": 1062.390625,
+              "bottom": 612.59375,
+              "width": 291.625,
+              "height": 150,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 3,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "100,000",
+                "200,000",
+                "300,000",
+                "Tommy Cash",
+                "NOËP",
+                "Vanilla Ninja"
+              ],
+              "axes": [
+                "X-axis titled 'Chart streams outside Estonia' for a linear scale with values from 0 to 371,884",
+                "Y-axis for a discrete scale with 3 values: Tommy Cash, NOËP, Vanilla Ninja"
+              ]
+            },
+            {
+              "left": 1078.390625,
+              "top": 462.59375,
+              "right": 1400,
+              "bottom": 722.59375,
+              "width": 321.609375,
+              "height": 260,
+              "fully_visible": true,
+              "shape_count": 242,
+              "bar_count": 0,
+              "rect_count": 0,
+              "axis_labels": [],
+              "axes": []
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Labels & lifespan": {
+      "scope": true,
+      "header": {
+        "title": "Spotify Charts · Estonian artists",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 378.046875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Label consistency": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 738.765625,
+          "bottom": 810.140625,
+          "width": 714.765625,
+          "height": 699.75,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Label consistency · Estonian artists"
+          ],
+          "metrics": [
+            "12",
+            "Playground Music",
+            "75.0%"
+          ],
+          "charts": [
+            {
+              "left": 40,
+              "top": 393.78125,
+              "right": 722.765625,
+              "bottom": 663.78125,
+              "width": 682.765625,
+              "height": 270,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 0,
+              "rect_count": 180,
+              "axis_labels": [
+                "Dec 25",
+                "Jan 26",
+                "Feb 26",
+                "Mar 26",
+                "Apr 26",
+                "May 26",
+                "Jun 26",
+                "Jul 26",
+                "Aug 26",
+                "Sep 26",
+                "Oct 26",
+                "Nov 26",
+                "75.0% · Playground Music",
+                "50.0% · SADU",
+                "50.0% · säm",
+                "33.3% · Universal Music Estonia",
+                "16.7% · Playground Music Estonia",
+                "16.7% · acl grupp AS & kurvad uudis…",
+                "16.7% · Universal Music Oy",
+                "8.3% · 35 & vd",
+                "8.3% · Arg Part",
+                "8.3% · Embassy of Music",
+                "8.3% · Moonwalk",
+                "8.3% · Popcorn Production",
+                "8.3% · PRODIGY",
+                "8.3% · SARGENTAS",
+                "8.3% · Sudden Lights, NOËP"
+              ],
+              "axes": [
+                "X-axis for a discrete scale with 12 values: Dec 25, Jan 26, Feb 26, Mar 26, Apr 26, ending with Nov 26",
+                "Y-axis for a discrete scale with 15 values: 75.0% · Playground Music, 50.0% · SADU, 50.0% · säm, 33.3% · Universal Music Estonia, 16.7% · Playground Music Estonia, ending with 8.3% · Sudden Lights, NOËP"
+              ]
+            }
+          ]
+        },
+        "Chart lifespan": {
+          "left": 754.765625,
+          "top": 110.390625,
+          "right": 1416,
+          "bottom": 920.125,
+          "width": 661.234375,
+          "height": 809.734375,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Chart lifespan · Estonian artists"
+          ],
+          "metrics": [
+            "108",
+            "80",
+            "25.9%"
+          ],
+          "charts": [
+            {
+              "left": 770.765625,
+              "top": 465.390625,
+              "right": 1400,
+              "bottom": 705.390625,
+              "width": 629.234375,
+              "height": 240,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 6,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "2",
+                "4",
+                "6",
+                "8",
+                "10",
+                "12",
+                "14",
+                "16",
+                "18",
+                "20",
+                "22",
+                "24",
+                "26",
+                "28",
+                "30",
+                "1 day",
+                "2–7 days",
+                "8–14 days",
+                "15–30 days",
+                "31–90 days",
+                "91+ days"
+              ],
+              "axes": [
+                "X-axis titled 'Share of the selected histories (%)' for a linear scale with values from 0 to 30",
+                "Y-axis titled 'Observed chart days' for a discrete scale with 6 values: 1 day, 2–7 days, 8–14 days, 15–30 days, 31–90 days, 91+ days"
+              ]
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    }
+  },
+  "laptop": {
+    "Market overview": {
+      "scope": false,
+      "header": {
+        "title": "Spotify Charts",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 184.546875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Market overview": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 1256,
+          "bottom": 830.953125,
+          "width": 1232,
+          "height": 720.5625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "#1 · Last Christmas"
+          ],
+          "metrics": [
+            "2,283,109",
+            "278",
+            "+6.6%"
+          ],
+          "charts": [
+            {
+              "left": 24,
+              "top": 358.828125,
+              "right": 563.546875,
+              "bottom": 696.828125,
+              "width": 539.546875,
+              "height": 338,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 0,
+              "rect_count": 0,
+              "axis_labels": [
+                "Sep 20",
+                "Oct 04",
+                "Oct 18",
+                "November",
+                "Nov 15",
+                "Nov 29",
+                "2.1M",
+                "2.2M",
+                "2.3M",
+                "2.4M"
+              ],
+              "axes": [
+                "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+                "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 2.1M to 2.5M"
+              ]
+            },
+            {
+              "left": 579.546875,
+              "top": 330.8125,
+              "right": 1256,
+              "bottom": 716.8125,
+              "width": 676.453125,
+              "height": 386,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 20,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "10,000",
+                "20,000",
+                "30,000",
+                "40,000"
+              ],
+              "axes": [
+                "X-axis for a linear scale with values from 0 to 40,000"
+              ]
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Discovery & reach": {
+      "scope": false,
+      "header": {
+        "title": "Spotify Charts",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 184.546875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Breakouts": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 655.6875,
+          "bottom": 809.046875,
+          "width": 631.6875,
+          "height": 698.65625,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Breakouts"
+          ],
+          "metrics": [],
+          "charts": [
+            {
+              "left": 40,
+              "top": 324.921875,
+              "right": 639.6875,
+              "bottom": 656.921875,
+              "width": 599.6875,
+              "height": 332,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 10,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "2,000",
+                "4,000",
+                "6,000",
+                "8,000"
+              ],
+              "axes": [
+                "X-axis for a linear scale with values from 0 to 9,000"
+              ]
+            }
+          ]
+        },
+        "Artist reach": {
+          "left": 671.6875,
+          "top": 110.390625,
+          "right": 1256,
+          "bottom": 937.078125,
+          "width": 584.3125,
+          "height": 826.6875,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Artist reach"
+          ],
+          "metrics": [
+            "🇵🇭 Philippines",
+            "70"
+          ],
+          "charts": [
+            {
+              "left": 687.6875,
+              "top": 446.1875,
+              "right": 942.6875,
+              "bottom": 716.1875,
+              "width": 255,
+              "height": 270,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 10,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "40,000",
+                "80,000",
+                "🇵🇭 Philippines",
+                "🇸🇬 Singapore",
+                "🇦🇺 Australia",
+                "🇨🇦 Canada",
+                "🇬🇧 United Kingdom",
+                "🇺🇸 United States",
+                "🇳🇿 New Zealand",
+                "🇲🇾 Malaysia",
+                "🇦🇹 Austria",
+                "🇩🇪 Germany"
+              ],
+              "axes": [
+                "X-axis titled 'Presence points' for a linear scale with values from 0 to 81,901",
+                "Y-axis for a discrete scale with 10 values: 🇵🇭 Philippines, 🇸🇬 Singapore, 🇦🇺 Australia, 🇨🇦 Canada, 🇬🇧 United Kingdom, ending with 🇩🇪 Germany"
+              ]
+            },
+            {
+              "left": 958.6875,
+              "top": 446.1875,
+              "right": 1240,
+              "bottom": 706.1875,
+              "width": 281.3125,
+              "height": 260,
+              "fully_visible": true,
+              "shape_count": 242,
+              "bar_count": 0,
+              "rect_count": 0,
+              "axis_labels": [],
+              "axes": []
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Labels & lifespan": {
+      "scope": false,
+      "header": {
+        "title": "Spotify Charts",
+        "bounds": {
+          "x": 24,
+          "y": 12.640625,
+          "width": 184.546875,
+          "height": 30.703125
+        }
+      },
+      "cards": {
+        "Label consistency": {
+          "left": 24,
+          "top": 110.390625,
+          "right": 655.6875,
+          "bottom": 825.734375,
+          "width": 631.6875,
+          "height": 715.34375,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Label consistency"
+          ],
+          "metrics": [
+            "12",
+            "Alda Music",
+            "100.0%"
+          ],
+          "charts": [
+            {
+              "left": 40,
+              "top": 409.375,
+              "right": 639.6875,
+              "bottom": 679.375,
+              "width": 599.6875,
+              "height": 270,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 0,
+              "rect_count": 180,
+              "axis_labels": [
+                "Dec 25",
+                "Jan 26",
+                "Feb 26",
+                "Mar 26",
+                "Apr 26",
+                "May 26",
+                "Jun 26",
+                "Jul 26",
+                "Aug 26",
+                "Sep 26",
+                "Oct 26",
+                "Nov 26",
+                "100.0% · Alda Music",
+                "100.0% · WM Finland",
+                "100.0% · WEA Latina",
+                "100.0% · Columbia",
+                "100.0% · Universal Music Oy",
+                "100.0% · Astro Music Group",
+                "91.7% · Minos - EMI SA Distribution …",
+                "91.7% · Warner Music",
+                "91.7% · Sony Music Entertainment",
+                "91.7% · Atlantic Records",
+                "91.7% · Urban",
+                "83.3% · Universal Music A/S",
+                "83.3% · Universal Music Italia srL.",
+                "83.3% · Black Money Records",
+                "83.3% · WM Czech Republic"
+              ],
+              "axes": [
+                "X-axis for a discrete scale with 12 values: Dec 25, Jan 26, Feb 26, Mar 26, Apr 26, ending with Nov 26",
+                "Y-axis for a discrete scale with 15 values: 100.0% · Alda Music, 100.0% · WM Finland, 100.0% · WEA Latina, 100.0% · Columbia, 100.0% · Universal Music Oy, ending with 83.3% · WM Czech Republic"
+              ]
+            }
+          ]
+        },
+        "Chart lifespan": {
+          "left": 671.6875,
+          "top": 110.390625,
+          "right": 1256,
+          "bottom": 920.125,
+          "width": 584.3125,
+          "height": 809.734375,
+          "internal_horizontal_overflow": false,
+          "headings": [
+            "Chart lifespan"
+          ],
+          "metrics": [
+            "595",
+            "534",
+            "10.3%"
+          ],
+          "charts": [
+            {
+              "left": 687.6875,
+              "top": 465.390625,
+              "right": 1240,
+              "bottom": 705.390625,
+              "width": 552.3125,
+              "height": 240,
+              "fully_visible": true,
+              "shape_count": 0,
+              "bar_count": 6,
+              "rect_count": 0,
+              "axis_labels": [
+                "0",
+                "2",
+                "4",
+                "6",
+                "8",
+                "10",
+                "12",
+                "14",
+                "16",
+                "18",
+                "20",
+                "22",
+                "24",
+                "26",
+                "28",
+                "30",
+                "32",
+                "34",
+                "1 day",
+                "2–7 days",
+                "8–14 days",
+                "15–30 days",
+                "31–90 days",
+                "91+ days"
+              ],
+              "axes": [
+                "X-axis titled 'Share of the selected histories (%)' for a linear scale with values from 0 to 35",
+                "Y-axis titled 'Observed chart days' for a discrete scale with 6 values: 1 day, 2–7 days, 8–14 days, 15–30 days, 31–90 days, 91+ days"
+              ]
+            }
+          ]
+        }
+      },
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    }
+  },
+  "tabs": [
+    "Market overview",
+    "Discovery & reach",
+    "Labels & lifespan"
+  ],
+  "scope_control": {
+    "text": "🇪🇪 Only Estonian artists",
+    "bounds": {
+      "x": 839.421875,
+      "y": 14,
+      "width": 270,
+      "height": 28
+    },
+    "label_structure": {
+      "labels": [
+        "🇪🇪 Only Estonian artists"
+      ],
+      "flag_nodes": [
+        {
+          "text": "🇪🇪 Only Estonian artists",
+          "inside_label": true
+        }
+      ]
+    }
+  },
+  "market_alignment": {
+    "hero": {
+      "x": 650.65625,
+      "y": 239.8125,
+      "width": 765.34375,
+      "height": 62.765625
+    },
+    "scale": {
+      "x": 399.390625,
+      "y": 313.4375,
+      "width": 202.265625,
+      "height": 38
+    },
+    "charts": [
+      {
+        "left": 24,
+        "top": 358.828125,
+        "right": 634.65625,
+        "bottom": 696.828125,
+        "width": 610.65625,
+        "height": 338,
+        "fully_visible": true,
+        "shape_count": 0,
+        "bar_count": 0,
+        "rect_count": 0,
+        "axis_labels": [
+          "Sep 20",
+          "Sep 27",
+          "Oct 04",
+          "Oct 11",
+          "Oct 18",
+          "Oct 25",
+          "November",
+          "Nov 08",
+          "Nov 15",
+          "Nov 22",
+          "Nov 29",
+          "2.1M",
+          "2.2M",
+          "2.3M",
+          "2.4M"
+        ],
+        "axes": [
+          "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+          "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 2.1M to 2.5M"
+        ]
+      },
+      {
+        "left": 650.65625,
+        "top": 330.8125,
+        "right": 1416,
+        "bottom": 716.8125,
+        "width": 765.34375,
+        "height": 386,
+        "fully_visible": true,
+        "shape_count": 0,
+        "bar_count": 20,
+        "rect_count": 0,
+        "axis_labels": [
+          "0",
+          "10,000",
+          "20,000",
+          "30,000",
+          "40,000"
+        ],
+        "axes": [
+          "X-axis for a linear scale with values from 0 to 40,000"
+        ]
+      }
+    ]
+  },
+  "scales": {
+    "From zero": {
+      "left": 24,
+      "top": 358.828125,
+      "right": 634.65625,
+      "bottom": 696.828125,
+      "width": 610.65625,
+      "height": 338,
+      "fully_visible": true,
+      "shape_count": 0,
+      "bar_count": 0,
+      "rect_count": 0,
+      "axis_labels": [
+        "Sep 20",
+        "Sep 27",
+        "Oct 04",
+        "Oct 11",
+        "Oct 18",
+        "Oct 25",
+        "November",
+        "Nov 08",
+        "Nov 15",
+        "Nov 22",
+        "Nov 29",
+        "0M",
+        "0.5M",
+        "1M",
+        "1.5M",
+        "2M",
+        "2.5M"
+      ],
+      "axes": [
+        "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+        "Y-axis titled 'Chart streams · from zero' for a linear scale with values from 0M to 2.6M"
+      ]
+    },
+    "Focused linear": {
+      "left": 24,
+      "top": 358.828125,
+      "right": 634.65625,
+      "bottom": 696.828125,
+      "width": 610.65625,
+      "height": 338,
+      "fully_visible": true,
+      "shape_count": 0,
+      "bar_count": 0,
+      "rect_count": 0,
+      "axis_labels": [
+        "Sep 20",
+        "Sep 27",
+        "Oct 04",
+        "Oct 11",
+        "Oct 18",
+        "Oct 25",
+        "November",
+        "Nov 08",
+        "Nov 15",
+        "Nov 22",
+        "Nov 29",
+        "2.1M",
+        "2.2M",
+        "2.3M",
+        "2.4M"
+      ],
+      "axes": [
+        "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+        "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 2.1M to 2.5M"
+      ]
+    }
+  },
+  "scale_options": [
+    "Focused linear",
+    "From zero"
+  ],
+  "market_scoped_1280": {
+    "scope": true,
+    "header": {
+      "title": "Spotify Charts · Estonian artists",
+      "bounds": {
+        "x": 24,
+        "y": 12.640625,
+        "width": 378.046875,
+        "height": 30.703125
+      }
+    },
+    "cards": {
+      "Market overview": {
+        "left": 24,
+        "top": 110.390625,
+        "right": 1256,
+        "bottom": 830.953125,
+        "width": 1232,
+        "height": 720.5625,
+        "internal_horizontal_overflow": false,
+        "headings": [
+          "#1 · ütle mulle"
+        ],
+        "metrics": [
+          "707,492",
+          "75",
+          "-10.2%"
+        ],
+        "charts": [
+          {
+            "left": 24,
+            "top": 358.828125,
+            "right": 563.546875,
+            "bottom": 696.828125,
+            "width": 539.546875,
+            "height": 338,
+            "fully_visible": true,
+            "shape_count": 0,
+            "bar_count": 0,
+            "rect_count": 0,
+            "axis_labels": [
+              "Sep 20",
+              "Oct 04",
+              "Oct 18",
+              "November",
+              "Nov 15",
+              "Nov 29",
+              "0.8M",
+              "0.9M",
+              "1M",
+              "1.1M"
+            ],
+            "axes": [
+              "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+              "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 0.7M to 1.2M"
+            ]
+          },
+          {
+            "left": 579.546875,
+            "top": 330.8125,
+            "right": 1256,
+            "bottom": 716.8125,
+            "width": 676.453125,
+            "height": 386,
+            "fully_visible": true,
+            "shape_count": 0,
+            "bar_count": 20,
+            "rect_count": 0,
+            "axis_labels": [
+              "0",
+              "10,000",
+              "20,000",
+              "30,000",
+              "40,000"
+            ],
+            "axes": [
+              "X-axis for a linear scale with values from 0 to 40,000"
+            ]
+          }
+        ]
+      }
+    },
+    "exceptions": [],
+    "horizontal_page_overflow": false
+  },
+  "scoped_zero": {
+    "left": 24,
+    "top": 358.828125,
+    "right": 563.546875,
+    "bottom": 696.828125,
+    "width": 539.546875,
+    "height": 338,
+    "fully_visible": true,
+    "shape_count": 0,
+    "bar_count": 0,
+    "rect_count": 0,
+    "axis_labels": [
+      "Sep 20",
+      "Oct 04",
+      "Oct 18",
+      "November",
+      "Nov 15",
+      "Nov 29",
+      "0M",
+      "0.2M",
+      "0.4M",
+      "0.6M",
+      "0.8M",
+      "1M",
+      "1.2M"
+    ],
+    "axes": [
+      "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+      "Y-axis titled 'Chart streams · from zero' for a linear scale with values from 0M to 1.2M"
+    ]
+  },
+  "month_label_spacing": [
+    [
+      {
+        "left": "Dec 25",
+        "right": "Jan 26",
+        "gap": 8.611851931047624,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jan 26",
+        "right": "Feb 26",
+        "gap": 8.611884299827285,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Feb 26",
+        "right": "Mar 26",
+        "gap": 8.611878905030672,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Mar 26",
+        "right": "Apr 26",
+        "gap": 8.611878905030672,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Apr 26",
+        "right": "May 26",
+        "gap": 8.611846536251019,
+        "rotation_deg": -45
+      },
+      {
+        "left": "May 26",
+        "right": "Jun 26",
+        "gap": 8.611889694623894,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jun 26",
+        "right": "Jul 26",
+        "gap": 8.611857325844234,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jul 26",
+        "right": "Aug 26",
+        "gap": 8.61190048421711,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Aug 26",
+        "right": "Sep 26",
+        "gap": 8.611846536251019,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Sep 26",
+        "right": "Oct 26",
+        "gap": 8.611868115437453,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Oct 26",
+        "right": "Nov 26",
+        "gap": 8.611878905030672,
+        "rotation_deg": -45
+      }
+    ],
+    [
+      {
+        "left": "Dec 25",
+        "right": "Jan 26",
+        "gap": 8.43507523575099,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jan 26",
+        "right": "Feb 26",
+        "gap": 8.435107604530646,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Feb 26",
+        "right": "Mar 26",
+        "gap": 8.435102209734037,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Mar 26",
+        "right": "Apr 26",
+        "gap": 8.435102209734033,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Apr 26",
+        "right": "May 26",
+        "gap": 8.43506984095438,
+        "rotation_deg": -45
+      },
+      {
+        "left": "May 26",
+        "right": "Jun 26",
+        "gap": 8.435112999327256,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jun 26",
+        "right": "Jul 26",
+        "gap": 8.4350806305476,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jul 26",
+        "right": "Aug 26",
+        "gap": 8.435123788920475,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Aug 26",
+        "right": "Sep 26",
+        "gap": 8.43506984095438,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Sep 26",
+        "right": "Oct 26",
+        "gap": 8.435091420140818,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Oct 26",
+        "right": "Nov 26",
+        "gap": 8.435102209734037,
+        "rotation_deg": -45
+      }
+    ],
+    [
+      {
+        "left": "Dec 25",
+        "right": "Jan 26",
+        "gap": 3.716430064598395,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jan 26",
+        "right": "Feb 26",
+        "gap": 3.7164624333780516,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Feb 26",
+        "right": "Mar 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Mar 26",
+        "right": "Apr 26",
+        "gap": 3.716457038581442,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Apr 26",
+        "right": "May 26",
+        "gap": 3.716424669801789,
+        "rotation_deg": -45
+      },
+      {
+        "left": "May 26",
+        "right": "Jun 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jun 26",
+        "right": "Jul 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Jul 26",
+        "right": "Aug 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Aug 26",
+        "right": "Sep 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Sep 26",
+        "right": "Oct 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      },
+      {
+        "left": "Oct 26",
+        "right": "Nov 26",
+        "gap": 3.7164462489882233,
+        "rotation_deg": -45
+      }
+    ]
+  ],
+  "restored_market": {
+    "scope": false,
+    "header": {
+      "title": "Spotify Charts",
+      "bounds": {
+        "x": 24,
+        "y": 12.640625,
+        "width": 184.546875,
+        "height": 30.703125
+      }
+    },
+    "cards": {
+      "Market overview": {
+        "left": 24,
+        "top": 110.390625,
+        "right": 1416,
+        "bottom": 830.953125,
+        "width": 1392,
+        "height": 720.5625,
+        "internal_horizontal_overflow": false,
+        "headings": [
+          "#1 · Last Christmas"
+        ],
+        "metrics": [
+          "2,283,109",
+          "278",
+          "+6.6%"
+        ],
+        "charts": [
+          {
+            "left": 24,
+            "top": 358.828125,
+            "right": 634.65625,
+            "bottom": 696.828125,
+            "width": 610.65625,
+            "height": 338,
+            "fully_visible": true,
+            "shape_count": 0,
+            "bar_count": 0,
+            "rect_count": 0,
+            "axis_labels": [
+              "Sep 20",
+              "Sep 27",
+              "Oct 04",
+              "Oct 11",
+              "Oct 18",
+              "Oct 25",
+              "November",
+              "Nov 08",
+              "Nov 15",
+              "Nov 22",
+              "Nov 29",
+              "2.1M",
+              "2.2M",
+              "2.3M",
+              "2.4M"
+            ],
+            "axes": [
+              "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+              "Y-axis titled 'Chart streams · focused linear' for a linear scale with values from 2.1M to 2.5M"
+            ]
+          },
+          {
+            "left": 650.65625,
+            "top": 330.8125,
+            "right": 1416,
+            "bottom": 716.8125,
+            "width": 765.34375,
+            "height": 386,
+            "fully_visible": true,
+            "shape_count": 0,
+            "bar_count": 20,
+            "rect_count": 0,
+            "axis_labels": [
+              "0",
+              "10,000",
+              "20,000",
+              "30,000",
+              "40,000"
+            ],
+            "axes": [
+              "X-axis for a linear scale with values from 0 to 40,000"
+            ]
+          }
+        ]
+      }
+    },
+    "exceptions": [],
+    "horizontal_page_overflow": false
+  },
+  "metric_guide": {
+    "absent_from_filter_card": true,
+    "closed_bounds": {
+      "x": 24,
+      "y": 723.203125,
+      "width": 1392,
+      "height": 40
+    },
+    "chart_bottoms": [
+      696.828125,
+      716.8125
+    ],
+    "content": {
+      "paragraphs": [
+        "Metric guide",
+        "Metrics",
+        "Charts",
+        "Scope and limits"
+      ],
+      "list_count": 3,
+      "items": [
+        "Chart streams: Total streams from daily Top-200 chart observations in the selected week.",
+        "Charted songs: Distinct songs in those observations.",
+        "Weekly change: Percentage change from the previous complete week with the same filters.",
+        "Trend: Focused linear shows small absolute changes. From zero shows the full stream total.",
+        "Song bars: The darker bar shows this week. The lighter bar shows the previous week.",
+        "Top rank: The rank uses the full market. Artist and label filters do not recalculate it.",
+        "Country, label, artist, and Estonian artist filters apply to every market result.",
+        "Only complete chart weeks appear. Streams do not include songs outside the daily Top 200.",
+        "The Estonian artist list can be incomplete. Songs with any verified credited artist qualify. Collaborations qualify."
+      ],
+      "open": true
+    },
+    "screenshot": "three-page-metric-guide-final.png"
+  },
+  "status": "passed",
+  "finished_at": "2026-12-08T11:34:22.085Z",
+  "note": "The final pass rechecks the changed popover, reach control, laptop geometry, and country filter. The previous pass checks the unchanged controls.",
+  "final_checked_at": "2026-12-08T11:32:08.650Z",
+  "final_page_errors": [],
+  "final_console_errors": [],
+  "final_layout": {
+    "1280": {
+      "Market overview": {
+        "cards": {
+          "Market overview": {
+            "left": 24,
+            "top": 110.390625,
+            "right": 1256,
+            "bottom": 830.953125,
+            "width": 1232,
+            "height": 720.5625,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "#1 · Last Christmas"
+            ],
+            "metrics": [
+              "2,283,109",
+              "278",
+              "+6.6%"
+            ],
+            "charts": [
+              {
+                "left": 24,
+                "top": 358.828125,
+                "right": 563.546875,
+                "bottom": 696.828125,
+                "width": 539.546875,
+                "height": 338,
+                "fully_visible": true,
+                "shape_count": 0
+              },
+              {
+                "left": 579.546875,
+                "top": 330.8125,
+                "right": 1256,
+                "bottom": 716.8125,
+                "width": 676.453125,
+                "height": 386,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          }
+        },
+        "exceptions": [],
+        "horizontal_page_overflow": false,
+        "screenshot": "three-page-market-overview-1280x720-popover-final.png"
+      },
+      "Discovery & reach": {
+        "cards": {
+          "Breakouts": {
+            "left": 24,
+            "top": 110.390625,
+            "right": 655.6875,
+            "bottom": 809.046875,
+            "width": 631.6875,
+            "height": 698.65625,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Breakouts"
+            ],
+            "metrics": [],
+            "charts": [
+              {
+                "left": 40,
+                "top": 324.921875,
+                "right": 639.6875,
+                "bottom": 656.921875,
+                "width": 599.6875,
+                "height": 332,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          },
+          "Artist reach": {
+            "left": 671.6875,
+            "top": 110.390625,
+            "right": 1256,
+            "bottom": 937.078125,
+            "width": 584.3125,
+            "height": 826.6875,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Artist reach"
+            ],
+            "metrics": [
+              "🇵🇭 Philippines",
+              "70"
+            ],
+            "charts": [
+              {
+                "left": 687.6875,
+                "top": 446.1875,
+                "right": 942.6875,
+                "bottom": 716.1875,
+                "width": 255,
+                "height": 270,
+                "fully_visible": true,
+                "shape_count": 0
+              },
+              {
+                "left": 958.6875,
+                "top": 446.1875,
+                "right": 1240,
+                "bottom": 706.1875,
+                "width": 281.3125,
+                "height": 260,
+                "fully_visible": true,
+                "shape_count": 242
+              }
+            ]
+          }
+        },
+        "exceptions": [],
+        "horizontal_page_overflow": false,
+        "screenshot": "three-page-discovery-and-reach-1280x720-popover-final.png"
+      },
+      "complete_weeks": {
+        "text": "Complete weeks",
+        "client_width": 0,
+        "scroll_width": 0,
+        "bounds": {
+          "left": 925.3125,
+          "top": 261.671875,
+          "right": 1013.359375,
+          "bottom": 278.671875,
+          "width": 88.046875,
+          "height": 17
+        }
+      },
+      "Labels & lifespan": {
+        "cards": {
+          "Label consistency": {
+            "left": 24,
+            "top": 110.390625,
+            "right": 655.6875,
+            "bottom": 825.734375,
+            "width": 631.6875,
+            "height": 715.34375,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Label consistency"
+            ],
+            "metrics": [
+              "12",
+              "Alda Music",
+              "100.0%"
+            ],
+            "charts": [
+              {
+                "left": 40,
+                "top": 409.375,
+                "right": 639.6875,
+                "bottom": 679.375,
+                "width": 599.6875,
+                "height": 270,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          },
+          "Chart lifespan": {
+            "left": 671.6875,
+            "top": 110.390625,
+            "right": 1256,
+            "bottom": 920.125,
+            "width": 584.3125,
+            "height": 809.734375,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Chart lifespan"
+            ],
+            "metrics": [
+              "595",
+              "534",
+              "10.3%"
+            ],
+            "charts": [
+              {
+                "left": 687.6875,
+                "top": 465.390625,
+                "right": 1240,
+                "bottom": 705.390625,
+                "width": 552.3125,
+                "height": 240,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          }
+        },
+        "exceptions": [],
+        "horizontal_page_overflow": false,
+        "screenshot": "three-page-labels-and-lifespan-1280x720-popover-final.png"
+      }
+    },
+    "1440": {
+      "Market overview": {
+        "cards": {
+          "Market overview": {
+            "left": 24,
+            "top": 110.390625,
+            "right": 1416,
+            "bottom": 830.953125,
+            "width": 1392,
+            "height": 720.5625,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "#1 · Last Christmas"
+            ],
+            "metrics": [
+              "2,283,109",
+              "278",
+              "+6.6%"
+            ],
+            "charts": [
+              {
+                "left": 24,
+                "top": 358.828125,
+                "right": 634.65625,
+                "bottom": 696.828125,
+                "width": 610.65625,
+                "height": 338,
+                "fully_visible": true,
+                "shape_count": 0
+              },
+              {
+                "left": 650.65625,
+                "top": 330.8125,
+                "right": 1416,
+                "bottom": 716.8125,
+                "width": 765.34375,
+                "height": 386,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          }
+        },
+        "exceptions": [],
+        "horizontal_page_overflow": false
+      },
+      "Discovery & reach": {
+        "cards": {
+          "Breakouts": {
+            "left": 24,
+            "top": 110.390625,
+            "right": 738.765625,
+            "bottom": 809.046875,
+            "width": 714.765625,
+            "height": 698.65625,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Breakouts"
+            ],
+            "metrics": [],
+            "charts": [
+              {
+                "left": 40,
+                "top": 324.921875,
+                "right": 722.765625,
+                "bottom": 656.921875,
+                "width": 682.765625,
+                "height": 332,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          },
+          "Artist reach": {
+            "left": 754.765625,
+            "top": 110.390625,
+            "right": 1416,
+            "bottom": 921.484375,
+            "width": 661.234375,
+            "height": 811.09375,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Artist reach"
+            ],
+            "metrics": [
+              "🇵🇭 Philippines",
+              "70"
+            ],
+            "charts": [
+              {
+                "left": 770.765625,
+                "top": 446.1875,
+                "right": 1062.390625,
+                "bottom": 716.1875,
+                "width": 291.625,
+                "height": 270,
+                "fully_visible": true,
+                "shape_count": 0
+              },
+              {
+                "left": 1078.390625,
+                "top": 446.1875,
+                "right": 1400,
+                "bottom": 706.1875,
+                "width": 321.609375,
+                "height": 260,
+                "fully_visible": true,
+                "shape_count": 242
+              }
+            ]
+          }
+        },
+        "exceptions": [],
+        "horizontal_page_overflow": false
+      },
+      "complete_weeks": {
+        "text": "Complete weeks",
+        "client_width": 0,
+        "scroll_width": 0,
+        "bounds": {
+          "left": 1036.8125,
+          "top": 261.671875,
+          "right": 1124.859375,
+          "bottom": 278.671875,
+          "width": 88.046875,
+          "height": 17
+        }
+      },
+      "Labels & lifespan": {
+        "cards": {
+          "Label consistency": {
+            "left": 24,
+            "top": 110.390625,
+            "right": 738.765625,
+            "bottom": 810.140625,
+            "width": 714.765625,
+            "height": 699.75,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Label consistency"
+            ],
+            "metrics": [
+              "12",
+              "Alda Music",
+              "100.0%"
+            ],
+            "charts": [
+              {
+                "left": 40,
+                "top": 393.78125,
+                "right": 722.765625,
+                "bottom": 663.78125,
+                "width": 682.765625,
+                "height": 270,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          },
+          "Chart lifespan": {
+            "left": 754.765625,
+            "top": 110.390625,
+            "right": 1416,
+            "bottom": 920.125,
+            "width": 661.234375,
+            "height": 809.734375,
+            "internal_horizontal_overflow": false,
+            "headings": [
+              "Chart lifespan"
+            ],
+            "metrics": [
+              "595",
+              "534",
+              "10.3%"
+            ],
+            "charts": [
+              {
+                "left": 770.765625,
+                "top": 465.390625,
+                "right": 1400,
+                "bottom": 705.390625,
+                "width": 629.234375,
+                "height": 240,
+                "fully_visible": true,
+                "shape_count": 0
+              }
+            ]
+          }
+        },
+        "exceptions": [],
+        "horizontal_page_overflow": false
+      }
+    }
+  },
+  "data_updates": {
+    "text": "Displayed snapshot\n\nChart date: 06 Dec 2026\nKaggle version: 183\ndbt build: 2026-12-08 09:44:59 UTC\ndbt tests: 42 passed\nAnalysis start: 2026-01-01\n\nSource update\n\nSource update complete.\n\nThe latest results are loaded.\n\nLast requested Kaggle version: 183\n\nNext update available in 3 h 59 min.\n\nUpdate from Kaggle\n\nThe update downloads the latest Kaggle version.\nIngestion, dbt tests, and publication must all succeed.\nThe current snapshot remains available during the update.",
+    "bounds": {
+      "left": 781,
+      "top": 52,
+      "right": 1242.046875,
+      "bottom": 612,
+      "width": 461.046875,
+      "height": 560
+    },
+    "headings": [
+      "Displayed snapshot",
+      "Source update"
+    ],
+    "lists": [
+      [
+        "Chart date: 06 Dec 2026",
+        "Kaggle version: 183",
+        "dbt build: 2026-12-08 09:44:59 UTC",
+        "dbt tests: 42 passed",
+        "Analysis start: 2026-01-01"
+      ],
+      [
+        "The update downloads the latest Kaggle version.",
+        "Ingestion, dbt tests, and publication must all succeed.",
+        "The current snapshot remains available during the update."
+      ]
+    ],
+    "divider_count": 1,
+    "buttons": [
+      {
+        "text": "Update from Kaggle",
+        "disabled": true,
+        "width": 413.046875,
+        "available_width": 413.046875
+      },
+      {
+        "text": "Update from Kaggle",
+        "disabled": true,
+        "width": 0,
+        "available_width": 413.046875
+      }
+    ],
+    "screenshot": "three-page-data-updates-final.png"
+  },
+  "country_persistence": {
+    "checked_at": "2026-12-08T11:34:17.727Z",
+    "selected_country": {
+      "value": "🇺🇸 United States of America",
+      "text": "Country",
+      "tag": "INPUT"
+    },
+    "selected_metrics": [
+      "701,166,439",
+      "266",
+      "+21.0%"
+    ],
+    "returned_country": {
+      "value": "🇺🇸 United States of America",
+      "text": "Country",
+      "tag": "INPUT"
+    },
+    "returned_metrics": [
+      "701,166,439",
+      "266",
+      "+21.0%"
+    ],
+    "restored_country": {
+      "value": "🇪🇪 Estonia",
+      "text": "Country",
+      "tag": "INPUT"
+    },
+    "restored_metrics": [
+      "2,283,109",
+      "278",
+      "+6.6%"
+    ],
+    "browser_errors": []
+  },
+  "mobile": {
+    "checked_at": "2026-12-08T11:34:37.584Z",
+    "source_update_clicked": false,
+    "page_errors": [],
+    "console_errors": [],
+    "pages": {
+      "Market overview": {
+        "document_width": 390,
+        "viewport_width": 390,
+        "horizontal_page_overflow": false,
+        "tabs_width": 366,
+        "tabs_content_width": 366,
+        "visible_card_headings": [
+          "#1 · Last Christmas"
+        ],
+        "exceptions": [],
+        "country_shapes": 0
+      },
+      "Discovery & reach": {
+        "document_width": 390,
+        "viewport_width": 390,
+        "horizontal_page_overflow": false,
+        "tabs_width": 366,
+        "tabs_content_width": 366,
+        "visible_card_headings": [
+          "Breakouts",
+          "Artist reach"
+        ],
+        "exceptions": [],
+        "country_shapes": 242
+      },
+      "Labels & lifespan": {
+        "document_width": 390,
+        "viewport_width": 390,
+        "horizontal_page_overflow": false,
+        "tabs_width": 366,
+        "tabs_content_width": 366,
+        "visible_card_headings": [
+          "Label consistency",
+          "Chart lifespan"
+        ],
+        "exceptions": [],
+        "country_shapes": 0,
+        "heatmap_screenshot": "three-page-mobile-heatmap.png"
+      }
+    },
+    "status": "passed",
+    "finished_at": "2026-12-08T11:35:02.807Z",
+    "scope": "Smoke check for navigation, rendering, browser errors, and horizontal page overflow.",
+    "visual_limits": [
+      "At 390 px, the heatmap plot compresses because the row labels and right legend use most of the width. Cells are not readable."
+    ]
+  }
+}

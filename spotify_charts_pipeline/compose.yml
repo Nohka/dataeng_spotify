@@ -84,6 +84,7 @@ services:
       DBT_TARGET_PATH: /opt/airflow/data/dbt/target
       DBT_LOG_PATH: /opt/airflow/logs/dbt
       DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+      DASHBOARD_DATA_DIR: /opt/airflow/data/dashboard
     ports:
       - "${AIRFLOW_WEB_PORT:-8080}:8080"
     volumes:
@@ -93,6 +94,7 @@ services:
       - ./data:/opt/airflow/data
       - ./dbt_project:/opt/airflow/dbt_project
       - ./sql:/opt/airflow/sql:ro
+      - ./scripts:/opt/airflow/scripts:ro
     depends_on:
       airflow-init:
         condition: service_completed_successfully
@@ -140,7 +142,7 @@ services:
       - -c
       - |
         set -e
-        mkdir -p /opt/airflow/logs/dbt /opt/airflow/dags /opt/airflow/data/kaggle /opt/airflow/data/warehouse /opt/airflow/data/dbt
+        mkdir -p /opt/airflow/logs/dbt /opt/airflow/dags /opt/airflow/data/kaggle /opt/airflow/data/warehouse /opt/airflow/data/dbt /opt/airflow/data/dashboard
         chown -R 50000:0 /opt/airflow/logs /opt/airflow/dags /opt/airflow/data /opt/airflow/dbt_project
         exec runuser -u airflow -- bash -euc "
           airflow db migrate
@@ -178,6 +180,58 @@ services:
     volumes:
       - cloudbeaver_workspace:/opt/cloudbeaver/workspace   # keeps your settings and connections
       - ./data/warehouse:/warehouse:ro
+    restart: always
+
+  dashboard:
+    build:
+      context: ./dashboard
+    image: spotify-dashboard:local
+    ports:
+      - "${DASHBOARD_PORT:-8501}:8501"
+    environment:
+      DASHBOARD_DATA_DIR: /dashboard-data
+      DASHBOARD_REFRESH_URL: http://dashboard-refresh:8090
+      DASHBOARD_REFRESH_TOKEN: ${DASHBOARD_REFRESH_TOKEN:-}
+    volumes:
+      - ./data/dashboard:/dashboard-data:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+    mem_limit: 1g
+    restart: always
+
+  # Internal service for one predefined source refresh. No host port or Docker socket.
+  dashboard-refresh:
+    image: *airflow-image
+    pull_policy: never
+    entrypoint: python
+    command: /opt/airflow/scripts/dashboard_refresh.py
+    user: "50000:0"
+    environment:
+      AIRFLOW_HOME: /tmp/airflow
+      AIRFLOW_CONFIG: /tmp/airflow/airflow.cfg
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${AIRFLOW_DB_USER:-airflow}:${AIRFLOW_DB_PASSWORD:-airflow}@airflow-db:5432/${AIRFLOW_DB_NAME:-airflow}
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__LOGGING__BASE_LOG_FOLDER: /tmp/airflow-logs
+      PIPELINE_START_DATE: ${PIPELINE_START_DATE:-2025-01-01}
+      DASHBOARD_REFRESH_TOKEN: ${DASHBOARD_REFRESH_TOKEN:-}
+      DASHBOARD_REFRESH_COOLDOWN_SECONDS: ${DASHBOARD_REFRESH_COOLDOWN_SECONDS:-21600}
+    volumes:
+      - ./scripts/dashboard_refresh.py:/opt/airflow/scripts/dashboard_refresh.py:ro
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      airflow-db:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8090/health', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
     restart: always
 
 volumes:

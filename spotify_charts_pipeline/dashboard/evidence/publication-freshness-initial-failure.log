@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/app/validate_snapshot.py", line 199, in <module>
+    print(json.dumps(validate(
+                     ^^^^^^^^^
+  File "/app/validate_snapshot.py", line 38, in validate
+    with duckdb.connect(str(warehouse), read_only=True) as source:
+  File "/app/validate_snapshot.py", line 47, in validate
+    latest_daily_date = source.execute(
+                        ^^^^^^^^^^^^^^^
+duckdb.duckdb.BinderException: Binder Error: Catalog "raw" does not exist!
