@@ -57,7 +57,7 @@ The other views also keep detailed tables in expandable sections.
 The artist comparison chart shows the first ten countries for the selected metric.
 Its detail table retains all eligible countries.
 
-The [compact layout validation](validation-ux.md#compact-laptop-layout) records the tested viewport sizes and screenshots.
+The [interface validation](validation-ux.md#desktop-and-mobile-layout) records the tested viewport sizes and screenshots.
 
 The shared header includes a green **🇪🇪 Only Estonian artists** control.
 The flag and text share one label.
@@ -402,13 +402,13 @@ The Docker health check uses `/_stcore/health`.
 It confirms that the web process responds.
 The initial empty state can therefore coexist with a healthy web process.
 
-See the [Compose validation record](validation.md) for checks against the actual warehouse.
-The [interface and source-refresh record](validation-ux.md) contains the later checks with Kaggle version 183.
+See the [pipeline validation record](validation.md) for the source run, warehouse comparison, and service checks.
+The [interface validation record](validation-ux.md) contains the final tests, browser checks, and code audit.
 The [analytical result tables](evidence/source-refresh-queries/README.md) show the five original SQL outputs.
 
 ## Interface screenshots
 
-The [latest validation record](validation-ux.md#combined-pages-and-final-code-audit) covers the three-page interface and final code audit.
+The [interface validation record](validation-ux.md) covers the three-page interface and final code audit.
 The [browser evidence](evidence/three-page-layout-validation.json) records layout, artist scope, scales, and filter retention.
 
 | Current interface | Screenshot |
@@ -418,29 +418,11 @@ The [browser evidence](evidence/three-page-layout-validation.json) records layou
 | Labels & lifespan | [Monthly label heatmap and chart duration](evidence/three-page-labels-and-lifespan-1280x720-popover-final.png) |
 | Data updates | [Snapshot details and source update controls](evidence/three-page-data-updates-final.png) |
 | Metric guide | [Definitions below the market charts](evidence/three-page-metric-guide-final.png) |
+| Mobile limit | [Heatmap at a 390-pixel width](evidence/three-page-mobile-heatmap.png) |
 
-The following screenshots preserve earlier interface versions.
-They use the validated snapshot after the source refresh.
-The [navigation screenshot](evidence/navigation-browser.png) shows tabs and filters beside the results.
-The [Estonian artist screenshot](evidence/market-estonian-browser.png) shows the enabled artist scope.
-The [mobile screenshot](evidence/navigation-mobile-browser.png) shows the narrow layout.
-
-| View | Screenshot |
-|---|---|
-| Market overview | [Country flag, cover art, streams, and artist colors](evidence/market-overview-browser.png) |
-| Breakouts | [Stream gains and artist colors](evidence/breakouts-browser.png) |
-| Artist reach | [Weighted average rank by country](evidence/artist-reach-browser.png) |
-| Label consistency | [New hits and month denominator](evidence/label-consistency-browser.png) |
-| Chart lifespan | [Completed chart histories and duration bands](evidence/chart-lifespan-browser.png) |
-
-The [song tooltip](evidence/market-song-hover-browser.png) shows cover art, full credits, and previous-week streams.
-The [reach validation record](validation-ux.md#country-reach-and-visible-filter-rows) describes the later country map and Estonian overview.
-
-| Earlier reach interface | Screenshot |
-|---|---|
-| Visible market filter rows | [Laptop market view](evidence/reach-interface-final-market-overview-1280x720.png) |
-| Country bars, flags, and map | [Selected-artist reach](evidence/reach-interface-final-artist-reach-1280x720.png) |
-| Estonian domestic and foreign reach | [Credited-song overview](evidence/artist-reach-estonian-map-gray-final.png) |
+At 390 pixels, the heatmap cells become too narrow for reliable comparison.
+Use a wider screen or the detail table and CSV.
+The [evidence guide](evidence/README.md) lists the retained records.
 
 ## Deployment and repository access
 
