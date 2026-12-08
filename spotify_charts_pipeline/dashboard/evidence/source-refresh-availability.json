@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-12-08T09:42:35.613566+00:00",
+  "finished_at_utc": "2026-12-08T09:45:06.017104+00:00",
+  "health_and_query_checks": 76,
+  "previous_snapshot": "a59a02bc48b44c89ac1d7311871c9e6a",
+  "current_snapshot": "4a9842368c874fd09ab4cafa142db75a",
+  "previous_snapshot_rows": 847554,
+  "dbt_invocation_id": "8b1cafcc-001b-46f6-a153-792838637266",
+  "dbt_test_count": 42,
+  "timeout_seconds": 1800
+}

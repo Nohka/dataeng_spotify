@@ -1,0 +1,591 @@
+{
+  "checked_at": "2026-12-08T10:30:04.162Z",
+  "source_update_clicked": false,
+  "page_errors": [],
+  "console_errors": [],
+  "failed_requests": [],
+  "unfiltered": {
+    "Market overview": {
+      "shared_scope_checked": false,
+      "metrics": [
+        "2,283,109",
+        "278",
+        "+6.6%"
+      ],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 329.28125,
+          "right": 634.65625,
+          "bottom": 667.28125,
+          "width": 610.65625,
+          "height": 338,
+          "fully_visible": true
+        },
+        {
+          "left": 650.65625,
+          "top": 329.28125,
+          "right": 1416,
+          "bottom": 715.28125,
+          "width": 765.34375,
+          "height": 386,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Chart streams: 34295; song: 1. Last Christmas · Wham!; period: This week; artist_key: spotify:artist:5lpH0xAS4fVfLkACg9DAuM; Bar: This week; Bar streams: 34,295; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d; Track: Last Christmas; Artist(s): Wham!; Streams: 34,295; Previous streams: 27,899; Change (%): +22.9; spotify_url: https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "song_text_styles": [
+        {
+          "role": "mark-text role-mark layer_1_marks",
+          "text": "1. Last Christmas",
+          "font_size": "11px",
+          "font_weight": "700",
+          "color": "rgb(23, 43, 58)"
+        },
+        {
+          "role": "mark-text role-mark layer_2_marks",
+          "text": "Wham!",
+          "font_size": "10px",
+          "font_weight": "400",
+          "color": "rgb(82, 97, 107)"
+        }
+      ],
+      "axes": [
+        "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+        "Y-axis titled 'Chart streams' for a log scale with values from 2,069,607 to 2,468,391",
+        "X-axis for a linear scale with values from 0 to 40,000"
+      ],
+      "text": "Country\n\nWeek\n\nLabel\n\n🇪🇪 Estonia\n\nMore filters\n\nexpand_more\n\nChart streams\n\n2,283,109\n\nCharted songs\n\n278\n\nChange from previous week\n\n+6.6%\n\nTOP SONG · SELECTED WEEK\n\nLast Christmas\n\nWham!\n\nSpotify ↗ · 34,295 streams · previous 27,899\n\nWeekly chart streams\n\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nNov 15\nNov 22\nNov 29\nWeek start\n2,100,000\n2,150,000\n2,200,000\n2,250,000\n2,300,000\n2,350,000\n2,400,000\n2,450,000\nChart streams\n\nTop songs in the selected week · streams\n\n0\n10,000\n20,000\n30,000\n40,000\n1. Last Christmas\n2. All I Want for Christmas Is You\n3. Flower In A Hurricane (feat. Tame Impala, SZA, Kin…\n4. ütle mulle\n5. PÕMM\n6. Snowman\n7. esmaspäev\n8. Jingle Bell Rock\n9. Rockin' Around The Christmas Tree\n10. kesselaid\nWham!\nMariah Carey\nJustice · Tame Impala · SZA · Grand Theft Auto VI · King Gizzard …\nsäm\nPRODIGYBOYS · LEGEND\nSia\nsäm\nBobby Helms\nBrenda Lee\nnublu · TIEF CITY 44\nThis week\nPrevious week\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nSong details and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Breakouts": {
+      "shared_scope_checked": false,
+      "metrics": [],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 362.375,
+          "right": 1416,
+          "bottom": 724.375,
+          "width": 1392,
+          "height": 362,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Stream gain from the previous week: 8764; song: 1. VOGUE (feat. Tame Impala & FKA Twigs) · Don Toliver; artist_key: spotify:artist:4Gso3d4CscCijv0lmajZWs; image: https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ad0dbb36cb180aab1a3e17ae; Track: VOGUE (feat. Tame Impala & FKA Twigs); Artist(s): Don Toliver · Tame Impala · FKA twigs; Streams: 8,764; Previous streams: null; Change (%): null; Country: Estonia; Stream gain: 8,764; spotify_url: https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
+      "song_text_styles": [
+        {
+          "role": "mark-text role-mark layer_1_marks",
+          "text": "1. VOGUE (feat. Tame Impala & FKA Twigs)",
+          "font_size": "11px",
+          "font_weight": "700",
+          "color": "rgb(23, 43, 58)"
+        },
+        {
+          "role": "mark-text role-mark layer_2_marks",
+          "text": "Don Toliver · Tame Impala · FKA twigs",
+          "font_size": "10px",
+          "font_weight": "400",
+          "color": "rgb(82, 97, 107)"
+        }
+      ],
+      "axes": [
+        "X-axis for a linear scale with values from 0 to 9,000"
+      ],
+      "text": "Breakouts\n🇪🇪 Estonia\n\nCountry\n\nWeek\n\nMinimum weekly streams\n\nSongs to show\n\n10\n\n5\n\n50\n\nEstonia · Week of 30 Nov 2026 · Two adjacent complete country weeks\n\nA breakout candidate had a previous best daily rank of 21 or worse, or no previous-week chart entry. The list orders candidates by absolute stream gain.\n\nkeyboard_arrow_right\n\nHow does the breakout rule work?\n\n0\n2,000\n4,000\n6,000\n8,000\n1. VOGUE (feat. Tame Impala & FKA Twigs)\n2. The Christmas Song (Merry Christmas To You) - Re…\n3. Mistletoe\n4. Happy Xmas (War Is Over) - Remastered 2010\n5. Carol of the Bells (From \"Home Alone\" Soundtrack)\n6. DtMF\n7. Wonderful Christmastime - Edited Version / Remast…\n8. Janice STFU\n9. Stateside + Zara Larsson\n10. Deck The Hall - Remastered 1999\nDon Toliver · Tame Impala · FKA twigs\nNat King Cole\nJustin Bieber\nJohn Lennon · Yoko Ono\nJohn Williams\nBad Bunny\nPaul McCartney\nDrake\nPinkPantheress · Zara Larsson\nNat King Cole\n\nArtist colors match the table. Hover for artwork and the previous-week comparison.\n\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nDetails and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Artist reach": {
+      "shared_scope_checked": false,
+      "metrics": [
+        "#1.2",
+        "70"
+      ],
+      "artist_search": "Taylor Swift",
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 412.765625,
+          "right": 1416,
+          "bottom": 662.765625,
+          "width": 1392,
+          "height": 250,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": null,
+      "song_text_styles": [],
+      "axes": [
+        "X-axis titled 'Average daily rank · lower is better' for a linear scale with values from 1.2 to 3.6",
+        "Y-axis for a discrete scale with 10 values: Philippines, Singapore, Australia, Canada, United Kingdom of Great Britain and Northern Ireland, ending with Germany"
+      ],
+      "text": "Artist reach\n\nArtist search\n\nArtist\n\nWeek range\n\n29 Dec 2025\n\n30 Nov 2026\n\n29 Dec 2025\n\n30 Nov 2026\n\nCountry and chart options\n\nMore filters\n\nexpand_more\n\nWeek starts 29 Dec 2025–30 Nov 2026\n\nAverage rank compares chart position. Lower is better. Week coverage shows how often the artist appears in each country's observed weeks.\n\nTaylor Swift\n\nArtist on Spotify ↗\n\nBest average rank\n\n#1.2\n\nCountries with chart presence\n\n70\n\nStrongest country by total presence points: Philippines · 67,132 points in the selected period.\n\n1.2\n1.3\n1.4\n1.5\n1.6\n1.7\n1.8\n1.9\n2.0\n2.1\n2.2\n2.3\n2.4\n2.5\n2.6\n2.7\n2.8\n2.9\n3.0\n3.1\n3.2\n3.3\n3.4\n3.5\n3.6\nAverage daily rank · lower is better\nPhilippines\nSingapore\nAustralia\nCanada\nUnited Kingdom …\nUnited States of A…\nNew Zealand\nMalaysia\nAustria\nGermany\n\nThe focused dot plot exposes small differences without a bar baseline. The chart shows the first 10 countries. The table includes all selected countries.\n\nkeyboard_arrow_right\n\nHow are rank and coverage calculated?\n\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nDetails and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Label consistency": {
+      "shared_scope_checked": false,
+      "metrics": [
+        "12"
+      ],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 404.84375,
+          "right": 1416,
+          "bottom": 704.84375,
+          "width": 1392,
+          "height": 300,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Months with a new Top-10 hit (%): 100; label_name: Alda Music; Label: Alda Music; Example artists: Herra Hnetusmjör, Izleifur, Saint Pete, Birnir, Maron Birnir; New hits: 122; Months with a new hit: 12; Consistency (%): 100.0",
+      "song_text_styles": [],
+      "axes": [
+        "X-axis titled 'Months with a new Top-10 hit (%)' for a linear scale with values from 0 to 100",
+        "Y-axis for a discrete scale with 15 values: Alda Music, WM Finland, WEA Latina, Columbia, Universal Music Oy, ending with WM Czech Republic"
+      ],
+      "text": "Label consistency\n\nMonth range\n\nDec 2025\n\nNov 2026\n\nDec 2025\n\nNov 2026\n\nLabel\n\nDec 2025–Nov 2026 · All charts, including the worldwide chart\n\nA new hit is a song's first observed week with a daily Top-10 rank. Consistency is the share of observed months with at least one such hit.\n\nObserved months in the selected period\n\n12\n\nThis denominator changes with the month filter. It is shared by all labels and appears only once.\n\n0\n2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n30\n32\n34\n36\n38\n40\n42\n44\n46\n48\n50\n52\n54\n56\n58\n60\n62\n64\n66\n68\n70\n72\n74\n76\n78\n80\n82\n84\n86\n88\n90\n92\n94\n96\n98\n100\nMonths with a new Top-10 hit (%)\nAlda Music\nWM Finland\nWEA Latina\nColumbia\nUniversal Music Oy\nAstro Music Group\nMinos - EMI SA Di…\nWarner Music\nSony Music Enter…\nAtlantic Records\nUrban\nUniversal Music A/S\nUniversal Music It…\nBlack Money Rec…\nWM Czech Republic\nkeyboard_arrow_right\n\nHow are first hits and artist examples selected?\n\nkeyboard_arrow_right\n\nDetails and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Chart lifespan": {
+      "shared_scope_checked": false,
+      "metrics": [
+        "595",
+        "534",
+        "10.3%"
+      ],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 457.25,
+          "right": 1416,
+          "bottom": 717.25,
+          "width": 1392,
+          "height": 260,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Share of the selected histories (%): 34.8; Observed chart days: 1 day; History status: Completed chart history; Country: Estonia; Chart days: 1 day; Songs: 186; Share (%): 34.8",
+      "song_text_styles": [],
+      "axes": [
+        "X-axis titled 'Share of the selected histories (%)' for a linear scale with values from 0 to 35",
+        "Y-axis titled 'Observed chart days' for a discrete scale with 6 values: 1 day, 2–7 days, 8–14 days, 15–30 days, 31–90 days, 91+ days"
+      ],
+      "text": "Chart lifespan\n🇪🇪 Estonia\n\nEstimated release cohort\n\n2026\n/\n01\n/\n01\n–\n2026\n/\n12\n/\n06\n\nCountries\n\n🇪🇪 Estonia\n\nMinimum cohort histories per country\n\nInclude active histories\n\nEstimated release cohort 01 Jan 2026–06 Dec 2026\n\nSong–country histories\n\n595\n\nCompleted observed histories\n\n534\n\nStill active at the last observation\n\n10.3%\n\nIn Estonia, half of the completed histories contain no more than 3.5 chart days. The median time from estimated release to last observation is 8 days.\n\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\nShare of the selected histories (%)\n1 day\n2–7 days\n8–14 days\n15–30 days\n31–90 days\n91+ days\nObserved chart days\nCompleted chart history\nHistory status\n\nDistribution denominator: completed histories only, calculated separately for each country.\n\nActive histories can continue beyond the last observation. Their duration remains incomplete. Chart days count observations and exclude gaps.\n\nkeyboard_arrow_right\n\nDetails and CSV download\n\nkeyboard_arrow_right\n\nWhat can this view tell us?\n\nkeyboard_arrow_right\n\nLongest chart histories and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    }
+  },
+  "estonian": {
+    "Market overview": {
+      "shared_scope_checked": true,
+      "metrics": [
+        "707,492",
+        "75",
+        "-10.2%"
+      ],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 329.28125,
+          "right": 634.65625,
+          "bottom": 667.28125,
+          "width": 610.65625,
+          "height": 338,
+          "fully_visible": true
+        },
+        {
+          "left": 650.65625,
+          "top": 329.28125,
+          "right": 1416,
+          "bottom": 715.28125,
+          "width": 765.34375,
+          "height": 386,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Chart streams: 27251; song: 1. ütle mulle · säm; period: This week; artist_key: spotify:artist:6kvEy25jX5e1RtdFn1Eo3X; Bar: This week; Bar streams: 27,251; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027a001eb416f48d14d495ccfd; Track: ütle mulle; Artist(s): säm; Streams: 27,251; Previous streams: 35,118; Change (%): −22.4; spotify_url: https://open.spotify.com/track/6yu6d2btUHkSQJOJun9Wy8",
+      "song_text_styles": [
+        {
+          "role": "mark-text role-mark layer_1_marks",
+          "text": "1. ütle mulle",
+          "font_size": "11px",
+          "font_weight": "700",
+          "color": "rgb(23, 43, 58)"
+        },
+        {
+          "role": "mark-text role-mark layer_2_marks",
+          "text": "säm",
+          "font_size": "10px",
+          "font_weight": "400",
+          "color": "rgb(82, 97, 107)"
+        }
+      ],
+      "axes": [
+        "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+        "Y-axis titled 'Chart streams' for a log scale with values from 707,492 to 1,160,792",
+        "X-axis for a linear scale with values from 0 to 40,000"
+      ],
+      "text": "Country\n\nWeek\n\nLabel\n\n🇪🇪 Estonia\n\nMore filters\n\nexpand_more\n\nChart streams\n\n707,492\n\nCharted songs\n\n75\n\nChange from previous week\n\n-10.2%\n\nTOP SONG · SELECTED WEEK\n\nütle mulle\n\nsäm\n\nSpotify ↗ · 27,251 streams · previous 35,118\n\nWeekly chart streams\n\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nNov 15\nNov 22\nNov 29\nWeek start\n750,000\n800,000\n850,000\n900,000\n950,000\n1,000,000\n1,050,000\n1,100,000\n1,150,000\nChart streams\n\nTop songs in the selected week · streams\n\n0\n10,000\n20,000\n30,000\n40,000\n1. ütle mulle\n2. esmaspäev\n3. kesselaid\n4. Igavene\n5. p õ u d\n6. n ä e m e . v e e l\n7. lainte laul\n8. rongikupee\n9. maolensinu\n10. Jagamise aeg\nsäm\nsäm\nnublu · TIEF CITY 44\nSADU\nSADU\nSADU\nnublu · TIEF CITY 44\nsäm\nsäm\nKarl-Erik Taukar · KOIT TOOME · Kermo Murel\nThis week\nPrevious week\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nSong details and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Breakouts": {
+      "shared_scope_checked": true,
+      "metrics": [],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 362.375,
+          "right": 1416,
+          "bottom": 724.375,
+          "width": 1392,
+          "height": 362,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Stream gain from the previous week: 4861; song: 1. eurokraav · triibupasta; artist_key: spotify:artist:2a8z7MVhEtvZXFbgEE9ihL; image: https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0268d72a546fbe0aa2411104de; Track: eurokraav; Artist(s): triibupasta; Streams: 4,861; Previous streams: null; Change (%): null; Country: Estonia; Stream gain: 4,861; spotify_url: https://open.spotify.com/track/78wbmf6GvpnohrMP9HXESq",
+      "song_text_styles": [
+        {
+          "role": "mark-text role-mark layer_1_marks",
+          "text": "1. eurokraav",
+          "font_size": "11px",
+          "font_weight": "700",
+          "color": "rgb(23, 43, 58)"
+        },
+        {
+          "role": "mark-text role-mark layer_2_marks",
+          "text": "triibupasta",
+          "font_size": "10px",
+          "font_weight": "400",
+          "color": "rgb(82, 97, 107)"
+        }
+      ],
+      "axes": [
+        "X-axis for a linear scale with values from 0 to 5,000"
+      ],
+      "text": "Breakouts\n🇪🇪 Estonia\n\nCountry\n\nWeek\n\nMinimum weekly streams\n\nSongs to show\n\n10\n\n5\n\n50\n\nEstonia · Week of 30 Nov 2026 · Two adjacent complete country weeks\n\nA breakout candidate had a previous best daily rank of 21 or worse, or no previous-week chart entry. The list orders candidates by absolute stream gain.\n\nkeyboard_arrow_right\n\nHow does the breakout rule work?\n\n0\n1,000\n2,000\n3,000\n4,000\n5,000\n1. eurokraav\n2. push it\n3. hugo toom\n4. Palavaks\n5. SÜGISTUULED\n6. ulakas kaunitar\n7. Kuutõbine\n8. Kaitseta\n9. Kolmest soovist viimane\n10. Igavuse teisel pool\ntriibupasta\nnublu · maria kallastu\ntriibupasta\nClicherik & Mäx · triibupasta\nnublu · Vaiko Eplik\ntriibupasta · Maiduk\nTerminaator\nTerminaator\nSADU\nSADU\n\nArtist colors match the table. Hover for artwork and the previous-week comparison.\n\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nDetails and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Artist reach": {
+      "shared_scope_checked": true,
+      "metrics": [
+        "#4.7",
+        "1"
+      ],
+      "artist_search": "säm",
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 412.765625,
+          "right": 1416,
+          "bottom": 612.765625,
+          "width": 1392,
+          "height": 200,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": null,
+      "song_text_styles": [],
+      "axes": [
+        "X-axis titled 'Average daily rank · lower is better' for a linear scale with values from 4.700000 to 4.700000",
+        "Y-axis for a discrete scale with 1 value: Estonia"
+      ],
+      "text": "Artist reach\n\nArtist search\n\nArtist\n\nWeek range\n\n29 Dec 2025\n\n30 Nov 2026\n\n29 Dec 2025\n\n30 Nov 2026\n\nCountry and chart options\n\nMore filters\n\nexpand_more\n\nWeek starts 29 Dec 2025–30 Nov 2026\n\nAverage rank compares chart position. Lower is better. Week coverage shows how often the artist appears in each country's observed weeks.\n\nsäm\n\nArtist on Spotify ↗\n\nBest average rank\n\n#4.7\n\nCountries with chart presence\n\n1\n\nStrongest country by total presence points: Estonia · 65,959 points in the selected period.\n\n4.700000\nAverage daily rank · lower is better\nEstonia\n\nThe focused dot plot exposes small differences without a bar baseline. The chart shows the first 10 countries. The table includes all selected countries.\n\nkeyboard_arrow_right\n\nHow are rank and coverage calculated?\n\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nDetails and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Label consistency": {
+      "shared_scope_checked": true,
+      "metrics": [
+        "12"
+      ],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 404.84375,
+          "right": 1416,
+          "bottom": 704.84375,
+          "width": 1392,
+          "height": 300,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Months with a new Top-10 hit (%): 75; label_name: Playground Music; Label: Playground Music; Example artists: Kermo Murel, triibupasta, kohver, An-Marlen, Clicherik; New hits: 13; Months with a new hit: 9; Consistency (%): 75.0",
+      "song_text_styles": [],
+      "axes": [
+        "X-axis titled 'Months with a new Top-10 hit (%)' for a linear scale with values from 0 to 100",
+        "Y-axis for a discrete scale with 15 values: Playground Music, SADU, säm, Universal Music Estonia, Playground Music Estonia, ending with Arg Part"
+      ],
+      "text": "Label consistency\n\nMonth range\n\nDec 2025\n\nNov 2026\n\nDec 2025\n\nNov 2026\n\nLabel\n\nDec 2025–Nov 2026 · All charts, including the worldwide chart\n\nA new hit is a song's first observed week with a daily Top-10 rank. Consistency is the share of observed months with at least one such hit.\n\nObserved months in the selected period\n\n12\n\nThis denominator changes with the month filter. It is shared by all labels and appears only once.\n\n0\n2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n30\n32\n34\n36\n38\n40\n42\n44\n46\n48\n50\n52\n54\n56\n58\n60\n62\n64\n66\n68\n70\n72\n74\n76\n78\n80\n82\n84\n86\n88\n90\n92\n94\n96\n98\n100\nMonths with a new Top-10 hit (%)\nPlayground Music\nSADU\nsäm\nUniversal Music E…\nPlayground Musi…\nUniversal Music Oy\nacl grupp AS & ku…\nEmbassy of Music\nPopcorn Producti…\nSARGENTAS\nSudden Lights, N…\nMoonwalk\n35 & vd\nPRODIGY\nArg Part\nkeyboard_arrow_right\n\nHow are first hits and artist examples selected?\n\nkeyboard_arrow_right\n\nDetails and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    },
+    "Chart lifespan": {
+      "shared_scope_checked": true,
+      "metrics": [
+        "108",
+        "80",
+        "25.9%"
+      ],
+      "artist_search": null,
+      "chart_geometry": [
+        {
+          "left": 24,
+          "top": 457.25,
+          "right": 1416,
+          "bottom": 717.25,
+          "width": 1392,
+          "height": 260,
+          "fully_visible": true
+        }
+      ],
+      "first_mark": "Share of the selected histories (%): 23.8; Observed chart days: 1 day; History status: Completed chart history; Country: Estonia; Chart days: 1 day; Songs: 19; Share (%): 23.8",
+      "song_text_styles": [],
+      "axes": [
+        "X-axis titled 'Share of the selected histories (%)' for a linear scale with values from 0 to 30",
+        "Y-axis titled 'Observed chart days' for a discrete scale with 6 values: 1 day, 2–7 days, 8–14 days, 15–30 days, 31–90 days, 91+ days"
+      ],
+      "text": "Chart lifespan\n🇪🇪 Estonia\n\nEstimated release cohort\n\n2026\n/\n01\n/\n01\n–\n2026\n/\n12\n/\n06\n\nCountries\n\n🇪🇪 Estonia\n\nMinimum cohort histories per country\n\nInclude active histories\n\nEstimated release cohort 01 Jan 2026–06 Dec 2026\n\nSong–country histories\n\n108\n\nCompleted observed histories\n\n80\n\nStill active at the last observation\n\n25.9%\n\nIn Estonia, half of the completed histories contain no more than 5.5 chart days. The median time from estimated release to last observation is 12 days.\n\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\nShare of the selected histories (%)\n1 day\n2–7 days\n8–14 days\n15–30 days\n31–90 days\n91+ days\nObserved chart days\nCompleted chart history\nHistory status\n\nDistribution denominator: completed histories only, calculated separately for each country.\n\nActive histories can continue beyond the last observation. Their duration remains incomplete. Chart days count observations and exclude gaps.\n\nkeyboard_arrow_right\n\nDetails and CSV download\n\nkeyboard_arrow_right\n\nWhat can this view tell us?\n\nkeyboard_arrow_right\n\nLongest chart histories and CSV download",
+      "exceptions": [],
+      "horizontal_page_overflow": false
+    }
+  },
+  "intermediate_attempt": {
+    "checked_at": "2026-12-08T10:26:08.698Z",
+    "finished_at": "2026-12-08T10:26:28.205Z",
+    "status": "inconclusive",
+    "note": "The dashboard restarted during this check. Two immediate measurements preceded the new data.",
+    "console_errors": [
+      "Failed to load resource: net::ERR_CONNECTION_RESET",
+      "Failed to load resource: net::ERR_CONNECTION_RESET",
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+      "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+      "Failed to load resource: net::ERR_CONNECTION_RESET",
+      "Failed to load resource: net::ERR_CONNECTION_RESET"
+    ],
+    "failed_requests": [
+      {
+        "url": "http://127.0.0.1:8501/_stcore/health",
+        "failure": "net::ERR_CONNECTION_RESET"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/host-config",
+        "failure": "net::ERR_CONNECTION_RESET"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/health",
+        "failure": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/host-config",
+        "failure": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/health",
+        "failure": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/host-config",
+        "failure": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/health",
+        "failure": "net::ERR_CONNECTION_RESET"
+      },
+      {
+        "url": "http://127.0.0.1:8501/_stcore/host-config",
+        "failure": "net::ERR_CONNECTION_RESET"
+      }
+    ]
+  },
+  "source_caption": "Chart data through 06 Dec 2026 · Kaggle 183",
+  "shared_scope_persists_across_tabs": true,
+  "label_chart_uses_consistency_percentage": true,
+  "lifespan_summary_has_release_to_last_observation": true,
+  "artist_scope": {
+    "default_search": "säm",
+    "taylor_swift_excluded": true,
+    "excluded_artist_selector_count": 0,
+    "restored_search": "säm",
+    "exceptions": []
+  },
+  "all_countries_breakouts": {
+    "shared_scope_checked": true,
+    "metrics": [],
+    "artist_search": null,
+    "chart_geometry": [
+      {
+        "left": 24,
+        "top": 362.375,
+        "right": 1416,
+        "bottom": 724.375,
+        "width": 1392,
+        "height": 362,
+        "fully_visible": true
+      }
+    ],
+    "first_mark": "Stream gain from the previous week: 4861; song: 1. eurokraav · triibupasta; artist_key: spotify:artist:2a8z7MVhEtvZXFbgEE9ihL; image: https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0268d72a546fbe0aa2411104de; Track: eurokraav; Artist(s): triibupasta; Streams: 4,861; Previous streams: null; Change (%): null; Country: Estonia; Stream gain: 4,861; spotify_url: https://open.spotify.com/track/78wbmf6GvpnohrMP9HXESq",
+    "song_text_styles": [
+      {
+        "role": "mark-text role-mark layer_1_marks",
+        "text": "1. eurokraav",
+        "font_size": "11px",
+        "font_weight": "700",
+        "color": "rgb(23, 43, 58)"
+      },
+      {
+        "role": "mark-text role-mark layer_2_marks",
+        "text": "triibupasta",
+        "font_size": "10px",
+        "font_weight": "400",
+        "color": "rgb(82, 97, 107)"
+      }
+    ],
+    "axes": [
+      "X-axis for a linear scale with values from 0 to 5,000"
+    ],
+    "text": "Breakouts\n\nCountry\n\nWeek\n\nMinimum weekly streams\n\nSongs to show\n\n10\n\n5\n\n50\n\nAll countries · Week of 30 Nov 2026 · Two adjacent complete country weeks\n\nA breakout candidate had a previous best daily rank of 21 or worse, or no previous-week chart entry. The list orders candidates by absolute stream gain.\n\nkeyboard_arrow_right\n\nHow does the breakout rule work?\n\n0\n1,000\n2,000\n3,000\n4,000\n5,000\n1. eurokraav\n2. push it\n3. hugo toom\n4. Palavaks\n5. SÜGISTUULED\n6. ulakas kaunitar\n7. Kuutõbine\n8. Kaitseta\n9. Kolmest soovist viimane\n10. Igavuse teisel pool\ntriibupasta\nnublu · maria kallastu\ntriibupasta\nClicherik & Mäx · triibupasta\nnublu · Vaiko Eplik\ntriibupasta · Maiduk\nTerminaator\nTerminaator\nSADU\nSADU\n\nArtist colors match the table. Hover for artwork and the previous-week comparison.\n\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nDetails and CSV download",
+    "exceptions": [],
+    "horizontal_page_overflow": false,
+    "country_label_present": true
+  },
+  "market_scope_restored_after_tabs": {
+    "shared_scope_checked": true,
+    "metrics": [
+      "707,492",
+      "75",
+      "-10.2%"
+    ],
+    "artist_search": null,
+    "chart_geometry": [
+      {
+        "left": 24,
+        "top": 329.28125,
+        "right": 634.65625,
+        "bottom": 667.28125,
+        "width": 610.65625,
+        "height": 338,
+        "fully_visible": true
+      },
+      {
+        "left": 650.65625,
+        "top": 329.28125,
+        "right": 1416,
+        "bottom": 715.28125,
+        "width": 765.34375,
+        "height": 386,
+        "fully_visible": true
+      }
+    ],
+    "first_mark": "Chart streams: 27251; song: 1. ütle mulle · säm; period: This week; artist_key: spotify:artist:6kvEy25jX5e1RtdFn1Eo3X; Bar: This week; Bar streams: 27,251; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027a001eb416f48d14d495ccfd; Track: ütle mulle; Artist(s): säm; Streams: 27,251; Previous streams: 35,118; Change (%): −22.4; spotify_url: https://open.spotify.com/track/6yu6d2btUHkSQJOJun9Wy8",
+    "song_text_styles": [
+      {
+        "role": "mark-text role-mark layer_1_marks",
+        "text": "1. ütle mulle",
+        "font_size": "11px",
+        "font_weight": "700",
+        "color": "rgb(23, 43, 58)"
+      },
+      {
+        "role": "mark-text role-mark layer_2_marks",
+        "text": "säm",
+        "font_size": "10px",
+        "font_weight": "400",
+        "color": "rgb(82, 97, 107)"
+      }
+    ],
+    "axes": [
+      "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+      "Y-axis titled 'Chart streams' for a log scale with values from 707,492 to 1,160,792",
+      "X-axis for a linear scale with values from 0 to 40,000"
+    ],
+    "text": "Country\n\nWeek\n\nLabel\n\n🇪🇪 Estonia\n\nMore filters\n\nexpand_more\n\nChart streams\n\n707,492\n\nCharted songs\n\n75\n\nChange from previous week\n\n-10.2%\n\nTOP SONG · SELECTED WEEK\n\nütle mulle\n\nsäm\n\nSpotify ↗ · 27,251 streams · previous 35,118\n\nWeekly chart streams\n\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nNov 15\nNov 22\nNov 29\nWeek start\n750,000\n800,000\n850,000\n900,000\n950,000\n1,000,000\n1,050,000\n1,100,000\n1,150,000\nChart streams\n\nTop songs in the selected week · streams\n\n0\n10,000\n20,000\n30,000\n40,000\n1. ütle mulle\n2. esmaspäev\n3. kesselaid\n4. Igavene\n5. p õ u d\n6. n ä e m e . v e e l\n7. lainte laul\n8. rongikupee\n9. maolensinu\n10. Jagamise aeg\nsäm\nsäm\nnublu · TIEF CITY 44\nSADU\nSADU\nSADU\nnublu · TIEF CITY 44\nsäm\nsäm\nKarl-Erik Taukar · KOIT TOOME · Kermo Murel\nThis week\nPrevious week\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nSong details and CSV download",
+    "exceptions": [],
+    "horizontal_page_overflow": false
+  },
+  "market_scope_off": {
+    "shared_scope_checked": false,
+    "metrics": [
+      "2,283,109",
+      "278",
+      "+6.6%"
+    ],
+    "artist_search": null,
+    "chart_geometry": [
+      {
+        "left": 24,
+        "top": 329.28125,
+        "right": 634.65625,
+        "bottom": 667.28125,
+        "width": 610.65625,
+        "height": 338,
+        "fully_visible": true
+      },
+      {
+        "left": 650.65625,
+        "top": 329.28125,
+        "right": 1416,
+        "bottom": 715.28125,
+        "width": 765.34375,
+        "height": 386,
+        "fully_visible": true
+      }
+    ],
+    "first_mark": "Chart streams: 34295; song: 1. Last Christmas · Wham!; period: This week; artist_key: spotify:artist:5lpH0xAS4fVfLkACg9DAuM; Bar: This week; Bar streams: 34,295; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d; Track: Last Christmas; Artist(s): Wham!; Streams: 34,295; Previous streams: 27,899; Change (%): +22.9; spotify_url: https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "song_text_styles": [
+      {
+        "role": "mark-text role-mark layer_1_marks",
+        "text": "1. Last Christmas",
+        "font_size": "11px",
+        "font_weight": "700",
+        "color": "rgb(23, 43, 58)"
+      },
+      {
+        "role": "mark-text role-mark layer_2_marks",
+        "text": "Wham!",
+        "font_size": "10px",
+        "font_weight": "400",
+        "color": "rgb(82, 97, 107)"
+      }
+    ],
+    "axes": [
+      "X-axis titled 'Week start' for a time scale with values from Monday, 14 September 2026, 12:00:00 AM to Monday, 30 November 2026, 12:00:00 AM",
+      "Y-axis titled 'Chart streams' for a log scale with values from 2,069,607 to 2,468,391",
+      "X-axis for a linear scale with values from 0 to 40,000"
+    ],
+    "text": "Country\n\nWeek\n\nLabel\n\n🇪🇪 Estonia\n\nMore filters\n\nexpand_more\n\nChart streams\n\n2,283,109\n\nCharted songs\n\n278\n\nChange from previous week\n\n+6.6%\n\nTOP SONG · SELECTED WEEK\n\nLast Christmas\n\nWham!\n\nSpotify ↗ · 34,295 streams · previous 27,899\n\nWeekly chart streams\n\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nNov 15\nNov 22\nNov 29\nWeek start\n2,100,000\n2,150,000\n2,200,000\n2,250,000\n2,300,000\n2,350,000\n2,400,000\n2,450,000\nChart streams\n\nTop songs in the selected week · streams\n\n0\n10,000\n20,000\n30,000\n40,000\n1. Last Christmas\n2. All I Want for Christmas Is You\n3. Flower In A Hurricane (feat. Tame Impala, SZA, Kin…\n4. ütle mulle\n5. PÕMM\n6. Snowman\n7. esmaspäev\n8. Jingle Bell Rock\n9. Rockin' Around The Christmas Tree\n10. kesselaid\nWham!\nMariah Carey\nJustice · Tame Impala · SZA · Grand Theft Auto VI · King Gizzard …\nsäm\nPRODIGYBOYS · LEGEND\nSia\nsäm\nBobby Helms\nBrenda Lee\nnublu · TIEF CITY 44\nThis week\nPrevious week\nArtwork from Spotify · Select a song bar or Spotify link to open the original item.\nkeyboard_arrow_right\n\nSong details and CSV download",
+    "exceptions": [],
+    "horizontal_page_overflow": false
+  },
+  "market_metrics_restored": true,
+  "market_first_song_restored": true,
+  "checks": {
+    "shared_scope_persists": true,
+    "market_metrics_restored": true,
+    "market_first_song_restored": true,
+    "label_consistency_percentage": true,
+    "lifespan_release_to_last_observation": true,
+    "artist_default_is_scoped": true,
+    "unverified_artist_excluded": true,
+    "all_countries_available": true,
+    "no_page_errors": true,
+    "no_console_errors": true,
+    "no_streamlit_exceptions": true
+  },
+  "status": "passed",
+  "finished_at": "2026-12-08T10:30:21.869Z"
+}

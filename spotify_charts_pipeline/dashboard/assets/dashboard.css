@@ -1,0 +1,104 @@
+/* Keep the overview visible at standard laptop viewport sizes. */
+[data-testid="stHeader"] {
+    display: none;
+}
+[data-testid="stMainBlockContainer"] {
+    padding: 0.5rem 1.5rem 0.75rem;
+    max-width: none;
+}
+[data-testid="stVerticalBlock"] {
+    gap: 0.4rem;
+}
+[data-testid="stHeading"] h1 {
+    font-size: 1.6rem;
+    line-height: 1.2;
+    padding: 0;
+}
+[data-testid="stHeading"] h2,
+[data-testid="stHeading"] h3 {
+    font-size: 1.15rem;
+    line-height: 1.25;
+    padding: 0.1rem 0;
+}
+[data-testid="stHeading"] [data-testid="stMarkdownContainer"] {
+    margin-bottom: 0;
+}
+[data-testid="stMarkdownContainer"] p {
+    margin-bottom: 0.15rem;
+}
+[data-testid="stWidgetLabel"] p,
+[data-testid="stMetricLabel"] p {
+    font-size: 0.8rem;
+}
+[data-testid="stMetricValue"] {
+    font-size: 1.65rem;
+    line-height: 1.2;
+}
+[data-testid="stCaptionContainer"] {
+    font-size: 0.75rem;
+    line-height: 1.3;
+}
+[data-baseweb="tab-list"] {
+    gap: 1rem;
+}
+[data-baseweb="tab"] {
+    height: 2.15rem;
+    padding: 0.25rem 0;
+}
+.st-key-market-filters {
+    padding: 0.1rem 0.65rem !important;
+}
+.st-key-market-filters [data-testid="stVerticalBlock"] {
+    gap: 0.25rem;
+}
+.st-key-market-summary [data-testid="stVerticalBlock"] {
+    gap: 0.12rem;
+}
+.st-key-artist-scope {
+    padding: 0 0.45rem !important;
+    border: 2px solid #087f5b !important;
+    background: #e5f4ed;
+}
+.st-key-artist-scope [data-testid="stWidgetLabel"] p {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #075d43;
+}
+.st-key-market-track,
+.st-key-market-metrics {
+    padding: 0.25rem 0.45rem !important;
+    background: #ffffff;
+}
+.st-key-market-track [data-testid="stVerticalBlock"] {
+    gap: 0;
+}
+.st-key-market-track [data-testid="stHeading"] h3,
+.st-key-market-track [data-testid="stMarkdownContainer"] p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.st-key-market-track [data-testid="stHeading"] h3 {
+    font-size: 1rem;
+    line-height: 1.15;
+}
+.spotify-credit {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font: 0.72rem/1.3 sans-serif;
+    color: #52616b;
+}
+.spotify-credit svg {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+}
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding: 0.65rem 0.75rem;
+    }
+    [data-testid="stHeading"] h1 {
+        font-size: 1.4rem;
+    }
+}

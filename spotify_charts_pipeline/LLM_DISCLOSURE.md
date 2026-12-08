@@ -68,3 +68,59 @@ The repository link was supplied with the request.
 | 6 | LLM | Wrote the new `DATA_DICTIONARY.md` and summarised the findings and open points. |
 | 7 | Author | Asked for this disclosure document. |
 | 8 | LLM | Wrote this file. |
+
+## Dashboard extension: December 8, 2026
+
+The user requested a Streamlit dashboard for the existing Docker Compose stack.
+Codex (OpenAI) assisted with the dashboard, snapshot publisher, DAG integration, tests, and documentation.
+The dashboard uses the existing gold models and SQL metric definitions.
+The dbt models and five example SQL files remain unchanged.
+
+The assistant used `dashboard_lecture.pdf` as reference material for chart choice, metric scope, filters, and data freshness.
+The assistant ran container tests and queries against the actual warehouse.
+The [dashboard validation record](dashboard/validation.md) records the results and verification limits.
+
+The user then supplied detailed interface feedback.
+Codex assisted with source refresh, country flags, Spotify artwork, artist colors, readable tables, and revised metric comparisons.
+The assistant checked the interface with a local Chromium browser and tested one source refresh through the actual dashboard button.
+The dashboard guide records the new controls and environment requirements.
+
+The user also requested an Estonian artist filter, tab navigation, and filters beside the results.
+Codex assisted with the verified artist list, source references, exact identifier filters, interface changes, and tests.
+The artist list does not establish complete coverage of Estonian artists.
+
+The user then requested less empty space and charts within the initial laptop viewport.
+Codex assisted with the compact layout, expandable detail tables, and browser measurements at laptop viewport sizes.
+The assistant checked title spacing, chart labels, chart legends, and mobile overflow.
+
+The user requested song titles after the bars and a clearer comparison with the previous week.
+Codex assisted with adjacent comparison bars and a shared Estonian artist filter across all five views.
+The assistant compared each view with the README business questions.
+The changes add a presence-points result, a consistency-percentage chart, a cross-country breakout option, and the existing release-duration summary field.
+
+The user then requested visible filter rows and a clearer artist reach comparison.
+Codex assisted with country bars, flags, a local Natural Earth map, and an Estonian artist overview.
+The overview uses credited-song streams to compare domestic and foreign chart presence.
+Artist totals include the full streams of shared song credits.
+Market totals count each song observation once.
+The selected-artist view retains the original presence-points definition.
+The assistant added query tests and browser checks for both reach views and the country filters.
+
+The user then requested grouped tabs, a visible artist scope, chart-local scale controls, and a clearer top-song card.
+Codex assisted with three navigation groups that retain all five original analyses.
+The assistant added a monthly label heatmap with first-hit counts and consistency percentages.
+The monthly query preserves full-history first-hit dates, observed-month denominators, and the selected artist scope.
+The assistant updated interface tests and the warehouse validator for the grouped navigation.
+Each combined page displays both related analyses without a second navigation control.
+The user then requested removal of the logarithmic trend option and a metric guide below the charts.
+Codex assisted with those changes and placed the Estonian flag inside the artist scope label.
+The user requested a code audit and an extension to the root README.
+The audit removed unused code and identified filter state loss after a page change.
+The assistant added persistent filter keys and a regression test.
+The audit also corrected chart freshness metadata to use the full daily source through a read-only raw database attachment.
+The assistant verified that correction without a new publication.
+The assistant reformatted the Data updates menu into snapshot details and source update controls.
+The root README now explains the Streamlit choice, dashboard architecture, setup requirements, and deployment considerations.
+The assistant also created [CHAT_HISTORY.md](CHAT_HISTORY.md) at the user's request.
+That document follows the earlier project history format and groups the dashboard work into three stages.
+It identifies the account as a condensed reconstruction, not a verbatim transcript.

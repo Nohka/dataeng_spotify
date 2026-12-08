@@ -1,0 +1,251 @@
+[
+  {
+    "Command": "\"docker-entrypoint.s\u2026\"",
+    "CreatedAt": "2026-11-24 13:44:53 +0200 EET",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "2c7ee822fbce",
+    "Image": "postgres:16.4",
+    "Labels": "com.docker.compose.container-number=1,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,com.docker.compose.service=airflow-db,com.docker.compose.version=2.29.1,com.docker.compose.config-hash=49d9070e81a3dbd61e5cb9c9ddbdef86ea35c21c5229661b6bf35713f3572cf6,com.docker.compose.depends_on=,com.docker.compose.image=sha256:6b14e73a48cf2518aeb37e8b758a907473bcc72727297a7353a665afa069ef10,com.docker.compose.oneoff=False,com.docker.compose.project=spotify_charts_pipeline",
+    "LocalVolumes": "1",
+    "Mounts": "spotify_charts\u2026",
+    "Name": "airflow-db",
+    "Names": "airflow-db",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "5432/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "",
+        "TargetPort": 5432,
+        "PublishedPort": 0,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "13 days ago",
+    "Service": "airflow-db",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 3 days (healthy)"
+  },
+  {
+    "Command": "\"/bin/bash -c 'set -\u2026\"",
+    "CreatedAt": "2026-12-08 10:30:29 +0200 EET",
+    "ExitCode": 0,
+    "Health": "",
+    "ID": "d833c6450b81",
+    "Image": "spotify-airflow:2.8.1",
+    "Labels": "org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.version=2.8.1,com.docker.compose.container-number=1,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,org.apache.airflow.main-image.commit-sha=c0ffa9c5d96625c68ded9562632674ed366b5eb3,org.opencontainers.image.created=,org.opencontainers.image.documentation=https://airflow.apache.org/docs/docker-stack/index.html,com.docker.compose.replace=f4105527086ce2916f66c5ce01dc15c8ec8dcb299aced11c290be3a2011ff1c3,org.opencontainers.image.title=Production Airflow Image,com.docker.compose.depends_on=raw-db:service_healthy:false,airflow-db:service_healthy:false,com.docker.compose.project=spotify_charts_pipeline,org.apache.airflow.distro=debian,org.apache.airflow.version=2.8.1,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,org.apache.airflow.module=airflow,org.opencontainers.image.authors=dev@airflow.apache.org,org.opencontainers.image.description=Reference, production-ready Apache Airflow image,com.docker.compose.oneoff=False,com.docker.compose.version=2.29.1,com.docker.compose.image=sha256:15ed465eed157f129e65acd266c0ddc60043de961c92f927e1831f8bb15a8dfc,org.apache.airflow.component=airflow,org.apache.airflow.main-image.build-id=,org.opencontainers.image.revision=c0ffa9c5d96625c68ded9562632674ed366b5eb3,org.opencontainers.image.vendor=Apache Software Foundation,org.apache.airflow.image=airflow,org.opencontainers.image.url=https://airflow.apache.org,com.docker.compose.config-hash=33e39a94f5f4f649f7808ebb8e94ed62b69e4dd5a55dd74b357b000d2dbcd650,com.docker.compose.service=airflow-init,org.apache.airflow.uid=50000,org.opencontainers.image.ref.name=airflow,org.opencontainers.image.source=https://github.com/apache/airflow",
+    "LocalVolumes": "0",
+    "Mounts": "/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026",
+    "Name": "airflow-init",
+    "Names": "airflow-init",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [],
+    "RunningFor": "About an hour ago",
+    "Service": "airflow-init",
+    "Size": "0B",
+    "State": "exited",
+    "Status": "Exited (0) About an hour ago"
+  },
+  {
+    "Command": "\"/usr/bin/dumb-init \u2026\"",
+    "CreatedAt": "2026-12-08 10:30:29 +0200 EET",
+    "ExitCode": 0,
+    "Health": "",
+    "ID": "38e25a562f64",
+    "Image": "spotify-airflow:2.8.1",
+    "Labels": "org.opencontainers.image.created=,org.opencontainers.image.documentation=https://airflow.apache.org/docs/docker-stack/index.html,com.docker.compose.replace=b6583ee34ed07a2ec78b87030e326722c19618db7b6fa334adcdba501b424fab,org.apache.airflow.main-image.commit-sha=c0ffa9c5d96625c68ded9562632674ed366b5eb3,org.apache.airflow.uid=50000,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.ref.name=airflow,org.opencontainers.image.url=https://airflow.apache.org,org.opencontainers.image.vendor=Apache Software Foundation,com.docker.compose.depends_on=airflow-db:service_healthy:false,raw-db:service_healthy:false,airflow-init:service_completed_successfully:false,com.docker.compose.image=sha256:15ed465eed157f129e65acd266c0ddc60043de961c92f927e1831f8bb15a8dfc,org.opencontainers.image.description=Reference, production-ready Apache Airflow image,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,org.apache.airflow.component=airflow,org.apache.airflow.main-image.build-id=,org.apache.airflow.image=airflow,org.opencontainers.image.authors=dev@airflow.apache.org,org.opencontainers.image.title=Production Airflow Image,com.docker.compose.container-number=1,com.docker.compose.project=spotify_charts_pipeline,org.apache.airflow.distro=debian,com.docker.compose.config-hash=9ff90d29df144ce73ed8320fcf712049ccfbff2bb1a2f11acbcc91c32b557134,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,org.opencontainers.image.source=https://github.com/apache/airflow,org.opencontainers.image.revision=c0ffa9c5d96625c68ded9562632674ed366b5eb3,com.docker.compose.oneoff=False,org.apache.airflow.module=airflow,org.apache.airflow.version=2.8.1,com.docker.compose.service=airflow-scheduler,com.docker.compose.version=2.29.1,org.opencontainers.image.version=2.8.1",
+    "LocalVolumes": "0",
+    "Mounts": "/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026",
+    "Name": "airflow-scheduler",
+    "Names": "airflow-scheduler",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "8080/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "",
+        "TargetPort": 8080,
+        "PublishedPort": 0,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "About an hour ago",
+    "Service": "airflow-scheduler",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up About an hour"
+  },
+  {
+    "Command": "\"/usr/bin/dumb-init \u2026\"",
+    "CreatedAt": "2026-12-08 10:30:29 +0200 EET",
+    "ExitCode": 0,
+    "Health": "",
+    "ID": "49bce78e4b89",
+    "Image": "spotify-airflow:2.8.1",
+    "Labels": "org.opencontainers.image.authors=dev@airflow.apache.org,org.opencontainers.image.title=Production Airflow Image,org.opencontainers.image.vendor=Apache Software Foundation,com.docker.compose.project=spotify_charts_pipeline,org.opencontainers.image.revision=c0ffa9c5d96625c68ded9562632674ed366b5eb3,org.opencontainers.image.url=https://airflow.apache.org,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.source=https://github.com/apache/airflow,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,org.apache.airflow.module=airflow,org.apache.airflow.uid=50000,org.apache.airflow.image=airflow,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,com.docker.compose.replace=c330fee6c11efa39ce3189d175bd98cf56013c07425236bac84afecbc751f2b7,org.apache.airflow.version=2.8.1,org.opencontainers.image.documentation=https://airflow.apache.org/docs/docker-stack/index.html,com.docker.compose.image=sha256:15ed465eed157f129e65acd266c0ddc60043de961c92f927e1831f8bb15a8dfc,com.docker.compose.version=2.29.1,org.apache.airflow.main-image.commit-sha=c0ffa9c5d96625c68ded9562632674ed366b5eb3,com.docker.compose.config-hash=409c4c1a8a2ea3863d9f8a11639d6b0bee58aa7e7c1bd482f970ce0193188856,com.docker.compose.oneoff=False,com.docker.compose.service=airflow-webserver,org.opencontainers.image.created=,org.opencontainers.image.description=Reference, production-ready Apache Airflow image,org.opencontainers.image.ref.name=airflow,com.docker.compose.depends_on=airflow-init:service_completed_successfully:false,airflow-db:service_healthy:false,raw-db:service_healthy:false,org.apache.airflow.component=airflow,org.apache.airflow.distro=debian,org.apache.airflow.main-image.build-id=,org.opencontainers.image.version=2.8.1,com.docker.compose.container-number=1",
+    "LocalVolumes": "0",
+    "Mounts": "/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026,/mnt/ssd-stora\u2026",
+    "Name": "airflow-webserver",
+    "Names": "airflow-webserver",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "0.0.0.0:8080->8080/tcp, :::8080->8080/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "0.0.0.0",
+        "TargetPort": 8080,
+        "PublishedPort": 8080,
+        "Protocol": "tcp"
+      },
+      {
+        "URL": "::",
+        "TargetPort": 8080,
+        "PublishedPort": 8080,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "About an hour ago",
+    "Service": "airflow-webserver",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up About an hour"
+  },
+  {
+    "Command": "\"./launch-product.sh\"",
+    "CreatedAt": "2026-11-24 13:44:53 +0200 EET",
+    "ExitCode": 0,
+    "Health": "",
+    "ID": "4b8ac5b42ff1",
+    "Image": "dbeaver/cloudbeaver:26.2.3",
+    "Labels": "com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,com.docker.compose.service=cloudbeaver,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:d6fb43d81cabbdca13d3906eb6653772bd50213492f7fb0a44146c7d159d900a,org.opencontainers.image.version=24.04,com.docker.compose.config-hash=0030a165d622edc42488ed7444b7620db119c57047f5ff0b9badc735211fb1dc,com.docker.compose.project=spotify_charts_pipeline,com.docker.compose.version=2.29.1",
+    "LocalVolumes": "1",
+    "Mounts": "/mnt/ssd-stora\u2026,spotify_charts\u2026",
+    "Name": "cloudbeaver",
+    "Names": "cloudbeaver",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "0.0.0.0:8978->8978/tcp, :::8978->8978/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "0.0.0.0",
+        "TargetPort": 8978,
+        "PublishedPort": 8978,
+        "Protocol": "tcp"
+      },
+      {
+        "URL": "::",
+        "TargetPort": 8978,
+        "PublishedPort": 8978,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "13 days ago",
+    "Service": "cloudbeaver",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 3 days"
+  },
+  {
+    "Command": "\"docker-entrypoint.s\u2026\"",
+    "CreatedAt": "2026-11-24 13:44:53 +0200 EET",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "8479d9c1676b",
+    "Image": "postgres:16.4",
+    "Labels": "com.docker.compose.config-hash=bfed84b4b1e970059b53919abb76f241ccf4401285f12fd803b05e6a3e4804de,com.docker.compose.image=sha256:6b14e73a48cf2518aeb37e8b758a907473bcc72727297a7353a665afa069ef10,com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,com.docker.compose.service=raw-db,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.project=spotify_charts_pipeline,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,com.docker.compose.version=2.29.1",
+    "LocalVolumes": "1",
+    "Mounts": "/mnt/ssd-stora\u2026,spotify_charts\u2026",
+    "Name": "raw-db",
+    "Names": "raw-db",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "0.0.0.0:5433->5432/tcp, :::5433->5432/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "0.0.0.0",
+        "TargetPort": 5432,
+        "PublishedPort": 5433,
+        "Protocol": "tcp"
+      },
+      {
+        "URL": "::",
+        "TargetPort": 5432,
+        "PublishedPort": 5433,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "13 days ago",
+    "Service": "raw-db",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 3 days (healthy)"
+  },
+  {
+    "Command": "\"streamlit run app.p\u2026\"",
+    "CreatedAt": "2026-12-08 11:54:39 +0200 EET",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "748c6aa1a57f",
+    "Image": "spotify-dashboard:local",
+    "Labels": "com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,com.docker.compose.version=2.29.1,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,com.docker.compose.replace=afea09a6cf3d17660e84a15a794b74b20a7bc8e7653f8f5486db3247400a0561,com.docker.compose.service=dashboard,com.docker.compose.config-hash=f65ad0660935d5a7e2ff4e3479ecc6808b8170686234e9979428915344d47be0,com.docker.compose.image=sha256:f891380f357cdf186fb6b2b55f618a8268c77d4082297327fcd043325e4170ec,com.docker.compose.project=spotify_charts_pipeline",
+    "LocalVolumes": "0",
+    "Mounts": "/mnt/ssd-stora\u2026",
+    "Name": "spotify_charts_pipeline-dashboard-1",
+    "Names": "spotify_charts_pipeline-dashboard-1",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "0.0.0.0:8501->8501/tcp, :::8501->8501/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "0.0.0.0",
+        "TargetPort": 8501,
+        "PublishedPort": 8501,
+        "Protocol": "tcp"
+      },
+      {
+        "URL": "::",
+        "TargetPort": 8501,
+        "PublishedPort": 8501,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "About a minute ago",
+    "Service": "dashboard",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up About a minute (healthy)"
+  },
+  {
+    "Command": "\"python /opt/airflow\u2026\"",
+    "CreatedAt": "2026-12-08 11:29:26 +0200 EET",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "d7587eac1724",
+    "Image": "spotify-airflow:2.8.1",
+    "Labels": "org.apache.airflow.main-image.commit-sha=c0ffa9c5d96625c68ded9562632674ed366b5eb3,org.opencontainers.image.documentation=https://airflow.apache.org/docs/docker-stack/index.html,org.opencontainers.image.version=2.8.1,org.apache.airflow.main-image.build-id=,org.apache.airflow.module=airflow,org.opencontainers.image.source=https://github.com/apache/airflow,com.docker.compose.image=sha256:15ed465eed157f129e65acd266c0ddc60043de961c92f927e1831f8bb15a8dfc,com.docker.compose.project=spotify_charts_pipeline,com.docker.compose.project.config_files=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline/compose.yml,org.apache.airflow.distro=debian,com.docker.compose.version=2.29.1,org.apache.airflow.component=airflow,org.opencontainers.image.licenses=Apache-2.0,org.opencontainers.image.revision=c0ffa9c5d96625c68ded9562632674ed366b5eb3,org.opencontainers.image.authors=dev@airflow.apache.org,org.opencontainers.image.url=https://airflow.apache.org,com.docker.compose.container-number=1,com.docker.compose.project.working_dir=/mnt/ssd-storage/home/ad.goswift.eu/tarvo.m/__dataengSpotify/spotify_charts_pipeline,com.docker.compose.service=dashboard-refresh,org.apache.airflow.uid=50000,org.opencontainers.image.title=Production Airflow Image,com.docker.compose.oneoff=False,com.docker.compose.replace=236654f56893bf3d730fa976fbb555cdf61f024a7978781180bb2ddbeec385b4,org.opencontainers.image.description=Reference, production-ready Apache Airflow image,org.opencontainers.image.ref.name=airflow,com.docker.compose.config-hash=979ec75363c7129d7d40e492a7875b1d616707165ee8084ce7c8ec512c54e8ec,com.docker.compose.depends_on=,org.apache.airflow.version=2.8.1,org.apache.airflow.image=airflow,org.opencontainers.image.created=,org.opencontainers.image.vendor=Apache Software Foundation",
+    "LocalVolumes": "0",
+    "Mounts": "/mnt/ssd-stora\u2026",
+    "Name": "spotify_charts_pipeline-dashboard-refresh-1",
+    "Names": "spotify_charts_pipeline-dashboard-refresh-1",
+    "Networks": "spotify_charts_pipeline_default",
+    "Ports": "8080/tcp",
+    "Project": "spotify_charts_pipeline",
+    "Publishers": [
+      {
+        "URL": "",
+        "TargetPort": 8080,
+        "PublishedPort": 0,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "26 minutes ago",
+    "Service": "dashboard-refresh",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 26 minutes (healthy)"
+  }
+]

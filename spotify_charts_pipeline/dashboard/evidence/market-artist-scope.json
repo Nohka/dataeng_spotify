@@ -1,0 +1,160 @@
+{
+  "snapshot_id": "4a9842368c874fd09ab4cafa142db75a",
+  "country_code": "ee",
+  "week_start": "2026-11-30",
+  "verified_artist_profiles": 148,
+  "scopes": {
+    "all_artists": {
+      "summary": [
+        {
+          "week_start": "2026-11-23T00:00:00.000",
+          "chart_streams": 2141583.0,
+          "charted_songs": 286
+        },
+        {
+          "week_start": "2026-11-30T00:00:00.000",
+          "chart_streams": 2283109.0,
+          "charted_songs": 278
+        }
+      ],
+      "top_songs": [
+        {
+          "market_stream_rank": 1,
+          "track_name": "Last Christmas",
+          "artist_names": "Wham!",
+          "weekly_streams": 34295.0
+        },
+        {
+          "market_stream_rank": 2,
+          "track_name": "All I Want for Christmas Is You",
+          "artist_names": "Mariah Carey",
+          "weekly_streams": 30119.0
+        },
+        {
+          "market_stream_rank": 3,
+          "track_name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+          "artist_names": "Justice|Tame Impala|SZA|Grand Theft Auto VI|King Gizzard & The Lizard Wizard",
+          "weekly_streams": 27746.0
+        },
+        {
+          "market_stream_rank": 4,
+          "track_name": "ütle mulle",
+          "artist_names": "säm",
+          "weekly_streams": 27251.0
+        },
+        {
+          "market_stream_rank": 5,
+          "track_name": "PÕMM",
+          "artist_names": "PRODIGYBOYS|LEGEND",
+          "weekly_streams": 25716.0
+        },
+        {
+          "market_stream_rank": 6,
+          "track_name": "Snowman",
+          "artist_names": "Sia",
+          "weekly_streams": 25171.0
+        },
+        {
+          "market_stream_rank": 7,
+          "track_name": "esmaspäev",
+          "artist_names": "säm",
+          "weekly_streams": 25144.0
+        },
+        {
+          "market_stream_rank": 8,
+          "track_name": "Jingle Bell Rock",
+          "artist_names": "Bobby Helms",
+          "weekly_streams": 24060.0
+        },
+        {
+          "market_stream_rank": 9,
+          "track_name": "Rockin' Around The Christmas Tree",
+          "artist_names": "Brenda Lee",
+          "weekly_streams": 23947.0
+        },
+        {
+          "market_stream_rank": 10,
+          "track_name": "kesselaid",
+          "artist_names": "nublu|TIEF CITY 44",
+          "weekly_streams": 23878.0
+        }
+      ]
+    },
+    "estonian_artists": {
+      "summary": [
+        {
+          "week_start": "2026-11-23T00:00:00.000",
+          "chart_streams": 787582.0,
+          "charted_songs": 83
+        },
+        {
+          "week_start": "2026-11-30T00:00:00.000",
+          "chart_streams": 707492.0,
+          "charted_songs": 75
+        }
+      ],
+      "top_songs": [
+        {
+          "market_stream_rank": 4,
+          "track_name": "ütle mulle",
+          "artist_names": "säm",
+          "weekly_streams": 27251.0
+        },
+        {
+          "market_stream_rank": 7,
+          "track_name": "esmaspäev",
+          "artist_names": "säm",
+          "weekly_streams": 25144.0
+        },
+        {
+          "market_stream_rank": 10,
+          "track_name": "kesselaid",
+          "artist_names": "nublu|TIEF CITY 44",
+          "weekly_streams": 23878.0
+        },
+        {
+          "market_stream_rank": 13,
+          "track_name": "Igavene",
+          "artist_names": "SADU",
+          "weekly_streams": 23043.0
+        },
+        {
+          "market_stream_rank": 16,
+          "track_name": "p õ u d",
+          "artist_names": "SADU",
+          "weekly_streams": 19989.0
+        },
+        {
+          "market_stream_rank": 18,
+          "track_name": "n ä e m e . v e e l",
+          "artist_names": "SADU",
+          "weekly_streams": 19440.0
+        },
+        {
+          "market_stream_rank": 19,
+          "track_name": "lainte laul",
+          "artist_names": "nublu|TIEF CITY 44",
+          "weekly_streams": 19321.0
+        },
+        {
+          "market_stream_rank": 20,
+          "track_name": "rongikupee",
+          "artist_names": "säm",
+          "weekly_streams": 18728.0
+        },
+        {
+          "market_stream_rank": 24,
+          "track_name": "maolensinu",
+          "artist_names": "säm",
+          "weekly_streams": 16766.0
+        },
+        {
+          "market_stream_rank": 25,
+          "track_name": "Jagamise aeg",
+          "artist_names": "Karl-Erik Taukar|KOIT TOOME|Kermo Murel",
+          "weekly_streams": 16662.0
+        }
+      ]
+    }
+  }
+}

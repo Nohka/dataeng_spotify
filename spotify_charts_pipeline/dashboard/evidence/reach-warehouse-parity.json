@@ -1,0 +1,405 @@
+{
+  "snapshot_id": "4a9842368c874fd09ab4cafa142db75a",
+  "sql_parity": {
+    "q1_artist_strongest_country.sql": {
+      "rows": 5,
+      "matches": true
+    },
+    "q2_hottest_song_estonia.sql": {
+      "rows": 5,
+      "matches": true
+    },
+    "q3_labels_consistent_hits.sql": {
+      "rows": 10,
+      "matches": true
+    },
+    "q4_breakout_songs.sql": {
+      "rows": 10,
+      "matches": true
+    },
+    "q5_chart_lifespan_by_country.sql": {
+      "rows": 73,
+      "matches": true
+    }
+  },
+  "parameterized_sql_parity": {
+    "Q2": {
+      "rows": 5,
+      "matches": true,
+      "columns": [
+        "week_start",
+        "streams_rank_in_week",
+        "track_name",
+        "artist_names",
+        "weekly_streams",
+        "best_rank",
+        "stream_growth_pct_wow"
+      ],
+      "country": "ee",
+      "week": "2026-11-30"
+    },
+    "Q3": {
+      "rows": 10,
+      "matches": true,
+      "columns": [
+        "label_name",
+        "hit_songs",
+        "months_with_new_hit",
+        "months_in_period",
+        "pct_months_with_new_hit"
+      ],
+      "first_month": "2025-12-01",
+      "last_month": "2026-11-01"
+    },
+    "Q4": {
+      "rows": 10,
+      "matches": true,
+      "columns": [
+        "week_start",
+        "country_name",
+        "track_name",
+        "artist_names",
+        "prev_week_best_rank",
+        "best_rank",
+        "prev_week_streams",
+        "weekly_streams",
+        "stream_gain_wow"
+      ],
+      "countries": "All non-global countries",
+      "week": "2026-11-30"
+    },
+    "Q5": {
+      "rows": 73,
+      "matches": true,
+      "columns": [
+        "country_name",
+        "songs",
+        "median_chart_days",
+        "median_days_release_to_exit",
+        "median_days_release_to_entry",
+        "avg_chart_days"
+      ],
+      "first_release": "2026-01-01",
+      "last_release": "2026-12-06",
+      "completed_histories_only": true
+    },
+    "Q1": {
+      "rows": 5,
+      "matches": true,
+      "columns": [
+        "country_name",
+        "chart_days",
+        "best_rank",
+        "avg_rank",
+        "presence_points"
+      ],
+      "artist_uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+      "complete_weeks_only": false,
+      "note": "Compare the original top-five country results for this artist. The original SQL permits the global chart. This comparison excludes it."
+    }
+  },
+  "parameterized_top_songs_match_q2": true,
+  "dashboard_views_by_artist_scope": {
+    "All artists": {
+      "Market overview": {
+        "exceptions": 0,
+        "table_rows": 10,
+        "table_row_counts": [
+          10
+        ],
+        "metrics": [
+          {
+            "label": "Chart streams",
+            "value": "2,283,109",
+            "delta": ""
+          },
+          {
+            "label": "Charted songs",
+            "value": "278",
+            "delta": ""
+          },
+          {
+            "label": "Change from previous week",
+            "value": "+6.6%",
+            "delta": ""
+          }
+        ],
+        "information": []
+      },
+      "Breakouts": {
+        "exceptions": 0,
+        "table_rows": 10,
+        "table_row_counts": [
+          10
+        ],
+        "metrics": [],
+        "information": []
+      },
+      "Artist reach": {
+        "exceptions": 0,
+        "table_rows": 70,
+        "table_row_counts": [
+          70
+        ],
+        "metrics": [
+          {
+            "label": "Strongest country",
+            "value": "\ud83c\uddf5\ud83c\udded Philippines",
+            "delta": ""
+          },
+          {
+            "label": "Countries with chart presence",
+            "value": "70",
+            "delta": ""
+          }
+        ],
+        "information": []
+      },
+      "Label consistency": {
+        "exceptions": 0,
+        "table_rows": 20,
+        "table_row_counts": [
+          20
+        ],
+        "metrics": [
+          {
+            "label": "Observed months in the selected period",
+            "value": "12",
+            "delta": ""
+          }
+        ],
+        "information": []
+      },
+      "Chart lifespan": {
+        "exceptions": 0,
+        "table_rows": 1,
+        "table_row_counts": [
+          1,
+          20
+        ],
+        "metrics": [
+          {
+            "label": "Song\u2013country histories",
+            "value": "595",
+            "delta": ""
+          },
+          {
+            "label": "Completed observed histories",
+            "value": "534",
+            "delta": ""
+          },
+          {
+            "label": "Still active at the last observation",
+            "value": "10.3%",
+            "delta": ""
+          }
+        ],
+        "information": []
+      }
+    },
+    "Only Estonian artists": {
+      "Market overview": {
+        "exceptions": 0,
+        "table_rows": 10,
+        "table_row_counts": [
+          10
+        ],
+        "metrics": [
+          {
+            "label": "Chart streams",
+            "value": "707,492",
+            "delta": ""
+          },
+          {
+            "label": "Charted songs",
+            "value": "75",
+            "delta": ""
+          },
+          {
+            "label": "Change from previous week",
+            "value": "-10.2%",
+            "delta": ""
+          }
+        ],
+        "information": []
+      },
+      "Breakouts": {
+        "exceptions": 0,
+        "table_rows": 10,
+        "table_row_counts": [
+          10
+        ],
+        "metrics": [],
+        "information": []
+      },
+      "Artist reach": {
+        "exceptions": 0,
+        "table_rows": 46,
+        "table_row_counts": [
+          46
+        ],
+        "metrics": [
+          {
+            "label": "Artists with charted songs",
+            "value": "46",
+            "delta": ""
+          },
+          {
+            "label": "Foreign chart markets",
+            "value": "5",
+            "delta": ""
+          },
+          {
+            "label": "Foreign chart streams",
+            "value": "322,497",
+            "delta": ""
+          },
+          {
+            "label": "Foreign share of chart streams",
+            "value": "0.61%",
+            "delta": ""
+          }
+        ],
+        "information": []
+      },
+      "Label consistency": {
+        "exceptions": 0,
+        "table_rows": 15,
+        "table_row_counts": [
+          15
+        ],
+        "metrics": [
+          {
+            "label": "Observed months in the selected period",
+            "value": "12",
+            "delta": ""
+          }
+        ],
+        "information": []
+      },
+      "Chart lifespan": {
+        "exceptions": 0,
+        "table_rows": 1,
+        "table_row_counts": [
+          1,
+          20
+        ],
+        "metrics": [
+          {
+            "label": "Song\u2013country histories",
+            "value": "108",
+            "delta": ""
+          },
+          {
+            "label": "Completed observed histories",
+            "value": "80",
+            "delta": ""
+          },
+          {
+            "label": "Still active at the last observation",
+            "value": "25.9%",
+            "delta": ""
+          }
+        ],
+        "information": []
+      }
+    }
+  },
+  "dashboard_views": {
+    "Market overview": {
+      "exceptions": 0,
+      "table_rows": 10,
+      "table_row_counts": [
+        10
+      ],
+      "metrics": [
+        {
+          "label": "Chart streams",
+          "value": "2,283,109",
+          "delta": ""
+        },
+        {
+          "label": "Charted songs",
+          "value": "278",
+          "delta": ""
+        },
+        {
+          "label": "Change from previous week",
+          "value": "+6.6%",
+          "delta": ""
+        }
+      ],
+      "information": []
+    },
+    "Breakouts": {
+      "exceptions": 0,
+      "table_rows": 10,
+      "table_row_counts": [
+        10
+      ],
+      "metrics": [],
+      "information": []
+    },
+    "Artist reach": {
+      "exceptions": 0,
+      "table_rows": 70,
+      "table_row_counts": [
+        70
+      ],
+      "metrics": [
+        {
+          "label": "Strongest country",
+          "value": "\ud83c\uddf5\ud83c\udded Philippines",
+          "delta": ""
+        },
+        {
+          "label": "Countries with chart presence",
+          "value": "70",
+          "delta": ""
+        }
+      ],
+      "information": []
+    },
+    "Label consistency": {
+      "exceptions": 0,
+      "table_rows": 20,
+      "table_row_counts": [
+        20
+      ],
+      "metrics": [
+        {
+          "label": "Observed months in the selected period",
+          "value": "12",
+          "delta": ""
+        }
+      ],
+      "information": []
+    },
+    "Chart lifespan": {
+      "exceptions": 0,
+      "table_rows": 1,
+      "table_row_counts": [
+        1,
+        20
+      ],
+      "metrics": [
+        {
+          "label": "Song\u2013country histories",
+          "value": "595",
+          "delta": ""
+        },
+        {
+          "label": "Completed observed histories",
+          "value": "534",
+          "delta": ""
+        },
+        {
+          "label": "Still active at the last observation",
+          "value": "10.3%",
+          "delta": ""
+        }
+      ],
+      "information": []
+    }
+  }
+}

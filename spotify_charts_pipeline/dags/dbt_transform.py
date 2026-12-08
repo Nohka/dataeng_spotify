@@ -1,6 +1,6 @@
 """dbt transformations: builds and tests the warehouse from the raw Postgres tables.
 
-    dbt_build
+    dbt_build -> publish_dashboard
 
   * dbt_build   runs `dbt build` in the DuckDB warehouse, in dependency order: creates the silver
                 models (stg, int) as views and the gold models (mart, dim) as tables, and runs
@@ -58,3 +58,15 @@ with DAG(
         retries=3,
         retry_delay=timedelta(minutes=10),
     )
+
+    t_publish = BashOperator(
+        task_id="publish_dashboard",
+        bash_command="python /opt/airflow/scripts/publish_dashboard.py",
+        env={
+            "DASHBOARD_DAG_RUN_ID": "{{ run_id }}",
+            "DASHBOARD_DATASET_VERSION": "{{ dag_run.conf.get('dataset_version', '') }}",
+        },
+        append_env=True,
+    )
+
+    t_dbt >> t_publish

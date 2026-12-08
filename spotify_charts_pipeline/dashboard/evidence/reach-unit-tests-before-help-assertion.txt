@@ -1,0 +1,131 @@
+2026-12-08 10:44:03.099 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-08 10:44:03.101 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+test_all_scoped_queries_bind_untrusted_identifiers (test_all_artist_scopes.AllArtistScopeTests.test_all_scoped_queries_bind_untrusted_identifiers) ... ok
+test_artist_reach_filters_the_artist_but_preserves_all_observed_country_weeks (test_all_artist_scopes.AllArtistScopeTests.test_artist_reach_filters_the_artist_but_preserves_all_observed_country_weeks) ... ok
+test_artist_search_only_returns_exact_verified_profiles (test_all_artist_scopes.AllArtistScopeTests.test_artist_search_only_returns_exact_verified_profiles) ... ok
+test_breakout_scope_includes_a_collaboration_and_excludes_uri_substrings (test_all_artist_scopes.AllArtistScopeTests.test_breakout_scope_includes_a_collaboration_and_excludes_uri_substrings) ... ok
+test_cross_country_breakouts_keep_country_completeness_and_exclude_global (test_all_artist_scopes.AllArtistScopeTests.test_cross_country_breakouts_keep_country_completeness_and_exclude_global) ... ok
+test_default_queries_match_an_explicit_unfiltered_scope (test_all_artist_scopes.AllArtistScopeTests.test_default_queries_match_an_explicit_unfiltered_scope) ... ok
+test_empty_verified_list_returns_no_rows_in_every_view (test_all_artist_scopes.AllArtistScopeTests.test_empty_verified_list_returns_no_rows_in_every_view) ... ok
+test_label_scope_keeps_first_hit_dates_and_all_observed_months (test_all_artist_scopes.AllArtistScopeTests.test_label_scope_keeps_first_hit_dates_and_all_observed_months) ... ok
+test_lifespan_distribution_denominator_uses_scoped_histories_in_each_country (test_all_artist_scopes.AllArtistScopeTests.test_lifespan_distribution_denominator_uses_scoped_histories_in_each_country) ... ok
+test_lifespan_scope_keeps_release_cohorts_and_chart_status (test_all_artist_scopes.AllArtistScopeTests.test_lifespan_scope_keeps_release_cohorts_and_chart_status) ... ok
+test_a_credited_guest_includes_the_collaboration_without_a_substring_match (test_artist_origin_filter.ArtistOriginFilterTests.test_a_credited_guest_includes_the_collaboration_without_a_substring_match) ... ok
+test_artist_identifiers_remain_bound_values (test_artist_origin_filter.ArtistOriginFilterTests.test_artist_identifiers_remain_bound_values) ... ok
+test_empty_verified_list_returns_no_market_rows (test_artist_origin_filter.ArtistOriginFilterTests.test_empty_verified_list_returns_no_market_rows) ... ok
+test_existing_label_and_artist_filters_remain_intersections (test_artist_origin_filter.ArtistOriginFilterTests.test_existing_label_and_artist_filters_remain_intersections) ... ok
+test_missing_artist_credits_do_not_match (test_artist_origin_filter.ArtistOriginFilterTests.test_missing_artist_credits_do_not_match) ... ok
+test_multiple_verified_artists_match_any_credit (test_artist_origin_filter.ArtistOriginFilterTests.test_multiple_verified_artists_match_any_credit) ... ok
+test_none_keeps_all_artists (test_artist_origin_filter.ArtistOriginFilterTests.test_none_keeps_all_artists) ... ok
+test_summary_and_trend_apply_the_same_filter_before_totals (test_artist_origin_filter.ArtistOriginFilterTests.test_summary_and_trend_apply_the_same_filter_before_totals) ... ok
+test_verified_filter_applies_before_the_limit (test_artist_origin_filter.ArtistOriginFilterTests.test_verified_filter_applies_before_the_limit) ... ok
+test_invalid_identifiers_do_not_enable_an_unverified_scope (test_artist_scope.ArtistScopeTests.test_invalid_identifiers_do_not_enable_an_unverified_scope) ... ok
+test_missing_or_empty_list_does_not_become_all_artists (test_artist_scope.ArtistScopeTests.test_missing_or_empty_list_does_not_become_all_artists) ... ok
+test_missing_provenance_does_not_enable_the_scope (test_artist_scope.ArtistScopeTests.test_missing_provenance_does_not_enable_the_scope) ... ok
+test_verified_identifiers_remain_exact_and_unique (test_artist_scope.ArtistScopeTests.test_verified_identifiers_remain_exact_and_unique) ... ok
+test_artist_metadata_returns_a_portrait_and_artist_link (test_artwork.ArtworkTests.test_artist_metadata_returns_a_portrait_and_artist_link) ... 2026-12-08 10:44:04.631 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-08 10:44:04.632 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+ok
+test_empty_tables_keep_their_schema (test_artwork.ArtworkTests.test_empty_tables_keep_their_schema) ... ok
+test_enrichment_limits_requests_to_50_rows_and_four_workers (test_artwork.ArtworkTests.test_enrichment_limits_requests_to_50_rows_and_four_workers) ... ok
+test_enrichment_preserves_input_and_deduplicates_displayed_tracks (test_artwork.ArtworkTests.test_enrichment_preserves_input_and_deduplicates_displayed_tracks) ... ok
+test_errors_use_an_empty_image_and_preserve_a_safe_spotify_link (test_artwork.ArtworkTests.test_errors_use_an_empty_image_and_preserve_a_safe_spotify_link) ... ok
+test_invalid_identifiers_never_open_a_network_connection (test_artwork.ArtworkTests.test_invalid_identifiers_never_open_a_network_connection) ... ok
+test_invalid_json_and_large_responses_use_the_fallback (test_artwork.ArtworkTests.test_invalid_json_and_large_responses_use_the_fallback) ... ok
+test_successful_metadata_remains_cached_after_short_cache_expires (test_artwork.ArtworkTests.test_successful_metadata_remains_cached_after_short_cache_expires) ... ok
+test_track_metadata_uses_a_fixed_endpoint_and_short_timeout (test_artwork.ArtworkTests.test_track_metadata_uses_a_fixed_endpoint_and_short_timeout) ... ok
+test_untrusted_thumbnail_urls_are_rejected (test_artwork.ArtworkTests.test_untrusted_thumbnail_urls_are_rejected) ... ok
+test_all_five_views_and_empty_filters (test_dashboard.DashboardTests.test_all_five_views_and_empty_filters) ... 2026-12-08 10:44:04.744 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:05.222 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:05.325 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:05.446 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:11.123 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:11.225 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_app_handles_missing_snapshot (test_dashboard.DashboardTests.test_app_handles_missing_snapshot) ... 2026-12-08 10:44:11.537 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_artist_rank_uses_chart_day_weights (test_dashboard.DashboardTests.test_artist_rank_uses_chart_day_weights) ... ok
+test_artist_values_are_bound_parameters (test_dashboard.DashboardTests.test_artist_values_are_bound_parameters) ... ok
+test_breakouts_require_two_complete_country_weeks (test_dashboard.DashboardTests.test_breakouts_require_two_complete_country_weeks) ... ok
+test_dashboard_read_does_not_lock_the_warehouse (test_dashboard.DashboardTests.test_dashboard_read_does_not_lock_the_warehouse) ... ok
+test_export_failure_preserves_current_snapshot (test_dashboard.DashboardTests.test_export_failure_preserves_current_snapshot) ... ok
+test_failed_build_preserves_current_snapshot (test_dashboard.DashboardTests.test_failed_build_preserves_current_snapshot) ... ok
+test_filters_apply_before_totals (test_dashboard.DashboardTests.test_filters_apply_before_totals) ... ok
+test_invalid_snapshot_pointer_is_rejected (test_dashboard.DashboardTests.test_invalid_snapshot_pointer_is_rejected) ... ok
+test_month_filter_does_not_reclassify_an_old_hit (test_dashboard.DashboardTests.test_month_filter_does_not_reclassify_an_old_hit) ... ok
+test_release_cohort_excludes_active_histories (test_dashboard.DashboardTests.test_release_cohort_excludes_active_histories) ... ok
+test_shared_scope_persists_and_filters_every_tab_without_a_foreign_artist_fallback (test_global_artist_scope.GlobalArtistScopeTests.test_shared_scope_persists_and_filters_every_tab_without_a_foreign_artist_fallback) ... 2026-12-08 10:44:13.003 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:13.394 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:13.514 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:44.620 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:44.726 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 10:44:44.987 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country (test_market_artist_scope.MarketArtistScopeTests.test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country) ... 2026-12-08 10:44:45.149 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+FAIL
+test_unavailable_artist_list_does_not_display_unfiltered_metrics (test_market_artist_scope.MarketArtistScopeTests.test_unavailable_artist_list_does_not_display_unfiltered_metrics) ... 2026-12-08 10:44:45.793 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_breakout_details_preserve_a_missing_prior_song (test_metric_details.MetricDetailTests.test_breakout_details_preserve_a_missing_prior_song) ... ok
+test_country_coverage_includes_weeks_without_the_artist (test_metric_details.MetricDetailTests.test_country_coverage_includes_weeks_without_the_artist) ... ok
+test_empty_country_selection_returns_no_lifespan_rows (test_metric_details.MetricDetailTests.test_empty_country_selection_returns_no_lifespan_rows) ... ok
+test_label_examples_use_only_new_hits_in_selected_months (test_metric_details.MetricDetailTests.test_label_examples_use_only_new_hits_in_selected_months) ... ok
+test_lifespan_cohort_separates_active_histories (test_metric_details.MetricDetailTests.test_lifespan_cohort_separates_active_histories) ... ok
+test_lifespan_details_use_chart_days_and_exclude_active_by_default (test_metric_details.MetricDetailTests.test_lifespan_details_use_chart_days_and_exclude_active_by_default) ... ok
+test_partial_week_is_optional_for_artist_coverage (test_metric_details.MetricDetailTests.test_partial_week_is_optional_for_artist_coverage) ... ok
+test_song_details_keep_primary_artist_and_prior_streams (test_metric_details.MetricDetailTests.test_song_details_keep_primary_artist_and_prior_streams) ... ok
+test_artist_colors_remain_stable_after_a_filter_or_sort (test_presentation.PresentationTests.test_artist_colors_remain_stable_after_a_filter_or_sort) ... ok
+test_breakout_chart_uses_stream_gain_and_preserves_negative_values (test_presentation.PresentationTests.test_breakout_chart_uses_stream_gain_and_preserves_negative_values) ... ok
+test_close_real_artist_colors_use_the_same_separated_chart_and_table_palette (test_presentation.PresentationTests.test_close_real_artist_colors_use_the_same_separated_chart_and_table_palette) ... ok
+test_country_flags_include_a_worldwide_indicator (test_presentation.PresentationTests.test_country_flags_include_a_worldwide_indicator) ... ok
+test_growth_style_distinguishes_positive_negative_and_missing (test_presentation.PresentationTests.test_growth_style_distinguishes_positive_negative_and_missing) ... ok
+test_missing_artist_uri_uses_the_credited_name (test_presentation.PresentationTests.test_missing_artist_uri_uses_the_credited_name) ... ok
+test_percentage_columns_use_a_zero_to_one_hundred_bar (test_presentation.PresentationTests.test_percentage_columns_use_a_zero_to_one_hundred_bar) ... ok
+test_previous_week_bars_allow_a_decline_and_omit_an_absent_baseline (test_presentation.PresentationTests.test_previous_week_bars_allow_a_decline_and_omit_an_absent_baseline) ... ok
+test_song_chart_compares_weekly_streams_with_adjacent_bars (test_presentation.PresentationTests.test_song_chart_compares_weekly_streams_with_adjacent_bars) ... ok
+test_stream_counts_use_grouped_integers (test_presentation.PresentationTests.test_stream_counts_use_grouped_integers) ... ok
+test_title_and_artist_labels_follow_each_bar_with_distinct_styles (test_presentation.PresentationTests.test_title_and_artist_labels_follow_each_bar_with_distinct_styles) ... ok
+test_tooltip_artist_credits_use_readable_separators_without_a_source_change (test_presentation.PresentationTests.test_tooltip_artist_credits_use_readable_separators_without_a_source_change) ... ok
+test_visible_table_and_download_use_readable_columns (test_presentation.PresentationTests.test_visible_table_and_download_use_readable_columns) ... ok
+test_complete_option_and_week_range_apply_before_aggregation (test_queries.ArtistOverviewTests.test_complete_option_and_week_range_apply_before_aggregation) ... ok
+test_country_filter_applies_to_all_overview_metrics (test_queries.ArtistOverviewTests.test_country_filter_applies_to_all_overview_metrics) ... ok
+test_domestic_only_artist_has_no_foreign_reach (test_queries.ArtistOverviewTests.test_domestic_only_artist_has_no_foreign_reach) ... ok
+test_foreign_only_artist_has_full_foreign_share (test_queries.ArtistOverviewTests.test_foreign_only_artist_has_full_foreign_share) ... ok
+test_missing_verified_profiles_return_no_overview (test_queries.ArtistOverviewTests.test_missing_verified_profiles_return_no_overview) ... ok
+test_overview_country_ties_use_country_code (test_queries.ArtistOverviewTests.test_overview_country_ties_use_country_code) ... ok
+test_overview_separates_domestic_and_foreign_presence (test_queries.ArtistOverviewTests.test_overview_separates_domestic_and_foreign_presence) ... ok
+test_trend_optional_verified_scope_restricts_selected_artist (test_queries.ArtistOverviewTests.test_trend_optional_verified_scope_restricts_selected_artist) ... ok
+test_trend_respects_country_range_and_incomplete_week_option (test_queries.ArtistOverviewTests.test_trend_respects_country_range_and_incomplete_week_option) ... ok
+test_trend_uses_selected_artist_and_complete_real_country_weeks (test_queries.ArtistOverviewTests.test_trend_uses_selected_artist_and_complete_real_country_weeks) ... ok
+test_verified_identity_and_country_values_use_bound_parameters (test_queries.ArtistOverviewTests.test_verified_identity_and_country_values_use_bound_parameters) ... ok
+test_complete_option_and_date_range_apply_to_artist_and_map (test_queries.CreditedSongReachTests.test_complete_option_and_date_range_apply_to_artist_and_map) ... ok
+test_country_selection_changes_totals_and_strongest_country (test_queries.CreditedSongReachTests.test_country_selection_changes_totals_and_strongest_country) ... ok
+test_duplicate_observations_and_repeated_credits_do_not_multiply_streams (test_queries.CreditedSongReachTests.test_duplicate_observations_and_repeated_credits_do_not_multiply_streams) ... ok
+test_full_song_streams_apply_once_to_each_credited_artist (test_queries.CreditedSongReachTests.test_full_song_streams_apply_once_to_each_credited_artist) ... ok
+test_map_counts_collaborations_once_across_verified_artists (test_queries.CreditedSongReachTests.test_map_counts_collaborations_once_across_verified_artists) ... ok
+test_missing_verified_profiles_fail_closed_in_both_queries (test_queries.CreditedSongReachTests.test_missing_verified_profiles_fail_closed_in_both_queries) ... ok
+test_strongest_country_ties_use_country_code (test_queries.CreditedSongReachTests.test_strongest_country_ties_use_country_code) ... ok
+test_verified_identity_is_exact_and_all_inputs_use_bound_parameters (test_queries.CreditedSongReachTests.test_verified_identity_is_exact_and_all_inputs_use_bound_parameters) ... ok
+test_client_reads_status_and_submits_an_explicit_refresh (test_refresh.HttpTests.test_client_reads_status_and_submits_an_explicit_refresh) ... ok
+test_missing_configuration_is_disabled (test_refresh.HttpTests.test_missing_configuration_is_disabled) ... ok
+test_status_does_not_trigger_a_run (test_refresh.HttpTests.test_status_does_not_trigger_a_run) ... ok
+test_unauthorized_request_cannot_trigger_a_run (test_refresh.HttpTests.test_unauthorized_request_cannot_trigger_a_run) ... ok
+test_unconfirmed_or_parameterized_request_is_rejected (test_refresh.HttpTests.test_unconfirmed_or_parameterized_request_is_rejected) ... ok
+test_concurrent_requests_create_one_run (test_refresh.RefreshTests.test_concurrent_requests_create_one_run) ... ok
+test_cooldown_ends_after_the_persistent_request_time (test_refresh.RefreshTests.test_cooldown_ends_after_the_persistent_request_time) ... ok
+test_cooldown_survives_a_service_restart (test_refresh.RefreshTests.test_cooldown_survives_a_service_restart) ... ok
+test_either_active_dag_blocks_a_refresh (test_refresh.RefreshTests.test_either_active_dag_blocks_a_refresh) ... ok
+test_invalid_start_date_does_not_reach_airflow (test_refresh.RefreshTests.test_invalid_start_date_does_not_reach_airflow) ... ok
+test_refresh_uses_the_configured_window_and_latest_version (test_refresh.RefreshTests.test_refresh_uses_the_configured_window_and_latest_version) ... ok
+
+======================================================================
+FAIL: test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country (test_market_artist_scope.MarketArtistScopeTests.test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/tests/test_market_artist_scope.py", line 92, in test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country
+    self.assertTrue(any("Includes collaborations" in item.value for item in app.caption))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 99 tests in 47.700s
+
+FAILED (failures=1)

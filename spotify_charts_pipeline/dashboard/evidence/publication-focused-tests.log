@@ -1,0 +1,22 @@
+test_publication_uses_latest_daily_date_outside_the_release_cohort (tests.test_dashboard.DashboardTests.test_publication_uses_latest_daily_date_outside_the_release_cohort) ... ok
+test_publication_quotes_raw_database_connection_values (tests.test_dashboard.DashboardTests.test_publication_quotes_raw_database_connection_values) ... ok
+test_missing_or_ambiguous_daily_relation_preserves_current_snapshot (tests.test_dashboard.DashboardTests.test_missing_or_ambiguous_daily_relation_preserves_current_snapshot) ... ok
+test_failed_build_preserves_current_snapshot (tests.test_dashboard.DashboardTests.test_failed_build_preserves_current_snapshot) ... ok
+test_export_failure_preserves_current_snapshot (tests.test_dashboard.DashboardTests.test_export_failure_preserves_current_snapshot) ... ok
+test_dashboard_read_does_not_lock_the_warehouse (tests.test_dashboard.DashboardTests.test_dashboard_read_does_not_lock_the_warehouse) ... ok
+test_client_reads_status_and_submits_an_explicit_refresh (tests.test_refresh.HttpTests.test_client_reads_status_and_submits_an_explicit_refresh) ... ok
+test_missing_configuration_is_disabled (tests.test_refresh.HttpTests.test_missing_configuration_is_disabled) ... ok
+test_status_does_not_trigger_a_run (tests.test_refresh.HttpTests.test_status_does_not_trigger_a_run) ... ok
+test_unauthorized_request_cannot_trigger_a_run (tests.test_refresh.HttpTests.test_unauthorized_request_cannot_trigger_a_run) ... ok
+test_unconfirmed_or_parameterized_request_is_rejected (tests.test_refresh.HttpTests.test_unconfirmed_or_parameterized_request_is_rejected) ... ok
+test_concurrent_requests_create_one_run (tests.test_refresh.RefreshTests.test_concurrent_requests_create_one_run) ... ok
+test_cooldown_ends_after_the_persistent_request_time (tests.test_refresh.RefreshTests.test_cooldown_ends_after_the_persistent_request_time) ... ok
+test_cooldown_survives_a_service_restart (tests.test_refresh.RefreshTests.test_cooldown_survives_a_service_restart) ... ok
+test_either_active_dag_blocks_a_refresh (tests.test_refresh.RefreshTests.test_either_active_dag_blocks_a_refresh) ... ok
+test_invalid_start_date_does_not_reach_airflow (tests.test_refresh.RefreshTests.test_invalid_start_date_does_not_reach_airflow) ... ok
+test_refresh_uses_the_configured_window_and_latest_version (tests.test_refresh.RefreshTests.test_refresh_uses_the_configured_window_and_latest_version) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.963s
+
+OK

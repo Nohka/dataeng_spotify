@@ -1,0 +1,479 @@
+{
+  "checked_at": "2026-12-08T09:45:38.749Z",
+  "url": "http://127.0.0.1:8501",
+  "page_errors": [],
+  "console_errors": [],
+  "views": {
+    "Market overview": {
+      "flag_visible": true,
+      "charts": 2,
+      "images": [
+        {
+          "source": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+          "loaded": true
+        },
+        {
+          "source": "embedded SVG asset",
+          "loaded": true
+        }
+      ],
+      "repository_link": "https://github.com/Nohka/dataeng_spotify",
+      "readme_link": "https://github.com/Nohka/dataeng_spotify/blob/main/spotify_charts_pipeline/README.md",
+      "chart_dom": {
+        "canvas_count": 0,
+        "svg_count": 1,
+        "text": "0\n2,000\n4,000\n6,000\n8,000\n10,000\n12,000\n14,000\n16,000\n18,000\n20,000\n22,000\n24,000\n26,000\n28,000\n30,000\n32,000\n34,000\n36,000\n38,000\n40,000\nChart streams\n1. Last Christmas …\n2. All I Want for C…\n3. Flower In A Hur…\n4. ütle mulle · säm\n5. PÕMM · PRODI…\n6. Snowman · Sia\n7. esmaspäev · säm\n8. Jingle Bell Roc…\n9. Rockin' Around…\n10. kesselaid · nu…\nWham!\nMariah Carey\nJustice\nsäm\nPRODIGYBOYS\nSia\nBobby Helms\nBrenda Lee\nnublu\nFirst credited artist"
+      },
+      "artist_bars": [
+        {
+          "label": "Chart streams: 34295; song: 1. Last Christmas · Wham!; artist_key: spotify:artist:5lpH0xAS4fVfLkACg9DAuM; image: https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d; Track: Last Christmas; Artist(s): Wham!; Streams: 34,295; Previous streams: 27,899; Change (%): +22.9; spotify_url: https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+          "fill": "#946529"
+        },
+        {
+          "label": "Chart streams: 30119; song: 2. All I Want for Christmas Is You · Mariah Carey; artist_key: spotify:artist:4iHNK0tOyZPYnBU7nGAgpQ; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31; Track: All I Want for Christmas Is You; Artist(s): Mariah Carey; Streams: 30,119; Previous streams: 23,693; Change (%): +27.1; spotify_url: https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+          "fill": "#943129"
+        },
+        {
+          "label": "Chart streams: 27746; song: 3. Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score] · Justice; artist_key: spotify:artist:1gR0gsQYfi6joyO1dlp76N; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c4af9f49f2c276dca687ced; Track: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]; Artist(s): Justice · Tame Impala · SZA · Grand Theft Auto VI · King Gizzard & The Lizard Wizard; Streams: 27,746; Previous streams: 35,433; Change (%): −21.7; spotify_url: https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+          "fill": "#352994"
+        },
+        {
+          "label": "Chart streams: 27251; song: 4. ütle mulle · säm; artist_key: spotify:artist:6kvEy25jX5e1RtdFn1Eo3X; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027a001eb416f48d14d495ccfd; Track: ütle mulle; Artist(s): säm; Streams: 27,251; Previous streams: 35,118; Change (%): −22.4; spotify_url: https://open.spotify.com/track/6yu6d2btUHkSQJOJun9Wy8",
+          "fill": "#94295a"
+        },
+        {
+          "label": "Chart streams: 25716; song: 5. PÕMM · PRODIGYBOYS; artist_key: spotify:artist:31iPwhyJeGRard5sLii6qf; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c7d86c1da3fd72d5e4eed096; Track: PÕMM; Artist(s): PRODIGYBOYS · LEGEND; Streams: 25,716; Previous streams: 29,700; Change (%): −13.4; spotify_url: https://open.spotify.com/track/1S4EWxfez8GEf9u9TVYNMB",
+          "fill": "#2a9429"
+        },
+        {
+          "label": "Chart streams: 25171; song: 6. Snowman · Sia; artist_key: spotify:artist:5WUlDfRSoLAfcVSX1WnrxN; image: https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef; Track: Snowman; Artist(s): Sia; Streams: 25,171; Previous streams: 18,758; Change (%): +34.2; spotify_url: https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+          "fill": "#299475"
+        },
+        {
+          "label": "Chart streams: 25144; song: 7. esmaspäev · säm; artist_key: spotify:artist:6kvEy25jX5e1RtdFn1Eo3X; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02280ca77f09ab84e599215572; Track: esmaspäev; Artist(s): säm; Streams: 25,144; Previous streams: 25,447; Change (%): −1.2; spotify_url: https://open.spotify.com/track/3ZX3J83WPmbmoq70Al0Eqo",
+          "fill": "#94295a"
+        },
+        {
+          "label": "Chart streams: 24060; song: 8. Jingle Bell Rock · Bobby Helms; artist_key: spotify:artist:38EmEgXkgK51MT2tPY0EoC; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17; Track: Jingle Bell Rock; Artist(s): Bobby Helms; Streams: 24,060; Previous streams: 17,148; Change (%): +40.3; spotify_url: https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+          "fill": "#859429"
+        },
+        {
+          "label": "Chart streams: 23947; song: 9. Rockin' Around The Christmas Tree · Brenda Lee; artist_key: spotify:artist:4cPHsZM98sKzmV26wlwD2W; image: https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3; Track: Rockin' Around The Christmas Tree; Artist(s): Brenda Lee; Streams: 23,947; Previous streams: 17,132; Change (%): +39.8; spotify_url: https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+          "fill": "#942991"
+        },
+        {
+          "label": "Chart streams: 23878; song: 10. kesselaid · nublu; artist_key: spotify:artist:2cNMMulo6S2a0tHrwX2s6i; image: https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02298a43f59e1f7ec5514d1f0f; Track: kesselaid; Artist(s): nublu · TIEF CITY 44; Streams: 23,878; Previous streams: 19,302; Change (%): +23.7; spotify_url: https://open.spotify.com/track/1uMPjLjqazWiaPrk5oohaG",
+          "fill": "#296694"
+        }
+      ],
+      "image_hover": {
+        "visible": true,
+        "source": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+        "loaded": true,
+        "text": "Track\t\nLast Christmas\n\nArtist(s)\t\nWham!\n\nStreams\t\n34,295\n\nPrevious streams\t\n27,899\n\nChange (%)\t\n+22.9"
+      }
+    },
+    "Breakouts": {
+      "visible": true,
+      "charts": 1,
+      "tables": 1,
+      "errors": 0,
+      "text": "Spotify Charts\n\nCompare market performance, artist reach, and observed chart histories.\n\nChart observations through 06 Dec 2026 · dbt build 2026-12-08 09:44:59 UTC · Kaggle version 183\n\nBreakouts\n🇪🇪 Estonia\n\nWeek of 30 Nov 2026 · Two adjacent complete country weeks\n\nA breakout candidate had a previous best daily rank of 21 or worse, or no previous-week chart entry. The list orders candidates by absolute stream gain.\n\nkeyboard_arrow_right\n\nHow does the breakout rule work?\n\n0\n1,000\n2,000\n3,000\n4,000\n5,000\n6,000\n7,000\n8,000\n9,000\n500\n1,500\n2,500\n3,500\n4,500\n5,500\n6,500\n7,500\n8,500\nStream gain from the previous week\n1. VOGUE (feat. T…\n2. The Christmas …\n3. Mistletoe · Just…\n4. Happy Xmas (…\n5. Carol of the Bel…\n6. DtMF · Bad Bunny\n7. Wonderful Chri…\n8. Janice STFU · D…\n9. Stateside + Zar…\n10. Deck The Hall …\nDon Toliver\nNat King Cole\nJustin Bieber\nJohn Lennon\nJohn Williams\nBad Bunny\nPaul McCartney\nDrake\nPinkPantheress\nFirst credited artist\n\nArtist colors match the table. Hover for artwork and the previous-week comparison.\n\nArtwork from Spotify. Select a chart bar or a Spotify link to open the original item.\n\nDownload visible rows\n\nkeyboard_arrow_right\n\nData and metric definitions"
+    },
+    "Artist reach": {
+      "visible": true,
+      "charts": 1,
+      "tables": 1,
+      "errors": 0,
+      "text": "Spotify Charts\n\nCompare market performance, artist reach, and observed chart histories.\n\nChart observations through 06 Dec 2026 · dbt build 2026-12-08 09:44:59 UTC · Kaggle version 183\n\nArtist reach\n\nWeek starts 29 Dec 2025–30 Nov 2026\n\nAverage rank compares chart position. Lower is better. Week coverage shows how often the artist appears in each country's observed weeks.\n\nTaylor Swift\n\nArtist on Spotify\n\nBest average rank\n\n#1.2\n\nCountries with chart presence\n\n70\n\nCompare countries by\n\nAverage rank\n\nWeek coverage\n\nPresence points\n\n1.0\n1.2\n1.4\n1.6\n1.8\n2.0\n2.2\n2.4\n2.6\n2.8\n3.0\n3.2\n3.4\n3.6\n3.8\n4.0\n4.2\n4.4\n4.6\n4.8\n5.0\n5.2\n5.4\n5.6\n5.8\n6.0\n6.2\n6.4\n6.6\n6.8\n7.0\n7.2\n7.4\n7.6\n7.8\n8.0\n8.2\n8.4\n8.6\n8.8\n9.0\nAverage daily rank · lower is better\nPhilippines\nSingapore\nAustralia\nCanada\nUnited Kingdom …\nUnited States of A…\nNew Zealand\nMalaysia\nAustria\nGermany\nSaudi Arabia\nIreland\nIndonesia\nUnited Arab Emir…\nTaiwan, Province …\nSweden\nSwitzerland\nBelgium\nNorway\nHong Kong\n\nThe focused dot plot exposes small differences without a bar baseline. The chart shows the first 20 countries. The table includes all selected countries.\n\nkeyboard_arrow_right\n\nHow are rank and coverage calculated?\n\nArtwork from Spotify. Select a chart bar or a Spotify link to open the original item.\n\nDownload visible rows\n\nkeyboard_arrow_right\n\nData and metric definitions"
+    },
+    "Label consistency": {
+      "visible": true,
+      "charts": 1,
+      "tables": 1,
+      "errors": 0,
+      "text": "Spotify Charts\n\nCompare market performance, artist reach, and observed chart histories.\n\nChart observations through 06 Dec 2026 · dbt build 2026-12-08 09:44:59 UTC · Kaggle version 183\n\nLabel consistency\n\nDec 2025–Nov 2026 · All charts, including the worldwide chart\n\nA new hit is a song's first observed week with a daily Top-10 rank. Consistency is the share of observed months with at least one such hit.\n\nObserved months in the selected period\n\n12\n\nThis denominator changes with the month filter. It is shared by all labels and appears only once.\n\n0\n5\n10\n15\n20\n25\n30\n35\n40\n45\n50\n55\n60\n65\n70\n75\n80\n85\n90\n95\n100\n105\n110\n115\n120\n125\n130\nNew Top-10 hit songs\nAlda Music\nWM Finland\nMinos - EMI SA Di…\nWEA Latina\nUniversal Music A/S\nWarner Music\nColumbia\nUniversal Music It…\nSony Music Enter…\nUniversal Music Oy\nAstro Music Group\nAtlantic Records\nUrban\nBlack Money Rec…\nWM Czech Republic\nkeyboard_arrow_right\n\nHow are first hits and artist examples selected?\n\nDownload visible rows\n\nkeyboard_arrow_right\n\nData and metric definitions"
+    },
+    "Chart lifespan": {
+      "visible": true,
+      "charts": 1,
+      "tables": 2,
+      "errors": 0,
+      "text": "Spotify Charts\n\nCompare market performance, artist reach, and observed chart histories.\n\nChart observations through 06 Dec 2026 · dbt build 2026-12-08 09:44:59 UTC · Kaggle version 183\n\nChart lifespan\n🇪🇪 Estonia\n\nEstimated release cohort 01 Jan 2026–06 Dec 2026\n\nSong–country histories\n\n595\n\nCompleted observed histories\n\n534\n\nStill active at the last observation\n\n10.3%\n\nIn Estonia, half of the completed histories contain no more than 3.5 chart days. The distribution below shows whether short stays or longer runs dominate.\n\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\nShare of the selected histories (%)\n1 day\n2–7 days\n8–14 days\n15–30 days\n31–90 days\n91+ days\nObserved chart days\nCompleted chart history\nHistory status\n\nDistribution denominator: completed histories only, calculated separately for each country.\n\nActive histories can continue beyond the last observation. Their duration remains incomplete. Chart days count observations and exclude gaps.\n\nDownload visible rows\n\nkeyboard_arrow_right\n\nWhat can this view tell us?\n\nLongest observed chart histories in this cohort\n\nDownload visible rows\n\nkeyboard_arrow_right\n\nData and metric definitions",
+      "single_country_bars": [
+        {
+          "label": "Share of the selected histories (%): 34.8; Observed chart days: 1 day; History status: Completed chart history; Country: Estonia; Chart days: 1 day; Songs: 186; Share (%): 34.8",
+          "width": 1031.0743408203125,
+          "height": 24.607513427734375
+        },
+        {
+          "label": "Share of the selected histories (%): 30.5; Observed chart days: 2–7 days; History status: Completed chart history; Country: Estonia; Chart days: 2–7 days; Songs: 163; Share (%): 30.5",
+          "width": 903.67138671875,
+          "height": 24.6075439453125
+        },
+        {
+          "label": "Share of the selected histories (%): 10.5; Observed chart days: 8–14 days; History status: Completed chart history; Country: Estonia; Chart days: 8–14 days; Songs: 56; Share (%): 10.5",
+          "width": 311.0999755859375,
+          "height": 24.60748291015625
+        },
+        {
+          "label": "Share of the selected histories (%): 11.2; Observed chart days: 15–30 days; History status: Completed chart history; Country: Estonia; Chart days: 15–30 days; Songs: 60; Share (%): 11.2",
+          "width": 331.8399658203125,
+          "height": 24.60748291015625
+        },
+        {
+          "label": "Share of the selected histories (%): 9.6; Observed chart days: 31–90 days; History status: Completed chart history; Country: Estonia; Chart days: 31–90 days; Songs: 51; Share (%): 9.6",
+          "width": 284.434326171875,
+          "height": 24.60748291015625
+        },
+        {
+          "label": "Share of the selected histories (%): 3.4; Observed chart days: 91+ days; History status: Completed chart history; Country: Estonia; Chart days: 91+ days; Songs: 18; Share (%): 3.4",
+          "width": 100.73712158203125,
+          "height": 24.60748291015625
+        }
+      ],
+      "multiple_countries": {
+        "text": "1 day\n2–7 days\n8–14 days\n15–30 days\n31–90 days\n91+ days\nObserved chart days\n0\n5\n10\n15\n20\n25\n30\n35\n40\n45\nShare of the selected histories (%)\n0\n5\n10\n15\n20\n25\n30\n35\n40\n45\nShare of the selected histories (%)\nEstonia\nFinland\nCompleted chart history\nHistory status",
+        "bars": [
+          {
+            "label": "Share of the selected histories (%): 34.8; Observed chart days: 1 day; History status: Completed chart history; Country: Estonia; Chart days: 1 day; Songs: 186; Share (%): 34.8",
+            "width": 262.933349609375,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 30.5; Observed chart days: 2–7 days; History status: Completed chart history; Country: Estonia; Chart days: 2–7 days; Songs: 163; Share (%): 30.5",
+            "width": 230.4444580078125,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 10.5; Observed chart days: 8–14 days; History status: Completed chart history; Country: Estonia; Chart days: 8–14 days; Songs: 56; Share (%): 10.5",
+            "width": 79.33331298828125,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 11.2; Observed chart days: 15–30 days; History status: Completed chart history; Country: Estonia; Chart days: 15–30 days; Songs: 60; Share (%): 11.2",
+            "width": 84.6221923828125,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 9.6; Observed chart days: 31–90 days; History status: Completed chart history; Country: Estonia; Chart days: 31–90 days; Songs: 51; Share (%): 9.6",
+            "width": 72.5333251953125,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 3.4; Observed chart days: 91+ days; History status: Completed chart history; Country: Estonia; Chart days: 91+ days; Songs: 18; Share (%): 3.4",
+            "width": 25.68890380859375,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 41.2; Observed chart days: 1 day; History status: Completed chart history; Country: Finland; Chart days: 1 day; Songs: 452; Share (%): 41.2",
+            "width": 311.288818359375,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 24.2; Observed chart days: 2–7 days; History status: Completed chart history; Country: Finland; Chart days: 2–7 days; Songs: 265; Share (%): 24.2",
+            "width": 182.844482421875,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 8.6; Observed chart days: 8–14 days; History status: Completed chart history; Country: Finland; Chart days: 8–14 days; Songs: 94; Share (%): 8.6",
+            "width": 64.977783203125,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 12.7; Observed chart days: 15–30 days; History status: Completed chart history; Country: Finland; Chart days: 15–30 days; Songs: 139; Share (%): 12.7",
+            "width": 95.95556640625,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 9.6; Observed chart days: 31–90 days; History status: Completed chart history; Country: Finland; Chart days: 31–90 days; Songs: 105; Share (%): 9.6",
+            "width": 72.5333251953125,
+            "height": 43.3499755859375
+          },
+          {
+            "label": "Share of the selected histories (%): 3.8; Observed chart days: 91+ days; History status: Completed chart history; Country: Finland; Chart days: 91+ days; Songs: 42; Share (%): 3.8",
+            "width": 28.71112060546875,
+            "height": 43.3499755859375
+          }
+        ]
+      },
+      "active_histories": {
+        "checked": true,
+        "chart_text": "1 day\n2–7 days\n8–14 days\n15–30 days\n31–90 days\n91+ days\nObserved chart days\n0\n5\n10\n15\n20\n25\n30\n35\n40\nShare of the selected histories (%)\n0\n5\n10\n15\n20\n25\n30\n35\n40\nShare of the selected histories (%)\nEstonia\nFinland\nCompleted chart history\nActive at last observation\nHistory status",
+        "bar_count": 24
+      }
+    }
+  },
+  "refresh_clicked_at": "2026-12-08T09:30:51.800Z",
+  "refresh_button_disabled": true,
+  "controls": {
+    "country_flag_changes": true,
+    "Focused linear": {
+      "chart_text": "Aug 30\nSep 06\nSep 13\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nWeek start\n2,100,000\n2,150,000\n2,200,000\n2,250,000\n2,300,000\n2,350,000\n2,400,000\n2,450,000\nChart streams",
+      "exceptions": 0
+    },
+    "From zero": {
+      "chart_text": "Aug 30\nSep 06\nSep 13\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nWeek start\n0\n1,000,000\n2,000,000\n500,000\n1,500,000\n2,500,000\nChart streams",
+      "exceptions": 0
+    },
+    "Logarithmic": {
+      "chart_text": "Aug 30\nSep 06\nSep 13\nSep 20\nSep 27\nOct 04\nOct 11\nOct 18\nOct 25\nNovember\nNov 08\nWeek start\n2,100,000\n2,150,000\n2,200,000\n2,250,000\n2,300,000\n2,350,000\n2,400,000\n2,450,000\nChart streams",
+      "exceptions": 0
+    },
+    "Week coverage": {
+      "chart_text": "100.000000\nObserved weeks with chart presence (%)\nArgentina\nAustralia\nAustria\nBelgium\nBolivia, Plurinati…\nBrazil\nBulgaria\nCanada\nChile\nColombia\nCosta Rica\nCzechia\nDenmark\nDominican Repu…\nEcuador\nEgypt\nEl Salvador\nEstonia\nFinland\nFrance",
+      "exceptions": 0
+    },
+    "Presence points": {
+      "chart_text": "60,600\n60,700\n60,800\n60,900\n61,000\n61,100\n61,200\n61,300\n61,400\n61,500\n61,600\n61,700\n61,800\n61,900\n62,000\n62,100\n62,200\n62,300\n62,400\n62,500\n62,600\n62,700\n62,800\n62,900\n63,000\nPresence points\nPhilippines\nSingapore\nAustralia\nCanada\nUnited Kingdom …\nUnited States of A…\nMalaysia\nNew Zealand\nAustria\nGermany\nSaudi Arabia\nIreland\nIndonesia\nUnited Arab Emir…\nTaiwan, Province …\nSweden\nSwitzerland\nNorway\nBelgium\nHong Kong",
+      "exceptions": 0
+    },
+    "Average rank": {
+      "chart_text": "1.0\n1.2\n1.4\n1.6\n1.8\n2.0\n2.2\n2.4\n2.6\n2.8\n3.0\n3.2\n3.4\n3.6\n3.8\n4.0\n4.2\n4.4\n4.6\n4.8\n5.0\n5.2\n5.4\n5.6\n5.8\n6.0\n6.2\n6.4\n6.6\n6.8\n7.0\n7.2\n7.4\n7.6\n7.8\n8.0\n8.2\n8.4\n8.6\n8.8\n9.0\nAverage daily rank · lower is better\nPhilippines\nSingapore\nAustralia\nCanada\nUnited Kingdom …\nMalaysia\nUnited States of A…\nNew Zealand\nAustria\nGermany\nSaudi Arabia\nIreland\nIndonesia\nUnited Arab Emir…\nTaiwan, Province …\nSweden\nSwitzerland\nNorway\nBelgium\nHong Kong",
+      "exceptions": 0
+    },
+    "month_denominator": {
+      "before": "12",
+      "after": "11",
+      "changed": true
+    },
+    "label_artist_hover": "Label\t\nAlda Music\n\nExample artists\t\nHerra Hnetusmjör, Izleifur, Saint Pete, Birnir, Maron Birnir\n\nNew hits\t\n106\n\nMonths with a new hit\t\n11\n\nConsistency (%)\t\n100.0",
+    "active_histories": {
+      "checked": true,
+      "chart_text": "1 day\n2–7 days\n8–14 days\n15–30 days\n31–90 days\n91+ days\nObserved chart days\n0\n5\n10\n15\n20\n25\n30\n35\n40\nShare of the selected histories (%)\n0\n5\n10\n15\n20\n25\n30\n35\n40\nShare of the selected histories (%)\nEstonia\nFinland\nCompleted chart history\nActive at last observation\nHistory status",
+      "bar_count": 24,
+      "exceptions": 0,
+      "checked_at": "2026-12-08T09:45:52.969Z"
+    }
+  },
+  "controls_finished_at": "2026-12-08T09:41:20.158Z",
+  "browser_version": "156.0.8078.4",
+  "playwright_version": "1.65.2",
+  "source_caption": "Chart observations through 06 Dec 2026 · dbt build 2026-12-08 09:44:59 UTC · Kaggle version 183",
+  "sidebar_status": "Chart Explorer\n\nView\n\nMarket overview\n\nBreakouts\n\nArtist reach\n\nLabel consistency\n\nChart lifespan\n\nGitHub\n\nREADME\n\nThe source update and dashboard publication succeeded.\n\nLoad latest results\n\nLatest requested Kaggle version: 183\n\nThe next source update is available in about 346 minutes.\n\nUpdate from Kaggle\n\nUpdates can take several minutes. Results use the dates in the latest source dataset.\n\nCountry\n\nWeek\n\nLabel\n\nArtist search\n\nTrend weeks\n\n12\n\n4\n\n52",
+  "finished_at": "2026-12-08T09:45:53.096Z",
+  "chart_layout": {
+    "checked_at": "2026-12-08T09:47:56.534Z",
+    "views": {
+      "Market overview": {
+        "song_labels": [
+          {
+            "text": "1. Last Christmas …",
+            "top": 706.3781127929688
+          },
+          {
+            "text": "2. All I Want for C…",
+            "top": 734.4781494140625
+          },
+          {
+            "text": "3. Flower In A Hur…",
+            "top": 762.578125
+          },
+          {
+            "text": "4. ütle mulle · säm",
+            "top": 790.6781005859375
+          },
+          {
+            "text": "5. PÕMM · PRODI…",
+            "top": 818.7781372070312
+          },
+          {
+            "text": "6. Snowman · Sia",
+            "top": 846.8781127929688
+          },
+          {
+            "text": "7. esmaspäev · säm",
+            "top": 874.9781494140625
+          },
+          {
+            "text": "8. Jingle Bell Roc…",
+            "top": 903.078125
+          },
+          {
+            "text": "9. Rockin' Around…",
+            "top": 931.1781005859375
+          },
+          {
+            "text": "10. kesselaid · nu…",
+            "top": 959.2781372070312
+          }
+        ],
+        "all_ten_song_labels": true,
+        "legend": [
+          {
+            "text": "Wham!",
+            "top": 1083.328125,
+            "left": 1036.65625,
+            "right": 1077.984375
+          },
+          {
+            "text": "Mariah Carey",
+            "top": 1083.328125,
+            "left": 1150.65625,
+            "right": 1227.4483642578125
+          },
+          {
+            "text": "Justice",
+            "top": 1101.328125,
+            "left": 1036.65625,
+            "right": 1077.8280029296875
+          },
+          {
+            "text": "säm",
+            "top": 1101.328125,
+            "left": 1150.65625,
+            "right": 1175.1875
+          },
+          {
+            "text": "PRODIGYBOYS",
+            "top": 1119.328125,
+            "left": 1036.65625,
+            "right": 1120.609375
+          },
+          {
+            "text": "Sia",
+            "top": 1119.328125,
+            "left": 1150.65625,
+            "right": 1168.640625
+          },
+          {
+            "text": "Bobby Helms",
+            "top": 1137.328125,
+            "left": 1036.65625,
+            "right": 1114.4945068359375
+          },
+          {
+            "text": "Brenda Lee",
+            "top": 1137.328125,
+            "left": 1150.65625,
+            "right": 1216.416259765625
+          },
+          {
+            "text": "nublu",
+            "top": 1155.328125,
+            "left": 1036.65625,
+            "right": 1070.859375
+          }
+        ],
+        "legend_within_chart": true,
+        "legend_rows": 5,
+        "bar_count": 10,
+        "minimum_bar_height": 21.4964599609375,
+        "chart_width": 625.34375,
+        "chart_height": 500,
+        "image_hover_loaded": true
+      },
+      "Breakouts": {
+        "song_labels": [
+          {
+            "text": "1. VOGUE (feat. T…",
+            "top": 465.20623779296875
+          },
+          {
+            "text": "2. The Christmas …",
+            "top": 493.3062438964844
+          },
+          {
+            "text": "3. Mistletoe · Just…",
+            "top": 521.40625
+          },
+          {
+            "text": "4. Happy Xmas (…",
+            "top": 549.5062255859375
+          },
+          {
+            "text": "5. Carol of the Bel…",
+            "top": 577.6062622070312
+          },
+          {
+            "text": "6. DtMF · Bad Bunny",
+            "top": 605.7062377929688
+          },
+          {
+            "text": "7. Wonderful Chri…",
+            "top": 633.8062744140625
+          },
+          {
+            "text": "8. Janice STFU · D…",
+            "top": 661.90625
+          },
+          {
+            "text": "9. Stateside + Zar…",
+            "top": 690.0062255859375
+          },
+          {
+            "text": "10. Deck The Hall …",
+            "top": 718.1062622070312
+          }
+        ],
+        "all_ten_song_labels": true,
+        "legend": [
+          {
+            "text": "Don Toliver",
+            "top": 842.15625,
+            "left": 522,
+            "right": 588.2669067382812
+          },
+          {
+            "text": "Nat King Cole",
+            "top": 842.15625,
+            "left": 643,
+            "right": 721.6702270507812
+          },
+          {
+            "text": "Justin Bieber",
+            "top": 860.15625,
+            "left": 522,
+            "right": 598.8477172851562
+          },
+          {
+            "text": "John Lennon",
+            "top": 860.15625,
+            "left": 643,
+            "right": 719.515625
+          },
+          {
+            "text": "John Williams",
+            "top": 878.15625,
+            "left": 522,
+            "right": 604.0617065429688
+          },
+          {
+            "text": "Bad Bunny",
+            "top": 878.15625,
+            "left": 643,
+            "right": 707.0217895507812
+          },
+          {
+            "text": "Paul McCartney",
+            "top": 896.15625,
+            "left": 522,
+            "right": 613.2450561523438
+          },
+          {
+            "text": "Drake",
+            "top": 896.15625,
+            "left": 643,
+            "right": 676.8690185546875
+          },
+          {
+            "text": "PinkPantheress",
+            "top": 914.15625,
+            "left": 522,
+            "right": 612.8167114257812
+          }
+        ],
+        "legend_within_chart": true,
+        "legend_rows": 5,
+        "bar_count": 10,
+        "minimum_bar_height": 21.4964599609375,
+        "chart_width": 1140,
+        "chart_height": 500,
+        "image_hover_loaded": true
+      }
+    },
+    "page_errors": [],
+    "console_errors": [],
+    "finished_at": "2026-12-08T09:48:00.911Z"
+  }
+}

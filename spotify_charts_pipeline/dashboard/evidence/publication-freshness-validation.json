@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-08T11:29:20.709233+00:00",
+  "snapshot_id": "4a9842368c874fd09ab4cafa142db75a",
+  "snapshot_latest_chart_date": "2026-12-06",
+  "full_daily_latest_chart_date": "2026-12-06",
+  "source_relation": "main.int_charts_songs_daily",
+  "source_query": "SELECT MAX(chart_date) FROM int_charts_songs_daily",
+  "matches": true,
+  "raw_attachment_read_only": true,
+  "snapshot_pointer_unchanged": true,
+  "libpq_connection_quoting_round_trip": true,
+  "new_publication": false,
+  "dbt_run": false
+}

@@ -1,0 +1,19 @@
+Focused test attempt 1 used the current host files in a temporary directory inside the dashboard container.
+The command tested test_queries, test_market_artist_scope, and test_global_artist_scope.
+All 18 query tests, two existing market tests, and the global scope test passed.
+The new cross-tab regression failed.
+
+2026-12-08 11:22:13.662 The widget with key "filter:Market overview:week" was created with a default value but also had its value set via the Session State API.
+
+======================================================================
+FAIL: test_analysis_filters_persist_across_main_tabs (test_market_artist_scope.MarketArtistScopeTests.test_analysis_filters_persist_across_main_tabs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/dashboard-audit-8bi25wrj/dashboard/tests/test_market_artist_scope.py", line 138, in test_analysis_filters_persist_across_main_tabs
+    self.assertIsNone(next(control for control in breakout.selectbox if control.label == "Country").value)
+AssertionError: 'ee' is not None
+
+----------------------------------------------------------------------
+Ran 22 tests in 77.293s
+
+FAILED (failures=1)

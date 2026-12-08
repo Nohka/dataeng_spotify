@@ -1,0 +1,261 @@
+{
+  "checked_at_utc": "2026-12-08T10:44:17.747097+00:00",
+  "snapshot_id": "4a9842368c874fd09ab4cafa142db75a",
+  "data_source": "Immutable dashboard snapshot, read-only",
+  "artist_scope": {
+    "file": "dashboard/data/estonian_artists.csv",
+    "sha256": "8973161f04118e4639870e45bd68b3be5a6e56afd9f48c82da256f83885db9a7",
+    "verified_artist_identifiers": 148,
+    "rule": "At least one credited artist has an exact identifier in the verified list. Collaborations remain eligible."
+  },
+  "country_map_asset": {
+    "file": "dashboard/assets/world_countries.geojson",
+    "source_record": "dashboard/assets/world_countries_SOURCE.md",
+    "sha256": "be8997873584bcc698ea556e31c3d8b62ab6348d6ef391df60358010a3f614c7",
+    "source_record_sha256": "be8997873584bcc698ea556e31c3d8b62ab6348d6ef391df60358010a3f614c7",
+    "matches_source_record": true
+  },
+  "scopes": [
+    {
+      "name": "All countries",
+      "week_start_from": "2025-12-29",
+      "week_start_through": "2026-11-30",
+      "country_codes": [],
+      "country_rule": "All non-global countries",
+      "complete_country_weeks_only": true,
+      "observed": {
+        "artists_with_charted_songs": 46,
+        "artists_with_foreign_chart_streams": 3,
+        "artists_without_foreign_chart_streams": 43,
+        "chart_markets": 6,
+        "foreign_chart_markets": 5,
+        "chart_streams": 53289037,
+        "estonia_chart_streams": 52966540,
+        "foreign_chart_streams": 322497,
+        "foreign_share_of_chart_streams_pct": 0.6051845147811548,
+        "sum_of_artist_chart_streams_with_shared_credits": 62011035,
+        "markets": [
+          {
+            "country_code": "ee",
+            "country_name": "Estonia",
+            "chart_streams": 52966540,
+            "distinct_songs": 257,
+            "credited_verified_artists": 46,
+            "observed_weeks": 48
+          },
+          {
+            "country_code": "it",
+            "country_name": "Italy",
+            "chart_streams": 113386,
+            "distinct_songs": 1,
+            "credited_verified_artists": 1,
+            "observed_weeks": 1
+          },
+          {
+            "country_code": "fi",
+            "country_name": "Finland",
+            "chart_streams": 100950,
+            "distinct_songs": 3,
+            "credited_verified_artists": 2,
+            "observed_weeks": 3
+          },
+          {
+            "country_code": "de",
+            "country_name": "Germany",
+            "chart_streams": 84376,
+            "distinct_songs": 1,
+            "credited_verified_artists": 1,
+            "observed_weeks": 1
+          },
+          {
+            "country_code": "lv",
+            "country_name": "Latvia",
+            "chart_streams": 16608,
+            "distinct_songs": 1,
+            "credited_verified_artists": 1,
+            "observed_weeks": 2
+          },
+          {
+            "country_code": "at",
+            "country_name": "Austria",
+            "chart_streams": 7177,
+            "distinct_songs": 1,
+            "credited_verified_artists": 1,
+            "observed_weeks": 1
+          }
+        ]
+      },
+      "direct_fact_checks": {
+        "country_streams_song_counts_and_week_counts_match": true,
+        "artist_count_matches": true,
+        "artist_identifiers_are_unique": true,
+        "artist_domestic_plus_foreign_streams_match_total": true,
+        "direct_country_rows": [
+          {
+            "country_code": "at",
+            "chart_streams": 7177,
+            "distinct_songs": 1,
+            "observed_weeks": 1
+          },
+          {
+            "country_code": "de",
+            "chart_streams": 84376,
+            "distinct_songs": 1,
+            "observed_weeks": 1
+          },
+          {
+            "country_code": "ee",
+            "chart_streams": 52966540,
+            "distinct_songs": 257,
+            "observed_weeks": 48
+          },
+          {
+            "country_code": "fi",
+            "chart_streams": 100950,
+            "distinct_songs": 3,
+            "observed_weeks": 3
+          },
+          {
+            "country_code": "it",
+            "chart_streams": 113386,
+            "distinct_songs": 1,
+            "observed_weeks": 1
+          },
+          {
+            "country_code": "lv",
+            "chart_streams": 16608,
+            "distinct_songs": 1,
+            "observed_weeks": 2
+          }
+        ],
+        "direct_artist_count": 46,
+        "country_query": "SELECT w.country_code, SUM(w.weekly_streams) AS streams, COUNT(DISTINCT w.song_id) AS songs, COUNT(DISTINCT w.week_start) AS observed_weeks FROM mart_songs_weekly w JOIN dim_song s USING (song_id) WHERE w.week_start BETWEEN ? AND ? AND w.country_code <> 'global' AND w.is_complete_week AND list_has_any(string_split(COALESCE(s.artist_uris, ''), '|'), ?)  GROUP BY w.country_code ORDER BY w.country_code",
+        "artist_count_query": "SELECT COUNT(DISTINCT credit.artist_uri) FROM mart_songs_weekly w JOIN dim_song s USING (song_id) CROSS JOIN UNNEST(LIST_DISTINCT(STRING_SPLIT(COALESCE(s.artist_uris, ''), '|'))) credit(artist_uri) WHERE w.week_start BETWEEN ? AND ? AND w.country_code <> 'global' AND w.is_complete_week AND list_has_any(string_split(COALESCE(s.artist_uris, ''), '|'), ?)  AND list_contains(?, credit.artist_uri)",
+        "parameter_order": [
+          "start_week",
+          "end_week",
+          "verified_artist_identifiers"
+        ],
+        "artist_count_extra_parameter": "verified_artist_identifiers"
+      }
+    },
+    {
+      "name": "ee",
+      "week_start_from": "2025-12-29",
+      "week_start_through": "2026-11-30",
+      "country_codes": [
+        "ee"
+      ],
+      "country_rule": "Only the listed country codes",
+      "complete_country_weeks_only": true,
+      "observed": {
+        "artists_with_charted_songs": 46,
+        "artists_with_foreign_chart_streams": 0,
+        "artists_without_foreign_chart_streams": 46,
+        "chart_markets": 1,
+        "foreign_chart_markets": 0,
+        "chart_streams": 52966540,
+        "estonia_chart_streams": 52966540,
+        "foreign_chart_streams": 0,
+        "foreign_share_of_chart_streams_pct": 0.0,
+        "sum_of_artist_chart_streams_with_shared_credits": 61688538,
+        "markets": [
+          {
+            "country_code": "ee",
+            "country_name": "Estonia",
+            "chart_streams": 52966540,
+            "distinct_songs": 257,
+            "credited_verified_artists": 46,
+            "observed_weeks": 48
+          }
+        ]
+      },
+      "direct_fact_checks": {
+        "country_streams_song_counts_and_week_counts_match": true,
+        "artist_count_matches": true,
+        "artist_identifiers_are_unique": true,
+        "artist_domestic_plus_foreign_streams_match_total": true,
+        "direct_country_rows": [
+          {
+            "country_code": "ee",
+            "chart_streams": 52966540,
+            "distinct_songs": 257,
+            "observed_weeks": 48
+          }
+        ],
+        "direct_artist_count": 46,
+        "country_query": "SELECT w.country_code, SUM(w.weekly_streams) AS streams, COUNT(DISTINCT w.song_id) AS songs, COUNT(DISTINCT w.week_start) AS observed_weeks FROM mart_songs_weekly w JOIN dim_song s USING (song_id) WHERE w.week_start BETWEEN ? AND ? AND w.country_code <> 'global' AND w.is_complete_week AND list_has_any(string_split(COALESCE(s.artist_uris, ''), '|'), ?) AND list_contains(?, w.country_code)  GROUP BY w.country_code ORDER BY w.country_code",
+        "artist_count_query": "SELECT COUNT(DISTINCT credit.artist_uri) FROM mart_songs_weekly w JOIN dim_song s USING (song_id) CROSS JOIN UNNEST(LIST_DISTINCT(STRING_SPLIT(COALESCE(s.artist_uris, ''), '|'))) credit(artist_uri) WHERE w.week_start BETWEEN ? AND ? AND w.country_code <> 'global' AND w.is_complete_week AND list_has_any(string_split(COALESCE(s.artist_uris, ''), '|'), ?) AND list_contains(?, w.country_code)  AND list_contains(?, credit.artist_uri)",
+        "parameter_order": [
+          "start_week",
+          "end_week",
+          "verified_artist_identifiers",
+          "selected_country_codes"
+        ],
+        "artist_count_extra_parameter": "verified_artist_identifiers"
+      }
+    },
+    {
+      "name": "fi",
+      "week_start_from": "2025-12-29",
+      "week_start_through": "2026-11-30",
+      "country_codes": [
+        "fi"
+      ],
+      "country_rule": "Only the listed country codes",
+      "complete_country_weeks_only": true,
+      "observed": {
+        "artists_with_charted_songs": 2,
+        "artists_with_foreign_chart_streams": 2,
+        "artists_without_foreign_chart_streams": 0,
+        "chart_markets": 1,
+        "foreign_chart_markets": 1,
+        "chart_streams": 100950,
+        "estonia_chart_streams": 0,
+        "foreign_chart_streams": 100950,
+        "foreign_share_of_chart_streams_pct": 100.0,
+        "sum_of_artist_chart_streams_with_shared_credits": 100950,
+        "markets": [
+          {
+            "country_code": "fi",
+            "country_name": "Finland",
+            "chart_streams": 100950,
+            "distinct_songs": 3,
+            "credited_verified_artists": 2,
+            "observed_weeks": 3
+          }
+        ]
+      },
+      "direct_fact_checks": {
+        "country_streams_song_counts_and_week_counts_match": true,
+        "artist_count_matches": true,
+        "artist_identifiers_are_unique": true,
+        "artist_domestic_plus_foreign_streams_match_total": true,
+        "direct_country_rows": [
+          {
+            "country_code": "fi",
+            "chart_streams": 100950,
+            "distinct_songs": 3,
+            "observed_weeks": 3
+          }
+        ],
+        "direct_artist_count": 2,
+        "country_query": "SELECT w.country_code, SUM(w.weekly_streams) AS streams, COUNT(DISTINCT w.song_id) AS songs, COUNT(DISTINCT w.week_start) AS observed_weeks FROM mart_songs_weekly w JOIN dim_song s USING (song_id) WHERE w.week_start BETWEEN ? AND ? AND w.country_code <> 'global' AND w.is_complete_week AND list_has_any(string_split(COALESCE(s.artist_uris, ''), '|'), ?) AND list_contains(?, w.country_code)  GROUP BY w.country_code ORDER BY w.country_code",
+        "artist_count_query": "SELECT COUNT(DISTINCT credit.artist_uri) FROM mart_songs_weekly w JOIN dim_song s USING (song_id) CROSS JOIN UNNEST(LIST_DISTINCT(STRING_SPLIT(COALESCE(s.artist_uris, ''), '|'))) credit(artist_uri) WHERE w.week_start BETWEEN ? AND ? AND w.country_code <> 'global' AND w.is_complete_week AND list_has_any(string_split(COALESCE(s.artist_uris, ''), '|'), ?) AND list_contains(?, w.country_code)  AND list_contains(?, credit.artist_uri)",
+        "parameter_order": [
+          "start_week",
+          "end_week",
+          "verified_artist_identifiers",
+          "selected_country_codes"
+        ],
+        "artist_count_extra_parameter": "verified_artist_identifiers"
+      }
+    }
+  ],
+  "count_rules": [
+    "Country totals count each eligible song-week-country observation once.",
+    "Each credited verified artist receives the full song streams. Artist totals can overlap for collaborations.",
+    "Foreign means any selected country other than Estonia. The worldwide chart is excluded.",
+    "These results measure observed song-chart streams, not total Spotify streams or artist-chart presence points."
+  ]
+}
