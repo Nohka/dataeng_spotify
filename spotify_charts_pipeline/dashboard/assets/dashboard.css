@@ -26,6 +26,10 @@
 [data-testid="stMarkdownContainer"] p {
     margin-bottom: 0.15rem;
 }
+/* Preserve Streamlit's final paragraph height inside popovers. */
+[data-testid="stPopoverBody"] [data-testid="stMarkdown"] [data-testid="stMarkdownContainer"] > p:last-child {
+    margin-bottom: 1rem;
+}
 [data-testid="stWidgetLabel"] p,
 [data-testid="stMetricLabel"] p {
     font-size: 0.8rem;

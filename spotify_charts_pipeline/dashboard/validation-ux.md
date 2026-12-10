@@ -9,6 +9,23 @@ The [pipeline validation](validation.md) records the successful ingestion, 42 db
 The final audit did not start another source update, dbt run, or publication.
 Saved notebook output does not serve as evidence.
 
+## Data updates menu: December 10, 2026
+
+The update button tooltip covered menu text.
+The compact paragraph style also reduced the source heading's layout height.
+The fix removes redundant button tooltips and restores the final paragraph margin inside popovers.
+Button labels retain their original height.
+
+All 12 isolated browser cases passed at 1280 × 720 and 390 × 844.
+The cases cover ready, active, complete, failed, unavailable, and missing-snapshot states.
+Active status details remain readable after expansion.
+Both live browser checks passed after deployment without text overlap, horizontal overflow, or page errors.
+
+The live snapshot reports Kaggle version 185 and chart observations through December 8, 2026.
+These interface checks did not request a source update.
+Local records remain in the ignored directory `evidence/archive/2026-12-10-update-menu/`.
+No new screenshots enter the repository.
+
 ## Current interface and business questions
 
 The dashboard has three main pages.

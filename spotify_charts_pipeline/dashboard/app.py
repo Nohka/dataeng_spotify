@@ -81,7 +81,6 @@ def refresh_controls(published_at=None):
         st.info("Source updates are unavailable.")
         st.button(
             "Update from Kaggle", disabled=True,
-            help="Source updates are unavailable on this host.",
             width="stretch",
         )
         st.caption("The current validated snapshot remains available.")
@@ -117,7 +116,6 @@ def refresh_controls(published_at=None):
     if st.button(
         "Update from Kaggle", type="primary",
         disabled=not status.get("can_refresh", False),
-        help="Download the latest source version, load raw tables, then build and test the dashboard data.",
         width="stretch",
     ):
         try:
