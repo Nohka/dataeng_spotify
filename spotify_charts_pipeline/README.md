@@ -2,6 +2,8 @@
 
 The [Streamlit dashboard guide](dashboard/README.md) adds metric views, filters, CSV downloads, and snapshot publication.
 The dashboard uses port 8501 in the existing Compose stack.
+The [Project 3 submission guide](../project3/README.md) selects weekly leaders and breakout candidates for radio hosts.
+It records frozen findings, filter checks, report sources, and submission requirements.
 
 Data pipeline for the Kaggle dataset [Spotify Charts (Daily Updated)](https://www.kaggle.com/datasets/gonzalopezgil/spotify-charts-daily-updated).
 Airflow downloads the data and loads it into a raw Postgres database; dbt builds a star schema in a

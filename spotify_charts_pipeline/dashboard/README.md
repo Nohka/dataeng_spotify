@@ -1,7 +1,9 @@
 # Streamlit dashboard
 
-The dashboard answers the five project questions with the validated gold tables.
+The dashboard supports the five project questions with the validated gold tables.
 It runs as the `dashboard` service in the existing Docker Compose stack.
+The [Project 3 submission](../../project3/README.md) focuses on Q2, weekly leaders, and Q4, breakout candidates, for radio hosts.
+The other analyses remain available for additional exploration.
 
 | View | Metrics | Filters |
 |---|---|---|
@@ -229,6 +231,25 @@ Reserve additional memory for Airflow, PostgreSQL, and the dashboard.
 The dashboard container has a 1 GB limit.
 Its query engine uses two threads and a 512 MB memory limit.
 
+### Environment settings
+
+Set user configuration in the pipeline's local `.env`.
+The [example file](../.env.example) also lists database and Airflow settings.
+
+| Variable | Default or required value | Purpose |
+|---|---|---|
+| `DASHBOARD_PORT` | `8501` | Dashboard port on the host |
+| `DASHBOARD_REFRESH_TOKEN` | Blank disables source updates | Shared random secret with at least 32 characters |
+| `DASHBOARD_REFRESH_COOLDOWN_SECONDS` | `21600`, minimum `60` | Shared interval between accepted source updates |
+| `PIPELINE_START_DATE` | `2025-01-01`; frozen Project 3 results use `2026-01-01` | Earliest chart date for ingestion and dbt |
+| `KAGGLE_DATASET_VERSION` | Blank selects latest | Default version for manual ingestion; the dashboard action always requests latest |
+| `DUCKDB_MEMORY_LIMIT` | `4GB`; verified host uses `8GB` | Warehouse transformation memory limit |
+| `KAGGLE_USERNAME`, `KAGGLE_KEY` | Optional | Credentials if the public download requires authentication |
+
+Compose supplies `DASHBOARD_DATA_DIR=/dashboard-data` and `DASHBOARD_REFRESH_URL=http://dashboard-refresh:8090`.
+The publisher receives its separate warehouse, dbt artifact, and destination paths from Compose.
+These internal paths do not require local `.env` changes.
+
 ## Refresh source data
 
 The **Update from Kaggle** action requests the latest dataset version.
@@ -385,7 +406,9 @@ docker compose run --rm --no-deps \
 
 Run this comparison when no dbt build uses the warehouse.
 It executes all five original SQL files and tests all five views with actual data.
-It also compares the parameterized Estonia query with Q2.
+It also compares the parameterized queries with the shared columns of Q1–Q5.
+The [Project 3 validator](validate_project3.py) additionally checks displayed results and actual filter changes against direct gold SQL.
+The [submission guide](../../project3/README.md#reproduce-the-results) provides its command and frozen result version.
 
 To check availability during a transformation, start this monitor in another terminal:
 

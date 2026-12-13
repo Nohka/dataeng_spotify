@@ -13,8 +13,8 @@ That's a lot of rows (almost 4 million song rows since January 2026)
 and the raw files are messy: songs have several URIs, the same artist sometimes appears twice on one day's chart,
 labels go missing, and release dates are unreliable.
 
-This project cleans all of that up in three steps and ends with a **star schema**:
-three weekly fact tables surrounded by three dimension tables. Analysts query the star schema and never touch the raw data.
+This project cleans the data in three steps and produces a **star schema**:
+three fact tables and three dimension tables. Analysts query the star schema without access to the raw data.
 
 ```
 raw CSVs  ──►  staging  ──►  intermediate  ──►  marts and dims (star schema)
@@ -39,8 +39,48 @@ spotify_charts_pipeline/       # project 2: Main project
    notebooks/                  # exploratory analysis and model prototypes
    sql/                        # updated SQL scripts
 
+project3/                      # project 3: selected findings, checks, and PDF drafts
+
 README.md                      # repository overview
 ```
+
+## Project 3: weekly leaders and breakout candidates
+
+The [Project 3 submission guide](project3/README.md) selects **Q2 and Q4** for radio hosts:
+
+1. Which songs lead Estonia's latest complete chart week?
+2. Which songs gain the most chart streams after a previous week outside the Top 20 or without an observation?
+
+These questions support a weekly playlist review and a separate queue of songs to inspect.
+The other three analyses remain available as additional context.
+Project 2 replaced the proposed blended hotness score with weekly chart streams and separate growth.
+Project 3 retains those definitions and adds the dashboard, filters, validated extracts, and checks.
+
+The review version is **`project3-review-20261213`**.
+Its [frozen results](project3/results/validation.json) use Kaggle version **185** and snapshot `caa2137db86144f890203e05991bc1d7`.
+The selected complete week is **November 30–December 6, 2026**.
+Later chart observations through December 8 belong to an incomplete week.
+The live dashboard can advance beyond these frozen results.
+
+| Selected question | Observed answer | Interpretation and limit |
+|---|---|---|
+| Q2: Weekly leaders | “Last Christmas” leads with 34,295 chart streams, up 22.9%. The market total rises 6.6%. | The verified Estonian artist selection falls 10.2%. Overall growth does not describe every artist group. These are Top-200 chart streams. |
+| Q4: Breakout candidates | “VOGUE” leads Estonia's candidates with a gain of 8,764. Nat King Cole's “The Christmas Song” gains 8,425. | “VOGUE” has no measured previous-week baseline. The gain rule uses zero, but percentage growth remains unavailable. |
+
+The [findings and filter checks](project3/README.md#findings-and-filter-behavior) explain the metrics, joins, units, exact selections, and limitations.
+The [reproduction commands](project3/README.md#reproduce-the-results) rebuild the gold layer and validate displayed results.
+The [retrospective](project3/Retrospective.pdf) and [A0 portrait poster](project3/Poster.pdf) are review drafts with reproducible sources.
+
+| Member | Project 3 responsibility | Contribution |
+|---|---|---:|
+| Laura | Pipeline implementation and integration | 25% |
+| Kristel | Tests and pipeline improvements | 25% |
+| Kadi | Tests and documentation | 25% |
+| Tarvo Metspalu | Dashboard and tests | 25% |
+| **Total** | | **100%** |
+
+The Project 3 shares follow the group's declaration.
+The [submission checklist](project3/README.md#submission-checklist) separates verified repository requirements from final review and Moodle submission.
 
 ## Streamlit dashboard
 

@@ -124,3 +124,16 @@ The root README now explains the Streamlit choice, dashboard architecture, setup
 The assistant also created [CHAT_HISTORY.md](CHAT_HISTORY.md) at the user's request.
 That document follows the earlier project history format and groups the dashboard work into three stages.
 It identifies the account as a condensed reconstruction, not a verbatim transcript.
+
+## Project 3 review: December 13, 2026
+
+Codex compared the revised course brief with the code, documentation, and actual gold extract.
+It assisted with the selected Q2/Q4 narrative, direct SQL and displayed-result checks, README updates, and draft report and poster.
+The user supplied the previous reports, confirmed responsibilities, and declared equal Project 3 shares.
+The actual-data checks block source-update requests and use the existing validated snapshot.
+The broader tests compare the warehouse, extract, and dashboard behavior.
+
+The [retrospective source](../project3/retrospective.md#ai-assessment) assesses substantial AI assistance, corrections, rejected choices, and remaining limits.
+The report and poster remain review drafts.
+A share link for this Codex conversation is not available in the supplied materials.
+The earlier session links remain separate records of their original purposes.
