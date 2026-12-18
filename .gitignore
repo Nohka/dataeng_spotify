@@ -1,6 +1,2 @@
-# Keep the private submission reports on this host.
-/1st_report.pdf
-/submission_2_WIP.docx
-
 # Local environment for the optional Project 3 PDF build.
 /.venv-project3/

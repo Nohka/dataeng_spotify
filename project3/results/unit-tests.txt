@@ -1,5 +1,5 @@
-2026-12-13 04:59:42.286 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
-2026-12-13 04:59:42.287 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-18 11:11:08.045 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-18 11:11:08.046 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
 test_all_scoped_queries_bind_untrusted_identifiers (test_all_artist_scopes.AllArtistScopeTests.test_all_scoped_queries_bind_untrusted_identifiers) ... ok
 test_artist_reach_filters_the_artist_but_preserves_all_observed_country_weeks (test_all_artist_scopes.AllArtistScopeTests.test_artist_reach_filters_the_artist_but_preserves_all_observed_country_weeks) ... ok
 test_artist_search_only_returns_exact_verified_profiles (test_all_artist_scopes.AllArtistScopeTests.test_artist_search_only_returns_exact_verified_profiles) ... ok
@@ -23,8 +23,8 @@ test_invalid_identifiers_do_not_enable_an_unverified_scope (test_artist_scope.Ar
 test_missing_or_empty_list_does_not_become_all_artists (test_artist_scope.ArtistScopeTests.test_missing_or_empty_list_does_not_become_all_artists) ... ok
 test_missing_provenance_does_not_enable_the_scope (test_artist_scope.ArtistScopeTests.test_missing_provenance_does_not_enable_the_scope) ... ok
 test_verified_identifiers_remain_exact_and_unique (test_artist_scope.ArtistScopeTests.test_verified_identifiers_remain_exact_and_unique) ... ok
-test_artist_metadata_returns_a_portrait_and_artist_link (test_artwork.ArtworkTests.test_artist_metadata_returns_a_portrait_and_artist_link) ... 2026-12-13 04:59:43.814 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
-2026-12-13 04:59:43.814 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+test_artist_metadata_returns_a_portrait_and_artist_link (test_artwork.ArtworkTests.test_artist_metadata_returns_a_portrait_and_artist_link) ... 2026-12-18 11:11:09.620 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-18 11:11:09.621 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
 ok
 test_empty_tables_keep_their_schema (test_artwork.ArtworkTests.test_empty_tables_keep_their_schema) ... ok
 test_enrichment_limits_requests_to_50_rows_and_four_workers (test_artwork.ArtworkTests.test_enrichment_limits_requests_to_50_rows_and_four_workers) ... ok
@@ -35,14 +35,14 @@ test_invalid_json_and_large_responses_use_the_fallback (test_artwork.ArtworkTest
 test_successful_metadata_remains_cached_after_short_cache_expires (test_artwork.ArtworkTests.test_successful_metadata_remains_cached_after_short_cache_expires) ... ok
 test_track_metadata_uses_a_fixed_endpoint_and_short_timeout (test_artwork.ArtworkTests.test_track_metadata_uses_a_fixed_endpoint_and_short_timeout) ... ok
 test_untrusted_thumbnail_urls_are_rejected (test_artwork.ArtworkTests.test_untrusted_thumbnail_urls_are_rejected) ... ok
-test_all_five_views_and_empty_filters (test_dashboard.DashboardTests.test_all_five_views_and_empty_filters) ... 2026-12-13 04:59:43.935 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 04:59:44.409 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 04:59:44.521 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 04:59:50.977 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 04:59:57.132 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 04:59:57.376 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_all_five_views_and_empty_filters (test_dashboard.DashboardTests.test_all_five_views_and_empty_filters) ... 2026-12-18 11:11:09.745 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:10.238 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:10.351 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:16.854 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:23.105 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:23.352 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_app_handles_missing_snapshot (test_dashboard.DashboardTests.test_app_handles_missing_snapshot) ... 2026-12-13 04:59:57.703 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_app_handles_missing_snapshot (test_dashboard.DashboardTests.test_app_handles_missing_snapshot) ... 2026-12-18 11:11:23.684 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
 test_artist_rank_uses_chart_day_weights (test_dashboard.DashboardTests.test_artist_rank_uses_chart_day_weights) ... ok
 test_artist_values_are_bound_parameters (test_dashboard.DashboardTests.test_artist_values_are_bound_parameters) ... ok
@@ -57,22 +57,22 @@ test_month_filter_does_not_reclassify_an_old_hit (test_dashboard.DashboardTests.
 test_publication_quotes_raw_database_connection_values (test_dashboard.DashboardTests.test_publication_quotes_raw_database_connection_values) ... ok
 test_publication_uses_latest_daily_date_outside_the_release_cohort (test_dashboard.DashboardTests.test_publication_uses_latest_daily_date_outside_the_release_cohort) ... ok
 test_release_cohort_excludes_active_histories (test_dashboard.DashboardTests.test_release_cohort_excludes_active_histories) ... ok
-test_shared_scope_persists_and_filters_every_tab_without_a_foreign_artist_fallback (test_global_artist_scope.GlobalArtistScopeTests.test_shared_scope_persists_and_filters_every_tab_without_a_foreign_artist_fallback) ... 2026-12-13 04:59:59.783 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:00:00.188 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:00:08.047 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:00:42.555 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:00:42.812 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:00:43.118 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_shared_scope_persists_and_filters_every_tab_without_a_foreign_artist_fallback (test_global_artist_scope.GlobalArtistScopeTests.test_shared_scope_persists_and_filters_every_tab_without_a_foreign_artist_fallback) ... 2026-12-18 11:11:25.908 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:26.391 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:11:34.247 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:09.146 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:09.410 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:09.720 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_analysis_filters_persist_across_main_tabs (test_market_artist_scope.MarketArtistScopeTests.test_analysis_filters_persist_across_main_tabs) ... 2026-12-13 05:00:43.293 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:00:44.180 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:01:04.824 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:01:05.065 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-13 05:01:05.170 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_analysis_filters_persist_across_main_tabs (test_market_artist_scope.MarketArtistScopeTests.test_analysis_filters_persist_across_main_tabs) ... 2026-12-18 11:12:09.899 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:10.862 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:31.494 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:31.744 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 11:12:31.855 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country (test_market_artist_scope.MarketArtistScopeTests.test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country) ... 2026-12-13 05:01:12.997 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_toggle_resets_country_once_and_changes_market_results (test_market_artist_scope.MarketArtistScopeTests.test_toggle_resets_country_once_and_changes_market_results) ... 2026-12-18 11:12:39.770 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_unavailable_artist_list_does_not_display_unfiltered_metrics (test_market_artist_scope.MarketArtistScopeTests.test_unavailable_artist_list_does_not_display_unfiltered_metrics) ... 2026-12-13 05:01:13.799 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_unavailable_artist_list_does_not_display_unfiltered_metrics (test_market_artist_scope.MarketArtistScopeTests.test_unavailable_artist_list_does_not_display_unfiltered_metrics) ... 2026-12-18 11:12:41.026 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
 test_breakout_details_preserve_a_missing_prior_song (test_metric_details.MetricDetailTests.test_breakout_details_preserve_a_missing_prior_song) ... ok
 test_country_coverage_includes_weeks_without_the_artist (test_metric_details.MetricDetailTests.test_country_coverage_includes_weeks_without_the_artist) ... ok
@@ -126,6 +126,6 @@ test_invalid_start_date_does_not_reach_airflow (test_refresh.RefreshTests.test_i
 test_refresh_uses_the_configured_window_and_latest_version (test_refresh.RefreshTests.test_refresh_uses_the_configured_window_and_latest_version) ... ok
 
 ----------------------------------------------------------------------
-Ran 102 tests in 96.752s
+Ran 102 tests in 98.499s
 
 OK

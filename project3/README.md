@@ -1,44 +1,12 @@
-# Project 3 submission guide
+# Project 3 · Spotify Charts dashboard
 
-This directory applies the revised Project 3 brief dated December 11, 2026.
-The submission focuses on Q2 and Q4 for radio hosts.
-The dashboard retains the other analyses as additional context.
-Question numbers follow the implemented pipeline README.
-The archived Project 1 demo filenames use a different numbering order.
+The dashboard helps radio hosts review weekly leaders (Q2) and find breakout candidates (Q4).
+Project 1 proposed a blended hotness score. Project 2 adopted weekly chart streams and displays growth separately.
+Project 3 retains that definition and adds filters, chart comparisons, and CSV downloads.
+The other three analyses remain available for context.
 
-| Deliverable | File | Status |
-|---|---|---|
-| Repository and instructions | [Root README](../README.md) | Code, setup, findings, contributions, and checks |
-| Retrospective | [Retrospective.pdf](Retrospective.pdf), [source](retrospective.md) | Review draft |
-| A0 portrait poster | [Poster.pdf](Poster.pdf), [source](poster.md) | Review draft |
-| Frozen analytical evidence | [validation.json](results/validation.json) and four result CSVs | Actual extract and displayed-result checks |
-
-The review version is the Git tag **`project3-review-20261213`**.
-The tag identifies the repository revision, both PDF drafts, and their source files.
-It does not submit the project to Moodle.
-
-## Selected questions and continuity
-
-Radio hosts need both established weekly leaders and a separate list of songs to inspect.
-Q2 supports a weekly playlist review.
-Q4 identifies candidates beyond the previous week's Top 20.
-These results support editorial judgment, rather than automatic song selection.
-
-| Stage | Continuity and change |
-|---|---|
-| Project 1 | Defined the radio-host objective, five business questions, and a proposed blended hotness score. |
-| Project 2 | Implemented Airflow, PostgreSQL raw tables, dbt, and six DuckDB gold tables. Refined hotness to weekly chart streams with growth shown separately. |
-| Project 3 | Retains the gold models and five example SQL files. Adds Streamlit, parameterized filters, validated Parquet extracts, source-update controls, and displayed-result checks. |
-
-The implemented model uses three fact tables and three dimensions.
-It replaces the outline's separate date and label dimensions with SQL calendar expressions and label attributes.
-It adds a country dimension from the existing seed.
-The [pipeline guide](../spotify_charts_pipeline/README.md#architecture) and [data dictionary](../spotify_charts_pipeline/DATA_DICTIONARY.md) describe these Project 2 changes.
-
-The source chart dataset remains unchanged.
-Project 3 adds a [referenced Estonian artist list](../spotify_charts_pipeline/dashboard/data/README.md) because chart data lacks nationality.
-The list supports a filter and does not establish complete national coverage.
-Optional artwork and the country-map asset affect presentation, not the selected metrics.
+Follow the [pipeline setup](../spotify_charts_pipeline/README.md#start-and-load) to run the dashboard at http://localhost:8501.
+See the [retrospective](Retrospective.pdf), [poster](Poster.pdf), and [AI disclosure](../AI_DISCLOSURE.md).
 
 ## Findings and filter behavior
 
@@ -103,174 +71,103 @@ The result is a candidate list, rather than proof of commercial success.
 
 Complete rows: [all artists](results/q4_breakouts_all_artists.csv) and [Estonian artist scope](results/q4_breakouts_estonian_artists.csv).
 
-### Charts and filter scope
+### Dashboard filters and limits
 
-| Control | Affected outputs |
+| View | Measures and controls |
 |---|---|
-| Market country, week, label, and artist | Market metrics, top-song card, weekly trend, top-song comparison, and download |
-| Market trend length and scale | Trend chart only |
-| Shared Estonian artist switch | Both selected analyses and all their metrics, charts, tables, and downloads |
-| Breakout country, week, and minimum streams | Breakout candidates, gain chart, table, and download |
-| Breakout result count | Number of displayed candidates and downloaded rows |
+| Market overview | Country, week, label, and artist apply to the metrics, top song, trend, and song rows. Type an artist name in the menu to search the selected week. Trend length and linear scale affect only the trend chart. |
+| Breakouts | Country, week, and minimum streams apply to the candidates and gain chart. Result count limits the chart, table, and CSV. |
+| Artist reach | Artist, countries, week range, and complete weeks apply to the map and country comparison. The original strongest-country result uses presence points. The Estonian overview uses credited-song streams. |
+| Label consistency | Month range and label filter apply to new Top-10 hits. The denominator counts observed months, including months without new hits for the label. |
+| Chart lifespan | Release cohort and countries select song and country histories. The active-history option includes active rows in the distribution. The completed-history summary excludes those rows. |
 
-The country and week controls retain separate values for each analysis.
-Changing the market country does not change the breakout country.
-The [actual-data validator](../spotify_charts_pipeline/dashboard/validate_project3.py) checks the shared artist switch, its restoration, and the breakout country and minimum-stream filters.
-It reconciles displayed market metrics, chart data, song tables, and the top-song card with direct gold SQL.
-The extract's unique keys prevent duplicate dimension rows from multiplying the joins.
+The verified Estonian artist switch applies across all five views. Song views include collaborations.
+When the switch turns on, Market overview and Breakouts select Estonia in place of another single country.
+Users can select other countries again. Breakouts retains **All countries** when selected.
+Each tab retains its own country and week. The Market artist menu lists artists that match the current country, week, label, and scope.
 
-### Dashboard screenshots
+### Screenshots
 
-These retained interface screenshots date from December 8 and show Kaggle version 183.
-They document the layout, not the provenance of the version 185 results above.
-The December 10 update-menu repair appears in the [interface validation](../spotify_charts_pipeline/dashboard/validation-ux.md#data-updates-menu-december-10-2026).
+Market overview shows the review interface with version 185. The two companion views show the earlier version 183 interface.
+The saved results below use version 185.
 
-![Market overview: weekly trend, song comparison, and shared artist control](../spotify_charts_pipeline/dashboard/evidence/three-page-market-overview-1280x720-popover-final.png)
+![Market overview with weekly trend and song comparison](../spotify_charts_pipeline/dashboard/evidence/market-overview.png)
 
-![Discovery and reach: breakout candidates beside the additional artist analysis](../spotify_charts_pipeline/dashboard/evidence/three-page-discovery-and-reach-1280x720-popover-final.png)
+[Discovery & reach](../spotify_charts_pipeline/dashboard/evidence/discovery-and-reach.png) · [Labels & lifespan](../spotify_charts_pipeline/dashboard/evidence/labels-and-lifespan.png)
 
-## Data version and gold integration
+## Data version and evidence
 
-| Field | Frozen result value |
+| Field | Submitted result |
 |---|---|
-| Dataset | Kaggle Spotify Charts (Daily Updated), version **185** |
-| Analysis start | `2026-01-01` |
-| Latest chart observation | `2026-12-08` |
-| Snapshot | `caa2137db86144f890203e05991bc1d7` |
-| dbt invocation | `0d1fdb11-1328-4b88-8b0f-ffce7bc1a93a` |
-| dbt build | `2026-12-10T09:57:06.473119Z` |
-| Successful dbt tests | **42** |
+| Source | Spotify Charts (Daily Updated), Kaggle version **185** |
+| First chart date | January 1, 2026 |
+| Last chart observation | December 8, 2026 |
+| Selected complete Estonia week | November 30–December 6, 2026 |
+| Published extract | `caa2137db86144f890203e05991bc1d7` |
+| dbt invocation | `0d1fdb11-1328-4b88-8b0f-ffce7bc1a93a` (42 tests passed) |
 
-December 7–8 observations do not form a complete week.
-The selected latest complete Estonia week therefore starts on November 30.
-The [result record](results/validation.json) includes metadata and SHA-256 hashes for all six extract files and the artist list.
-Earlier [Project 2 results](../spotify_charts_pipeline/dashboard/evidence/source-refresh-queries/README.md) remain labeled as version 183.
+The poster, retrospective, and four CSVs record version 185 and the filters above.
+The live dashboard shows its actual dataset version under **Data updates**.
+Newer versions can change the latest complete week, source records, and reported values.
 
-Q2 and Q4 read `mart_songs_weekly` joined to `dim_song` on `song_id`.
-Q4 also joins `dim_country` on `country_code`.
-The fact grain is week, country, and canonical song.
-The publisher exports these gold tables without another metric transformation.
-Dashboard SQL applies bound filters and aggregations over the extract.
-The six gold tables and all original queries remain in the repository.
+If Kaggle still serves version 185, use the [pipeline command](../spotify_charts_pipeline/README.md#start-and-load) with `dataset_version` set to `185`.
+If version 185 is unavailable, set `dataset_version` to `latest` to run the dashboard.
+Use the [four result CSVs](results/) and [version 185 validation record](results/validation.json) to inspect the submitted figures.
+The CSVs contain result rows. The application uses the full gold extract generated by the pipeline.
 
-Relevant code:
+## Dashboard design
 
-- [Weekly gold transformation](../spotify_charts_pipeline/dbt_project/models/intermediate/int_songs_weekly.sql)
-- [Dashboard queries](../spotify_charts_pipeline/dashboard/queries.py)
-- [Extract generator](../spotify_charts_pipeline/scripts/publish_dashboard.py)
-- [Publication after dbt](../spotify_charts_pipeline/dags/dbt_transform.py)
-- [Warehouse and extract comparison](../spotify_charts_pipeline/dashboard/validate_snapshot.py)
-- [Project 3 displayed-result and filter checks](../spotify_charts_pipeline/dashboard/validate_project3.py)
+Streamlit uses the existing Python and Docker Compose stack.
+It provides filters, tables, and interactive charts through Altair with one local web service.
+The dashboard reads immutable Parquet extracts with DuckDB. dbt can rebuild the warehouse while the current dashboard extract remains available.
+The publisher switches the current extract only after a successful build and publication.
+Spotify artwork is optional. The charts and results still work when images are unavailable.
+The metric guide under each view explains its scope and limits.
 
-## Reproduce the results
+Q2 and Q4 join weekly song facts to `dim_song` on `song_id`.
+Q4 joins `dim_country` on `country_code` for display.
+The gold fact grain is one song, country, and week. Stream counts describe observed daily Top-200 charts.
+See the [weekly model](../spotify_charts_pipeline/dbt_project/models/intermediate/int_songs_weekly.sql), [dashboard queries](../spotify_charts_pipeline/dashboard/queries.py), and [publisher](../spotify_charts_pipeline/scripts/publish_dashboard.py).
 
-### Setup and data access
+## Validation
 
-Install Docker with Compose.
-Use the [pipeline setup](../spotify_charts_pipeline/README.md#requirements) for the complete dependencies, memory, disk, ports, and optional Kaggle credentials.
-The [dashboard guide](../spotify_charts_pipeline/dashboard/README.md#start-the-dashboard) provides all dashboard settings and commands.
-The images install their pinned Python dependencies.
+The [version 185 record](results/validation.json) contains the extract hashes and the actual-data checks.
+Direct gold SQL matches displayed metrics, trends, song rows, and the top-song card.
+The artist filter changes Estonia's weekly result from 2,283,109 to 707,492 streams.
+The checks also cover restoration of the full scope and changes to the breakout country and minimum streams.
 
-From the repository root, prepare the local configuration:
+The [warehouse comparison](results/warehouse-parity.json) records matches for the five original SQL queries and five parameterized comparisons.
+The [unit-test record](results/unit-tests.txt) covers synthetic cases separately.
+An earlier browser run passed 37 checks, including the 1280 × 720 and 1440 × 800 layouts.
+At 390 pixels, use the Label consistency table for values that are hard to compare in the heatmap.
 
-```bash
-cd spotify_charts_pipeline
-cp .env.example .env
-```
-
-Set these values in `.env`:
-
-```dotenv
-PIPELINE_START_DATE=2026-01-01
-KAGGLE_DATASET_VERSION=185
-DUCKDB_MEMORY_LIMIT=8GB
-```
-
-Reserve memory for the other services in addition to the DuckDB limit.
-Keep `.env` outside Git.
-A blank `DASHBOARD_REFRESH_TOKEN` disables dashboard source updates.
-Set a random token of at least 32 characters to enable that optional action.
-The [refresh guide](../spotify_charts_pipeline/dashboard/README.md#refresh-source-data) provides the token command and all refresh settings.
-
-Start the existing stack:
+From `spotify_charts_pipeline/`, run the tests and actual-data checks after a successful publication:
 
 ```bash
-docker compose up -d --build
-docker compose ps -a
-```
+docker compose run --rm --no-deps \
+  -v "$PWD/scripts:/publisher:ro" \
+  dashboard python -m unittest discover -s tests -v
 
-The raw and metadata databases must be healthy.
-The initialization container must exit with code zero.
-Open the dashboard at `http://localhost:8501`.
-The initial empty state persists until the first successful gold publication.
+docker compose run --rm --no-deps \
+  -v "$PWD/data/warehouse:/warehouse:ro" \
+  -v "$PWD/sql/queries:/queries:ro" \
+  dashboard python validate_snapshot.py \
+    --warehouse /warehouse/spotify.duckdb --sql-directory /queries --views
 
-The public dataset supplies the data.
-This repository does not include the large raw files, warehouse, or Parquet generations.
-The four CSVs in this directory contain actual result rows for review, not a substitute dashboard extract.
-
-### Build the pinned gold version
-
-Execute these commands only when no other source update or dbt run is active:
-
-```bash
-docker compose exec -T airflow-scheduler airflow dags unpause kaggle_to_raw
-docker compose exec -T airflow-scheduler airflow dags unpause dbt_transform
-docker compose exec -T airflow-scheduler airflow dags trigger kaggle_to_raw \
-  --conf '{"start_date":"2026-01-01","dataset_version":"185"}'
-```
-
-Require both ingestion and its associated `dbt_transform` run to succeed.
-Require `publish_dashboard` to succeed.
-The new generation receives a new snapshot identifier even for the same dataset version.
-Compare its table hashes and results with the frozen record.
-Do not treat a changed identifier alone as a data difference.
-
-To update only the gold layer from existing raw tables:
-
-```bash
-docker compose exec -T airflow-scheduler airflow dags trigger dbt_transform \
-  --conf '{"start_date":"2026-01-01"}'
-```
-
-The dashboard's **Update from Kaggle** requests the latest version.
-It does not reproduce pinned version 185.
-After publication, reload the page or select **Load latest results**.
-The [refresh documentation](../spotify_charts_pipeline/dashboard/README.md#data-access-and-freshness) explains snapshots, cache behavior, and source freshness.
-
-### Check analytical correctness
-
-When the frozen snapshot is still current, run:
-
-```bash
 mkdir -p data/project3-check
 docker compose run --rm --no-deps \
-  --user "$(id -u):$(id -g)" \
-  -v "$PWD/data/project3-check:/output" \
-  dashboard python validate_project3.py \
-  --snapshot-id caa2137db86144f890203e05991bc1d7 \
-  --output-directory /output
+  --user "$(id -u):$(id -g)" -v "$PWD/data/project3-check:/output" \
+  dashboard python validate_project3.py --output-directory /output
 ```
 
-The identifier check prevents an unnoticed change of data generation.
-For a rebuilt generation, inspect its metadata and use its identifier instead.
-The validator reads snapshots and blocks source-update requests.
-It writes four CSVs and `validation.json` after all checks pass.
-Compare those files with [results/](results/).
+Run the warehouse comparison when dbt is idle.
+Pass the current identifier to `validate_project3.py` with `--snapshot-id` to require a specific extract.
+The validator uses the current extract and blocks source updates.
+A rebuild creates a new extract identifier. Compare the data version, selected weeks, and result rows.
 
-Run the broader [warehouse parity and unit checks](../spotify_charts_pipeline/dashboard/README.md#checks) when no dbt writer holds the warehouse.
-The [saved parity record](results/warehouse-parity.json) covers all five original queries and their parameterized counterparts.
-The [unit-test output](results/unit-tests.txt) covers synthetic edge cases separately from actual findings.
-The December 13 review passes all 102 tests and all ten SQL comparisons.
-Both artist scopes run without exceptions across all five analyses.
-The displayed-result checks request no source update.
+## Build the PDFs
 
-### Build the PDF drafts
-
-The PDF build requires Python, the packages in [requirements.txt](requirements.txt), and the DejaVu Sans font family.
-The [build script](build_documents.py) reads the Markdown sources and frozen CSVs.
-It uses the [official logo](assets/README.md) and creates vector charts without extra chart PNGs.
-
-From the repository root:
+Install the DejaVu Sans fonts. From the repository root, run:
 
 ```bash
 python3 -m venv .venv-project3
@@ -278,41 +175,18 @@ python3 -m venv .venv-project3
 .venv-project3/bin/python project3/build_documents.py
 ```
 
-The PDF drafts require a group content review before submission.
+The builder uses the [retrospective source](retrospective.md), [poster source](poster.md), version 185 results, and the [university logo](assets/README.md).
 
-## Contributions and AI use
+## Submission version
 
-| Member | Project 3 responsibility | Contribution |
-|---|---|---:|
-| Laura | Pipeline implementation and integration | 25% |
-| Kristel | Tests and pipeline improvements | 25% |
-| Kadi | Tests and documentation | 25% |
-| Tarvo Metspalu | Dashboard and tests | 25% |
-| **Total** | | **100%** |
+After the PR merges and the team confirms the deliverables, tag the exact commit to submit on `main`.
+These commands assume a clean checkout:
 
-The responsibilities follow the final Project 2 report and the group's Project 3 update.
-The group confirmed equal Project 3 shares.
-The earlier Project 2 percentages do not apply here.
+```bash
+git switch main
+git pull --ff-only origin main
+git tag -a project3-final -m "Project 3 submission"
+git push origin refs/tags/project3-final
+```
 
-Codex assisted with substantial implementation, tests, documentation, and these draft deliverables.
-The [retrospective](retrospective.md#ai-assessment) assesses verification, corrections, rejected options, and remaining limits.
-The [AI disclosure](../spotify_charts_pipeline/LLM_DISCLOSURE.md) records the earlier tools and available session links.
-The [condensed account](../spotify_charts_pipeline/CHAT_HISTORY.md) is not a verbatim transcript or a claim of three exchanges.
-A share link for the Codex conversation is not available in the supplied materials.
-
-## Submission checklist
-
-- [x] Select two questions and explain their value for radio hosts.
-- [x] Retain complete Airflow, dbt, dashboard, query, and extract code.
-- [x] Document setup, dependencies, variables, data access, and refresh.
-- [x] Include dashboard screenshots and metric limitations.
-- [x] Save actual-data reconciliation and filter checks.
-- [x] Identify the review version, dataset, extract, and contributions totaling 100%.
-- [x] Generate report and A0 portrait poster drafts with source files.
-- [ ] Complete the group's final content review and add a Codex share link if available.
-- [ ] Submit the repository link, `Retrospective.pdf`, and `Poster.pdf` through Moodle.
-- [ ] Prepare each member to explain their contribution, choices, and results during the poster session.
-
-The revised brief sets submission for **January 7, 2027, at 23:59 Europe/Tallinn**.
-The poster session is **January 15, 2027, from 14:00 to 18:00 Europe/Tallinn**.
-Printing arrangements remain a course announcement.
+Submit the link to `project3-final`, `Retrospective.pdf`, and `Poster.pdf` through Moodle by January 7, 2027 at 23:59 Europe/Tallinn.

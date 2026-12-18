@@ -96,6 +96,26 @@ def song_scope(country, start, end, label=None, artist=None, estonian_artist_uri
     return " AND ".join(clauses), parameters
 
 
+def market_artists(country, week, label=None, estonian_artist_uris=None):
+    scope, parameters = song_scope(country, week, week, label, estonian_artist_uris=estonian_artist_uris)
+    artist_scope = ""
+    if estonian_artist_uris is not None:
+        artist_scope = "AND list_contains(?, a.artist_uri)"
+        parameters.append(list(estonian_artist_uris))
+    return (
+        f"""
+        SELECT DISTINCT a.artist_uri, a.artist_name
+        FROM mart_songs_weekly w
+        JOIN dim_song s USING (song_id)
+        CROSS JOIN UNNEST(string_split(s.artist_uris, '|')) AS credits(credited_uri)
+        JOIN dim_artist a ON a.artist_uri = credits.credited_uri
+        WHERE {scope} AND a.artist_name IS NOT NULL {artist_scope}
+        ORDER BY LOWER(a.artist_name), a.artist_uri
+        """,
+        parameters,
+    )
+
+
 def market_trend(country, start, end, label=None, artist=None, estonian_artist_uris=None):
     scope, parameters = song_scope(country, start, end, label, artist, estonian_artist_uris)
     return (

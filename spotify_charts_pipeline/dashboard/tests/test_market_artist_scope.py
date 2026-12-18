@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 from unittest.mock import patch
 
@@ -36,6 +37,7 @@ class MarketArtistScopeTests(unittest.TestCase):
         with duckdb.connect() as connection:
             connection.execute(FIXTURE)
             connection.execute("""
+                INSERT INTO dim_artist VALUES ('spotify:artist:guest', 'Guest artist');
                 INSERT INTO mart_songs_weekly VALUES
                 ('2026-01-05','us','one','First song','Taylor Swift','Label A',100,5,7,true,false,NULL,NULL,100,NULL,true,2),
                 ('2026-01-05','us','two','Second song','Other artist','Label B',500,2,7,true,false,NULL,NULL,500,NULL,true,1),
@@ -59,7 +61,7 @@ class MarketArtistScopeTests(unittest.TestCase):
     def artist_toggle(self, app):
         return next(control for control in app.toggle if control.label == "🇪🇪 Only Estonian artists")
 
-    def assert_market(self, app, chart, streams, song_count, change, tracks, trend, hero):
+    def assert_market(self, app, chart, country, streams, song_count, change, tracks, trend, hero):
         self.assertFalse(app.exception)
         metrics = {metric.label: metric.value for metric in app.metric}
         self.assertEqual(metrics["Chart streams"], streams)
@@ -78,9 +80,9 @@ class MarketArtistScopeTests(unittest.TestCase):
             for heading in headings
         ))
         self.assertEqual(chart.call_args_list[-2].args[0].data.chart_streams.tolist(), trend)
-        self.assertEqual(self.country(app).value, "us")
+        self.assertEqual(self.country(app).value, country)
 
-    def test_toggle_changes_metrics_trend_top_song_and_hero_and_preserves_country(self):
+    def test_toggle_resets_country_once_and_changes_market_results(self):
         with (
             patch.dict(os.environ, {"DASHBOARD_DATA_DIR": str(self.root)}),
             patch("refresh.refresh_status", return_value={"can_refresh": False}),
@@ -91,19 +93,33 @@ class MarketArtistScopeTests(unittest.TestCase):
             app = AppTest.from_file(self.app_file, default_timeout=30).run()
             self.assertFalse(app.exception)
             self.country(app).set_value("us").run()
+            artist = next(control for control in app.selectbox if control.label == "Artist")
+            self.assertEqual(artist.options, ["All artists", "Guest artist", "Other artist", "Taylor Swift"])
+            artist.select("Other artist").run()
+            self.assertEqual(app.metric[0].value, "999")
             self.assert_market(
-                app, chart, "1,199", 2, "+99.8%",
-                ["Second song", "First song"], [600, 1199], "Second song",
+                app, chart, "us", "999", 1, "+99.8%", ["Second song"], [500, 999], "Second song",
             )
             self.artist_toggle(app).set_value(True).run()
+            self.assertEqual(self.country(app).value, "ee")
+            self.assertEqual(
+                next(control for control in app.selectbox if control.label == "Artist").options,
+                ["All artists", "Guest artist"],
+            )
+            next(control for control in app.selectbox if control.label == "Week").set_value(date(2026, 1, 12)).run()
             self.assert_market(
-                app, chart, "200", 1, "+100.0%",
+                app, chart, "ee", "200", 1, "+100.0%",
+                ["First song"], [100, 200], "First song",
+            )
+            self.country(app).set_value("us").run()
+            self.assert_market(
+                app, chart, "us", "200", 1, "+100.0%",
                 ["First song"], [100, 200], "First song",
             )
             self.assertIn("include collaborations", self.artist_toggle(app).proto.help)
             self.artist_toggle(app).set_value(False).run()
             self.assert_market(
-                app, chart, "1,199", 2, "+99.8%",
+                app, chart, "us", "1,199", 2, "+99.8%",
                 ["Second song", "First song"], [600, 1199], "Second song",
             )
 

@@ -1,14 +1,13 @@
 # What’s Hot?! Music Trend Insights for Radio Hosts
 
-## Project 3 retrospective — review draft
+## Project 3 retrospective
 
-**Review date:** December 13, 2026  
-**Selected questions:** Q2, weekly leaders in Estonia, and Q4, breakout candidates  
-**Results:** Kaggle version 185, chart observations through December 8, 2026  
+**Date:** December 18, 2026<br/>
+**Selected questions:** Q2, weekly leaders in Estonia, and Q4, breakout candidates<br/>
+**Results:** Kaggle version 185, chart observations through December 8, 2026<br/>
 **Snapshot:** `caa2137db86144f890203e05991bc1d7`
 
-This document is a review draft.
-The Git tag `project3-review-20261213` identifies its repository version.
+The [repository guide](../README.md) records the submission version.
 
 ## 1. Objective and continuity
 
@@ -35,7 +34,7 @@ Project 3 adds the Streamlit interface, parameterized queries, validated extract
 The application retains five analyses, but this report and the poster focus on Q2 and Q4.
 
 The [pipeline guide](../spotify_charts_pipeline/README.md) identifies the original questions and six gold tables.
-The [dashboard guide](../spotify_charts_pipeline/dashboard/README.md) records the refined definitions and additional filters.
+The [dashboard guide](README.md) records the refined definitions and additional filters.
 
 ## 2. Findings: weekly leaders in Estonia
 
@@ -144,6 +143,7 @@ The relevant implementation is in:
 ### Evidence and analytical correctness
 
 The frozen snapshot records Kaggle version 185 and 42 successful dbt tests.
+Newer versions can change the figures. If Kaggle does not serve version 185, inspect the submitted CSVs and validation record.
 The analysis starts on January 1, 2026.
 The report uses the latest complete week, although the source contains later partial-week observations.
 The [Project 3 validator](../spotify_charts_pipeline/dashboard/validate_project3.py) compares dashboard results with independent gold-table calculations.
@@ -176,7 +176,7 @@ The trend now offers focused linear and zero-based scales beside its chart.
 The update menu also had an overlapping tooltip and insufficient paragraph height.
 The December 10 repair removed redundant help and restored paragraph spacing inside popovers.
 Twelve isolated state checks and two live viewport checks passed.
-The [interface validation](../spotify_charts_pipeline/dashboard/validation-ux.md) records these repairs and their limits.
+The [interface validation](README.md#validation) records these repairs and their limits.
 
 The next improvements should follow observed needs.
 A broader verified artist list would improve the domestic filter’s coverage.
@@ -188,9 +188,9 @@ Small-screen charts need further design work because the label heatmap becomes t
 | Member | Project 3 role | Contribution |
 |---|---|---:|
 | Tarvo Metspalu | Dashboard and tests | 25% |
-| Kristel | Tests and pipeline improvements | 25% |
-| Laura | Pipeline implementation and integration | 25% |
-| Kadi | Tests and documentation | 25% |
+| Kristel Saul | Tests and pipeline improvements | 25% |
+| Laura Jõgi | Pipeline implementation and integration | 25% |
+| Kadi Liiskivi | Tests and documentation | 25% |
 | **Total** | | **100%** |
 
 The roles follow the final Project 2 report and the user’s Project 3 update.
@@ -202,7 +202,6 @@ The Project 2 contribution shares do not apply to this table.
 Codex, an OpenAI coding assistant, assisted with implementation, query extensions, tests, deployment checks, and documentation.
 The user supplied the business requirements, deployment choice, screenshots, and detailed interface feedback.
 AI assistance covered substantial implementation work.
-It was not limited to minor text changes.
 
 Verification used actual SQL results, warehouse comparisons, automated tests, and browser inspection.
 The process found errors that an apparently successful page display did not reveal.
@@ -216,21 +215,19 @@ Related analyses became visible together.
 Intermediate screenshots were removed from Git after review because the evidence folder became excessive.
 The repository retains a small set of screenshots and essential validation records.
 
-The [AI disclosure](../spotify_charts_pipeline/LLM_DISCLOSURE.md) records the tools, purposes, checks, and known limits.
-The [dashboard account](../spotify_charts_pipeline/CHAT_HISTORY.md) is a condensed reconstruction, not a verbatim chat or evidence of only three exchanges.
-The earlier Claude session link appears in the disclosure.
-A share link for the Codex conversation remains unavailable in this draft.
+The [AI disclosure](../AI_DISCLOSURE.md) records the tools, purposes, checks, and earlier Claude session link.
+The Project 3 work took place in a private Codex workspace conversation.
+The team did not publish a share link for that conversation.
+The disclosure summarizes the work and identifies the validation records.
 
-AI verification does not establish complete source data, nationality coverage, or causal business conclusions.
-The team must review both PDFs before submission.
-The repository’s root [README](../README.md) identifies the review tag and the remaining submission steps.
-This review draft does not declare the deliverables complete.
+AI verification covers the observed source and the tested filter choices.
+The artist list can omit eligible artists. Observed growth does not establish its cause.
 
 ### References
 
 1. [Repository](https://github.com/Nohka/dataeng_spotify).
 2. [Pipeline setup, gold model, and original questions](../spotify_charts_pipeline/README.md).
-3. [Dashboard setup, filters, metrics, and limitations](../spotify_charts_pipeline/dashboard/README.md).
+3. [Dashboard setup, filters, metrics, and limitations](README.md).
 4. [Project 3 analytical validator](../spotify_charts_pipeline/dashboard/validate_project3.py).
-5. [Recorded interface checks and corrections](../spotify_charts_pipeline/dashboard/validation-ux.md).
-6. [AI assistance disclosure](../spotify_charts_pipeline/LLM_DISCLOSURE.md).
+5. [Recorded interface checks and corrections](README.md#validation).
+6. [AI assistance disclosure](../AI_DISCLOSURE.md).

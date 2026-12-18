@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Project 3 review PDFs from Markdown and validated results."""
+"""Build the Project 3 PDFs from Markdown and validated results."""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 import re
 
+from PIL import Image
 from reportlab import rl_config
 from reportlab.graphics import renderPDF
 from reportlab.graphics.barcode.qr import QrCodeWidget
@@ -19,7 +20,7 @@ from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A0, A4, portrait
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
-from reportlab.lib.units import mm
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -30,16 +31,16 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parent
-REVIEW_TAG = "project3-review-20261213"
 SNAPSHOT_ID = "caa2137db86144f890203e05991bc1d7"
 SELECTED_WEEK = "2026-11-30"
 REPOSITORY = "https://github.com/Nohka/dataeng_spotify"
 INK = colors.HexColor("#163047")
 BLUE = colors.HexColor("#2d5798")
-TEAL = colors.HexColor("#14796e")
+TEAL = colors.HexColor("#087f5b")
 ORANGE = colors.HexColor("#bc6b29")
 MUTED = colors.HexColor("#526675")
 PALE = colors.HexColor("#f0f5f8")
+MINT = colors.HexColor("#e5f4ed")
 LINE = colors.HexColor("#d8e1e8")
 PREVIOUS = colors.HexColor("#b6c5d0")
 
@@ -78,7 +79,7 @@ def inline(text: str) -> str:
     for index, (label, target) in enumerate(links):
         if not target.startswith("http"):
             relative = (ROOT / target).resolve().relative_to(ROOT.parent)
-            target = f"{REPOSITORY}/blob/{REVIEW_TAG}/{relative.as_posix()}"
+            target = f"{REPOSITORY}/blob/main/{relative.as_posix()}"
         replacement = (
             f'<link href="{html.escape(target, quote=True)}" color="#2d5798">'
             f'{html.escape(label.replace("`", ""))}</link>'
@@ -215,11 +216,10 @@ def breakout_table(data: dict) -> list[list[str]]:
 
 
 class ReportDocument(BaseDocTemplate):
-    def __init__(self, path: Path):
+    def __init__(self, path: Path, team: str):
         super().__init__(
             str(path), pagesize=A4, leftMargin=42, rightMargin=42,
-            topMargin=38, bottomMargin=42, title="Project 3 retrospective — review draft",
-            author="Tarvo Metspalu, Kristel, Laura, and Kadi",
+            topMargin=38, bottomMargin=42, title="Project 3 retrospective", author=team,
         )
         self.ai_page: int | None = None
         self.last_page = 0
@@ -238,7 +238,7 @@ class ReportDocument(BaseDocTemplate):
     def footer(self, page: canvas.Canvas, document) -> None:
         page.setFont("DejaVu", 11)
         page.setFillColor(MUTED)
-        page.drawString(42, 23, f"Review draft · {REVIEW_TAG}")
+        page.drawString(42, 23, "Spotify Charts Warehouse · Project 3")
         page.drawRightString(A4[0] - 42, 23, str(document.page))
 
 
@@ -260,7 +260,7 @@ def report_table(rows: list[list[str]], styles: dict, width: float) -> Table:
     return table
 
 
-def build_report(text: str, data: dict) -> None:
+def build_report(text: str, data: dict, team: str) -> None:
     base = getSampleStyleSheet()["BodyText"]
     styles = {
         "body": ParagraphStyle("body", parent=base, fontName="DejaVu", fontSize=11,
@@ -318,7 +318,7 @@ def build_report(text: str, data: dict) -> None:
         if value.startswith("- "):
             value = "• " + value[2:]
         story.append(Paragraph(inline(value), styles["body"]))
-    document = ReportDocument(ROOT / "Retrospective.pdf")
+    document = ReportDocument(ROOT / "Retrospective.pdf", team)
     document.build(story)
     if document.last_page > 6:
         raise ValueError(f"Retrospective exceeds six pages: {document.last_page}")
@@ -346,8 +346,9 @@ def rule(page: canvas.Canvas, x: float, y: float, width: float) -> None:
     page.line(x, y, x + width, y)
 
 
-def card(page: canvas.Canvas, x: float, top: float, width: float, height: float) -> tuple:
-    page.setFillColor(PALE)
+def card(page: canvas.Canvas, x: float, top: float, width: float, height: float,
+         background=PALE) -> tuple:
+    page.setFillColor(background)
     page.roundRect(x, top - height, width, height, 18, stroke=0, fill=1)
     return x + 30, top - 30, width - 60, top - height + 25
 
@@ -419,7 +420,7 @@ def legend(page: canvas.Canvas, x: float, top: float, items: list[tuple]) -> flo
 
 def leader_chart(page: canvas.Canvas, x: float, top: float, width: float, data: dict) -> float:
     y = paragraph(page, "Leading songs · chart streams per week", x, top, width, 29, bold=True)
-    y = legend(page, x, y - 18, [(BLUE, "Current week"), (PREVIOUS, "Previous week")])
+    y = legend(page, x, y - 18, [(TEAL, "Current week"), (PREVIOUS, "Previous week")])
     rows = [(scope, data[f"q2_{key}"][0]) for scope, key in [
         ("All artists", "all_artists"), ("Verified Estonian artists", "estonian_artists"),
     ]]
@@ -431,7 +432,7 @@ def leader_chart(page: canvas.Canvas, x: float, top: float, width: float, data: 
         y = paragraph(page, f'{row["track_name"]}', x, y - 14, width, 29, bold=True)
         y = paragraph(page, f'{row["artist_names"].replace("|", " · ")} · {scope}',
                       x, y - 4, width, 22, color=MUTED) - 12
-        for key, color in [("weekly_streams", BLUE), ("prev_week_streams", PREVIOUS)]:
+        for key, color in [("weekly_streams", TEAL), ("prev_week_streams", PREVIOUS)]:
             amount = integer(row[key])
             length = chart_width * amount / axis_max
             page.setFillColor(color)
@@ -479,13 +480,12 @@ def gain_chart(page: canvas.Canvas, x: float, top: float, width: float, data: di
     return y - 56
 
 
-def build_poster(text: str, data: dict) -> None:
-    parts = sections(text)
+def build_poster(parts: dict[str, str], data: dict, team: str) -> None:
     width, height = portrait(A0)
     output = ROOT / "Poster.pdf"
     page = canvas.Canvas(str(output), pagesize=(width, height), invariant=1)
-    page.setTitle("What’s Hot?! Music Trend Insights for Radio Hosts — review draft")
-    page.setAuthor("Tarvo Metspalu, Kristel, Laura, and Kadi")
+    page.setTitle("What’s Hot?! Music Trend Insights for Radio Hosts")
+    page.setAuthor(team)
     margin, gap = 80, 48
     usable = width - 2 * margin
     column = (usable - gap) / 2
@@ -497,18 +497,15 @@ def build_poster(text: str, data: dict) -> None:
     page.drawImage(str(logo), width - margin - 620, height - margin - 90,
                    width=620, height=620 * 139 / 1024, mask="auto")
     title = plain(parts["header"].splitlines()[0].removeprefix("# "))
-    paragraph(page, title, margin, height - margin, usable - 700, 100, bold=True, color=BLUE)
+    paragraph(page, title, margin, height - margin, usable - 700, 100, bold=True, color=TEAL)
     y = height - margin - 137
     paragraph(page, "Music Trend Insights for Radio Hosts", margin, y, usable, 46, bold=True)
     y -= 72
-    team = labeled(parts["Music Trend Insights for Radio Hosts"], "Team")
     paragraph(page, team, margin, y, usable, 27)
-    y -= 48
-    paragraph(page, f"Project 3 · Review draft · {REVIEW_TAG}", margin, y, usable, 22, color=MUTED)
-    y -= 49
+    y -= 80
     rule(page, margin, y, usable)
 
-    x, top, inner, bottom = card(page, margin, y - 25, usable, 310)
+    x, top, inner, bottom = card(page, margin, y - 25, usable, 310, MINT)
     top = paragraph(page, parts["Business objective"], x, top, inner, 29, bold=True) - 24
     questions = parts["Two selected questions"].split("\n\n")
     for index, question in enumerate(questions):
@@ -528,19 +525,27 @@ def build_poster(text: str, data: dict) -> None:
     ) - 37
 
     panel_height = 1535
-    left = card(page, margin, y, column, panel_height)
+    left = card(page, margin, y, column, panel_height, MINT)
     right = card(page, margin + column + gap, y, column, panel_height)
     finding1 = next(key for key in parts if key.startswith("Finding 1:"))
     finding2 = next(key for key in parts if key.startswith("Finding 2:"))
     x, top, inner, bottom = left
-    top = paragraph(page, finding1, x, top, inner, 35, bold=True, color=BLUE) - 25
+    top = paragraph(page, finding1, x, top, inner, 35, bold=True, color=TEAL) - 25
     top = summary_table(page, x, top, inner, data) - 22
     top = leader_chart(page, x, top, inner, data) - 18
     top = paragraph(page, "**Interpretation:** " + labeled(parts[finding1], "Interpretation"),
                     x, top, inner, 25) - 20
     top = paragraph(page, "**Limit:** " + labeled(parts[finding1], "Limit"),
                     x, top, inner, 24, color=MUTED)
-    check_bottom(top, bottom, "market findings")
+    top = paragraph(page, "Market overview in Streamlit", x, top - 35, inner, 29, bold=True) - 12
+    screenshot = ROOT.parent / "spotify_charts_pipeline/dashboard/evidence/market-overview.png"
+    with Image.open(screenshot) as capture:
+        image = capture.crop((0, round(capture.height * 0.16), capture.width, round(capture.height * 0.41)))
+        screenshot_height = inner * image.height / image.width
+        page.drawImage(ImageReader(image), x, top - screenshot_height, inner, screenshot_height)
+    top = paragraph(page, "Dashboard capture from Kaggle v185. Track artwork from Spotify.",
+                    x, top - screenshot_height - 10, inner, 21, color=MUTED)
+    check_bottom(top, bottom, "market findings and dashboard image")
 
     x, top, inner, bottom = right
     top = paragraph(page, finding2, x, top, inner, 35, bold=True, color=BLUE) - 25
@@ -552,7 +557,11 @@ def build_poster(text: str, data: dict) -> None:
                     x, top, inner, 25) - 18
     top = paragraph(page, "**Limit:** " + labeled(parts[finding2], "Limit"),
                     x, top, inner, 24, color=MUTED)
-    check_bottom(top, bottom, "breakout findings")
+    top = paragraph(page, "Compare the same data version", x, top - 35, inner, 29,
+                    bold=True, color=BLUE) - 12
+    top = paragraph(page, labeled(parts["Version and dashboard"], "Version note"),
+                    x, top, inner, 24)
+    check_bottom(top, bottom, "breakout findings and version note")
     y -= panel_height + 32
 
     x, top, inner, bottom = card(page, margin, y, usable, 350)
@@ -579,11 +588,10 @@ def build_poster(text: str, data: dict) -> None:
     y = paragraph(page, "Repository and reproducible evidence", margin, y, text_width, 31,
                   bold=True, color=BLUE) - 12
     y = paragraph(page, f"[{REPOSITORY}]({REPOSITORY})", margin, y, text_width, 24) - 9
-    y = paragraph(page, f"Review tag: **{REVIEW_TAG}** · Snapshot: "
+    y = paragraph(page, "Submission version: see the root README. Snapshot: "
                   f'`{metadata["snapshot"]["snapshot_id"]}`', margin, y, text_width, 21) - 9
     y = paragraph(page, "Source: Kaggle, Spotify Charts (Daily Updated). "
-                  "Definitions: dashboard/README.md. Checks: validate_project3.py. "
-                  "AI use: LLM_DISCLOSURE.md. Files are in spotify_charts_pipeline/.",
+                  "Definitions and checks: project3/README.md. AI use: AI_DISCLOSURE.md.",
                   margin, y, text_width, 21, color=MUTED) - 10
     contributions = labeled(parts["Repository, references, and credits"], "Contributions")
     y = paragraph(page, contributions, margin, y, text_width, 20, color=MUTED)
@@ -604,11 +612,10 @@ def main() -> None:
     register_fonts(args.font_directory)
     data = read_results()
     retrospective = (ROOT / "retrospective.md").read_text(encoding="utf-8")
-    poster = (ROOT / "poster.md").read_text(encoding="utf-8")
-    if REVIEW_TAG not in retrospective or REVIEW_TAG not in poster:
-        raise ValueError("Both Markdown sources must identify the review tag.")
-    build_report(retrospective, data)
-    build_poster(poster, data)
+    poster = sections((ROOT / "poster.md").read_text(encoding="utf-8"))
+    team = labeled(poster["Music Trend Insights for Radio Hosts"], "Team")
+    build_report(retrospective, data, team)
+    build_poster(poster, data, team)
 
 
 if __name__ == "__main__":

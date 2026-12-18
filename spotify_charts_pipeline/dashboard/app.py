@@ -17,7 +17,10 @@ from snapshots import SnapshotUnavailable, current_snapshot, query
 
 
 REPOSITORY = "https://github.com/Nohka/dataeng_spotify"
-README = REPOSITORY + "/blob/main/spotify_charts_pipeline/README.md"
+README = REPOSITORY + "/blob/main/README.md"
+POSTER_DATASET_VERSION = "185"
+ALL_COUNTRIES = "__all_countries__"
+ALL_ARTISTS = "__all_artists__"
 ASSETS = Path(__file__).with_name("assets")
 SECTIONS = {
     "Market overview": ["Market overview"],
@@ -40,6 +43,14 @@ def dates(frame, column):
 
 def scoped_title(title, artist_origin):
     return f"{title} · Estonian artists" if artist_origin is not None else title
+
+
+def reset_country_for_estonian_scope():
+    if st.session_state["estonian_artists_only"]:
+        for view in ("Market overview", "Breakouts"):
+            key = f"filter:{view}:country"
+            if key in st.session_state and st.session_state[key] != ALL_COUNTRIES:
+                st.session_state[key] = "ee"
 
 
 def spotify_credit():
@@ -154,14 +165,21 @@ def main():
                 if st.session_state.get("estonian_artists_only", False) else "Spotify Charts",
                 width="content",
             )
-            st.caption(f"Data through {observed:%d %b %Y} · Kaggle {version or 'version unavailable'}")
+            st.caption(
+                f"Data through {observed:%d %b %Y} · Kaggle {version or 'version unavailable'}"
+                f" · Poster: v{POSTER_DATASET_VERSION}"
+            )
         with st.container(
             width=270, border=True, key="artist-scope",
             horizontal=True, vertical_alignment="center", gap="small",
         ):
             only_estonian = st.toggle(
                 "🇪🇪 Only Estonian artists", key="estonian_artists_only",
-                help="Apply the incomplete, verified artist list to all views. Song views include collaborations. Artist reach lists only verified artists.",
+                on_change=reset_country_for_estonian_scope,
+                help=(
+                    "Use the verified artist list in all views. Song views include collaborations. "
+                    "Switching on resets single-country market and breakout filters to Estonia."
+                ),
             )
         with st.popover("Data updates", width="content"):
             st.markdown(
@@ -171,6 +189,10 @@ def main():
                 f"- **dbt build:** {built} UTC\n"
                 f"- **dbt tests:** {metadata['dbt_test_count']} passed\n"
                 f"- **Analysis start:** {metadata.get('analysis_start_date', 'Unavailable')}"
+            )
+            st.caption(
+                f"The poster and submitted CSVs use Kaggle version {POSTER_DATASET_VERSION} and fixed filters. "
+                "Other versions or filters can give different results."
             )
             st.divider()
             refresh_controls(metadata.get("published_at"))
@@ -222,16 +244,18 @@ def render_view(view, directory, metadata, artist_origin=None, compact=False):
 
     def country_picker(include_global=True, target=st, all_countries=False):
         options = codes if include_global else [code for code in codes if code != "global"]
-        all_option = "__all_countries__"
         if all_countries:
-            options = [all_option] + options
+            options = [ALL_COUNTRIES] + options
+        default = options.index("ee") if "ee" in options else 0
+        key = filter_key("country")
+        if key in st.session_state and st.session_state[key] not in options:
+            st.session_state[key] = options[default]
         selected = target.selectbox(
-            "Country", options,
-            index=options.index("ee") if "ee" in options else 0,
-            format_func=lambda value: "All countries" if value == all_option else f"{country_flag(value)} {names[value]}",
-            key=filter_key("country"),
+            "Country", options, index=default,
+            format_func=lambda value: "All countries" if value == ALL_COUNTRIES else f"{country_flag(value)} {names[value]}",
+            key=key,
         )
-        return None if selected == all_option else selected
+        return None if selected == ALL_COUNTRIES else selected
 
     def week_picker(country, breakout=False, target=st):
         options = dates(fetch(queries.weeks(country, breakout)), "week_start")
@@ -244,35 +268,21 @@ def render_view(view, directory, metadata, artist_origin=None, compact=False):
             key=filter_key("week"),
         )
 
-    def artist_picker(optional=False, target=st, choice_target=None, compact=False):
+    def artist_picker(target=st, choice_target=None):
         search = target.text_input(
-            "Artist search", value="" if optional else ("säm" if artist_origin is not None else "Taylor Swift"),
+            "Artist search", value="säm" if artist_origin is not None else "Taylor Swift",
             placeholder="Search by artist name",
-            label_visibility="collapsed" if compact else "visible",
             key=filter_key("artist_search"),
         )
-        if optional and not search.strip():
-            (choice_target or target).selectbox(
-                "Artist", [None], format_func=lambda value: "All artists",
-                label_visibility="collapsed" if compact else "visible",
-                key=filter_key("artist"),
-            )
-            return None
         matches = fetch(queries.artists(search.strip(), estonian_artist_uris=artist_origin))
         if matches.empty:
             target.info("No artists match this search and artist scope.")
             return "__no_artist__"
         artist_names = dict(zip(matches.artist_uri, matches.artist_name))
-        choices = list(artist_names)
-        if optional:
-            choices.insert(0, None)
         return (choice_target or target).selectbox(
-            "Artist", choices,
-            label_visibility="collapsed" if compact else "visible",
+            "Artist", list(artist_names),
             key=filter_key("artist"),
-            format_func=lambda uri: "All artists" if uri is None else (
-                f"{artist_names[uri]} · {uri.rsplit(':', 1)[-1][-6:]}"
-            ),
+            format_func=lambda uri: f"{artist_names[uri]} · {uri.rsplit(':', 1)[-1][-6:]}",
         )
 
     if view == "Market overview":
@@ -288,11 +298,25 @@ def render_view(view, directory, metadata, artist_origin=None, compact=False):
             format_func=lambda value: "All labels" if value is None else value,
             key=filter_key("label"),
         )
-        second_row = filters.columns([1.4, 1.4, 1])
-        artist = artist_picker(
-            optional=True, target=second_row[0], choice_target=second_row[1], compact=True,
+        artists = fetch(queries.market_artists(country, week, label, artist_origin))
+        artist_names = dict(zip(artists.artist_uri, artists.artist_name))
+        duplicate_names = set(artists.loc[artists.artist_name.duplicated(keep=False), "artist_name"])
+        for uri, name in artist_names.items():
+            if name in duplicate_names:
+                artist_names[uri] = f"{name} · {uri[-6:]}"
+        artist_key = filter_key("artist")
+        artist_options = [ALL_ARTISTS, *artist_names]
+        if st.session_state.get(artist_key, ALL_ARTISTS) not in artist_options:
+            st.session_state[artist_key] = ALL_ARTISTS
+        second_row = filters.columns([2, 1])
+        selected_artist = second_row[0].selectbox(
+            "Artist", artist_options, key=artist_key,
+            label_visibility="collapsed",
+            format_func=lambda uri: "All artists" if uri == ALL_ARTISTS else artist_names[uri],
+            help="Type a name to find an artist who charted in this country and week.",
         )
-        trend_weeks = second_row[2].selectbox(
+        artist = None if selected_artist == ALL_ARTISTS else selected_artist
+        trend_weeks = second_row[1].selectbox(
             "Trend weeks", list(range(4, 53)), index=8,
             format_func=lambda value: f"{value}-week trend", label_visibility="collapsed",
             key=filter_key("trend_weeks"),

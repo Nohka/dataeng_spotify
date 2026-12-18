@@ -2,9 +2,9 @@
 
 ## Music Trend Insights for Radio Hosts
 
-**Project 3 poster — review draft**  
-**Format:** A0, portrait  
-**Team:** Tarvo Metspalu, Kristel, Laura, and Kadi  
+**Project 3 poster**
+**Format:** A0, portrait
+**Team:** Tarvo Metspalu, Kristel Saul, Laura Jõgi, and Kadi Liiskivi
 **University of Tartu logo:** Use the official logo in the poster layout.
 
 ## Business objective
@@ -14,10 +14,10 @@ Support an informed playlist review with visible definitions, filters, and limit
 
 ## Two selected questions
 
-**Q2. What is the hottest song in Estonia this week?**  
+**Q2. What is the hottest song in Estonia this week?**
 Rank songs by weekly streams from Spotify’s daily Top 200.
 
-**Q4. Which songs are breakout candidates?**  
+**Q4. Which songs are breakout candidates?**
 Compare stream gains for songs absent, or outside the Top 20, in the previous week.
 
 ## Data and pipeline
@@ -37,11 +37,17 @@ Streamlit dashboard: filters, charts, tables, CSV
 The publisher changes the current snapshot only after a successful build and export.
 Dashboard reads continue from the previous validated snapshot during an update.
 
-**Frozen results:** Kaggle version 185  
-**Chart observations:** Through December 8, 2026  
-**Selected complete week:** November 30–December 6, 2026  
-**Selected market:** Estonia  
+**Frozen results:** Kaggle version 185
+**Chart observations:** Through December 8, 2026
+**Selected complete week:** November 30–December 6, 2026
+**Selected market:** Estonia
 **Snapshot:** `caa2137db86144f890203e05991bc1d7`
+
+## Version and dashboard
+
+**Version note:** Figures use Kaggle version 185 and the filters shown. Newer versions can give different results. Use the saved CSVs to review the original figures if Kaggle no longer serves version 185.
+
+**Dashboard image:** Market overview with the selected country, week, artist menu, and weekly leader. The image uses version 185.
 
 ## Finding 1: The overall market and domestic artist selection move differently
 
@@ -50,7 +56,7 @@ Dashboard reads continue from the previous validated snapshot during an update.
 | All artists | 2,283,109 | 278 | +6.6% |
 | Verified Estonian artists | 707,492 | 75 | −10.2% |
 
-**Full-market leader:** “Last Christmas,” with 34,295 streams, up 22.9%.  
+**Full-market leader:** “Last Christmas,” with 34,295 streams, up 22.9%.
 **Verified Estonian selection leader:** “ütle mulle,” with 27,251 streams, down 22.4%.
 
 **Interpretation:** The positive market total does not describe every artist group.
@@ -109,19 +115,16 @@ The results support editorial judgment rather than automatic playlist selection.
 
 ## Repository, references, and credits
 
-**Repository:** <https://github.com/Nohka/dataeng_spotify>  
-**README:** <https://github.com/Nohka/dataeng_spotify/blob/main/README.md>  
-**Review version:** `project3-review-20261213`.
+**Repository:** <https://github.com/Nohka/dataeng_spotify>
+**README:** <https://github.com/Nohka/dataeng_spotify/blob/main/README.md>
+**Submission version:** See the root README.
 
-**Source:** Kaggle, Spotify Charts (Daily Updated).  
-**Metric definitions:** `spotify_charts_pipeline/dashboard/README.md`.  
-**Checks:** `spotify_charts_pipeline/dashboard/validate_project3.py`.  
-**AI disclosure:** `spotify_charts_pipeline/LLM_DISCLOSURE.md`.
+**Source:** Kaggle, Spotify Charts (Daily Updated).
+**Metric definitions:** `project3/README.md`.
+**Checks:** `spotify_charts_pipeline/dashboard/validate_project3.py`.
+**AI disclosure:** `AI_DISCLOSURE.md`.
 
 **Contributions:** Tarvo Metspalu — dashboard and tests, 25%.
-Kristel — tests and pipeline improvements, 25%.
-Laura — pipeline implementation and integration, 25%.
-Kadi — tests and documentation, 25%.
-
-**Before submission:** Review the generated PDF, its official university logo, and its repository version.
-Replace draft notices only after the team reviews the poster.
+Kristel Saul — tests and pipeline improvements, 25%.
+Laura Jõgi — pipeline implementation and integration, 25%.
+Kadi Liiskivi — tests and documentation, 25%.
