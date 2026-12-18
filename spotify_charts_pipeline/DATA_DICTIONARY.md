@@ -333,7 +333,7 @@ seeds/countries.csv ──► dim_country
 
 ---
 
-# 8. What changed compared with `spotify_charts_outline`
+# 8. What changed compared with [Project 1](../archive/project1/README.md)
 
 | Area | Outline (archived) | Pipeline (current) |
 |---|---|---|

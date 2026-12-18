@@ -1,44 +1,35 @@
 # Spotify Charts Warehouse
 
-A dbt-powered data warehouse that turns daily Spotify Top-200 chart data into a clean, analytics-ready star schema. 
-Enabling questions such as: 
-*What's the hottest song in Estonia this week? Where is an artist strongest? Which labels dominated last quarter?*
+This project helps radio hosts find weekly chart leaders and breakout candidates.
+Airflow loads Spotify chart data from Kaggle into PostgreSQL.
+dbt builds a DuckDB star schema and publishes the validated gold tables as Parquet.
+Streamlit reads those extracts in the same Docker Compose stack.
 
+## Start here
 
-## The idea in one minute
+| Stage | Where to find it |
+|---|---|
+| Project 3 · Dashboard and results | [Dashboard guide, screenshots, frozen findings, and checks](project3/README.md) |
+| Project 2 · Working pipeline | [Docker setup, dependencies, environment variables, and refresh](spotify_charts_pipeline/README.md) |
+| Project 1 · Original design | [Archived outline, data dictionary, and example queries](archive/project1/README.md) |
 
-Spotify publishes a Top-200 chart for every country, every day - 
-[Spotify Charts (Daily Updated)](https://www.kaggle.com/datasets/gonzalopezgil/spotify-charts-daily-updated). 
-That's a lot of rows (almost 4 million song rows since January 2026) 
-and the raw files are messy: songs have several URIs, the same artist sometimes appears twice on one day's chart,
-labels go missing, and release dates are unreliable.
+The poster, retrospective, and result CSVs use **Kaggle version 185**.
+The dashboard displays its current version. Newer versions can change the results.
+If version 185 is unavailable from Kaggle, use the [saved CSVs and validation record](project3/README.md#data-version-and-evidence) to review the reported figures.
 
-This project cleans all of that up in three steps and ends with a **star schema**:
-three weekly fact tables surrounded by three dimension tables. Analysts query the star schema and never touch the raw data.
+[Retrospective PDF](project3/Retrospective.pdf) · [A0 poster PDF](project3/Poster.pdf) · [AI disclosure](AI_DISCLOSURE.md)
 
-```
-raw CSVs  ──►  staging  ──►  intermediate  ──►  marts and dims (star schema)
- (as-is)      (clean types)  (joins, keys,      (what you query)
-                              metrics)
-```
+![Market overview with Estonia's weekly chart stream trend and top songs](spotify_charts_pipeline/dashboard/evidence/market-overview.png)
 
+## Project 3 team
 
-## How the project is organised
+| Member | Role | Contribution |
+|---|---|---:|
+| Laura Jõgi | Pipeline implementation and integration | 25% |
+| Kristel Saul | Tests and pipeline improvements | 25% |
+| Kadi-Liis Kivi | Tests and documentation | 25% |
+| Tarvo Metspalu | Dashboard and tests | 25% |
+| **Total** | | **100%** |
 
-```
-spotify_charts_outline/        # project 1: Archived
-   tests/                      # tests
-   demo_queries/               # example SQL queries
-   DATA_DICTIONARY.md          # data definitions
-   README.md                   # original project documentation
-
-spotify_charts_pipeline/       # project 2: Main project
-   README.md                   # project overview, documentation and instructions
-   dags/                       # Airflow DAGs
-   dbt_project/                # dbt models and transformations
-   notebooks/                  # exploratory analysis and model prototypes
-   sql/                        # updated SQL scripts
-
-README.md                      # repository overview
-```
-
+Use the **`project3-final`** tag for submission after it exists on `main`.
+After the PR merges and final checks pass, tag the exact commit to submit. [Tag instructions](project3/README.md#submission-version)

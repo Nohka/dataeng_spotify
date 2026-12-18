@@ -1,0 +1,71 @@
+{
+  "snapshot": {
+    "format_version": 1,
+    "snapshot_id": "caa2137db86144f890203e05991bc1d7",
+    "published_at": "2026-12-10T09:57:13.498371+00:00",
+    "dbt_generated_at": "2026-12-10T09:57:06.473119Z",
+    "dbt_invocation_id": "0d1fdb11-1328-4b88-8b0f-ffce7bc1a93a",
+    "dag_run_id": "manual__2026-12-10T09:55:34.990861+00:00",
+    "dataset_version": "185",
+    "analysis_start_date": "2026-01-01",
+    "latest_chart_date": "2026-12-08",
+    "table_rows": {
+      "dim_artist": 74549,
+      "dim_country": 250,
+      "dim_song": 219537,
+      "mart_artist_country_weekly_presence": 763238,
+      "mart_song_chart_lifespan": 35143,
+      "mart_songs_weekly": 901576
+    },
+    "dbt_test_count": 42
+  },
+  "country": "ee",
+  "week": "2026-11-30",
+  "breakout_week": "2026-11-30",
+  "checks": {
+    "unique_gold_keys": true,
+    "direct_gold_sql_parity": true,
+    "displayed_metrics_tables_charts_and_top_song": true,
+    "artist_scope_changes_and_restores_market_results": true,
+    "breakout_country_minimum_streams_and_artist_scope": true,
+    "source_update_requests": 0
+  },
+  "results": {
+    "all_artists": {
+      "displayed_market_metrics": {
+        "Chart streams": "2,283,109",
+        "Charted songs": "278",
+        "Change from previous week": "+6.6%"
+      },
+      "breakout_filter_rows": {
+        "country": 10,
+        "minimum_streams": 1,
+        "all_countries": 10
+      },
+      "minimum_weekly_streams": 16029
+    },
+    "estonian_artists": {
+      "displayed_market_metrics": {
+        "Chart streams": "707,492",
+        "Charted songs": "75",
+        "Change from previous week": "-10.2%"
+      },
+      "breakout_filter_rows": {
+        "country": 10,
+        "minimum_streams": 1,
+        "all_countries": 10
+      },
+      "minimum_weekly_streams": 15290
+    }
+  },
+  "sha256": {
+    "manifest.json": "02048e290a012e7d686213d2d10a594501a883a3fe2fcd6e02784c0fae1fe06d",
+    "dim_artist.parquet": "ef03846a5ab01cb425131a0faf99d2e08e8acf7a00bb4222ee53fa6e48be84af",
+    "dim_country.parquet": "7172cdf7381ec5b9a5a60f352db8eed232e9751782397bb6c3b1965bd6fbb51b",
+    "dim_song.parquet": "586d44c404f61c2253ee8e33bceb73c8c8cbea528b38e98b57d926dd4cbcb19a",
+    "mart_artist_country_weekly_presence.parquet": "d845e26c7d8d05dcfc2bd3d0296b34b5442033a9b45e48c52d67fe3aa334a463",
+    "mart_song_chart_lifespan.parquet": "d53ebf4d39d255cf127eb72d3b34a4fcca68b948edbd8e26edb8cc076534be63",
+    "mart_songs_weekly.parquet": "212688f6ce18682d2fc7491ceb0b636424ddad232f9b630a6a04cdd787f6be9d",
+    "data/estonian_artists.csv": "dc38de0874a85e3b3c61842e898714a5916cf5c1a55ab701af95bcc835287310"
+  }
+}

@@ -281,7 +281,10 @@ with DAG(
     t_trigger_dbt = TriggerDagRunOperator(
         task_id="trigger_dbt_transform",
         trigger_dag_id="dbt_transform",
-        conf={"start_date": "{{ params.start_date }}"},
+        conf={
+            "start_date": "{{ params.start_date }}",
+            "dataset_version": "{{ ti.xcom_pull(task_ids='download_files', key='dataset_version') }}",
+        },
         wait_for_completion=False,
     )
 
