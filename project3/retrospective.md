@@ -190,7 +190,7 @@ Small-screen charts need further design work because the label heatmap becomes t
 | Tarvo Metspalu | Dashboard and tests | 25% |
 | Kristel Saul | Tests and pipeline improvements | 25% |
 | Laura Jõgi | Pipeline implementation and integration | 25% |
-| Kadi Liiskivi | Tests and documentation | 25% |
+| Kadi-Liis Kivi | Tests and documentation | 25% |
 | **Total** | | **100%** |
 
 The roles follow the final Project 2 report and the user’s Project 3 update.

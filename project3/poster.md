@@ -4,7 +4,7 @@
 
 **Project 3 poster**
 **Format:** A0, portrait
-**Team:** Tarvo Metspalu, Kristel Saul, Laura Jõgi, and Kadi Liiskivi
+**Team:** Tarvo Metspalu, Kristel Saul, Laura Jõgi, and Kadi-Liis Kivi
 **University of Tartu logo:** Use the official logo in the poster layout.
 
 ## Business objective
@@ -127,4 +127,4 @@ The results support editorial judgment rather than automatic playlist selection.
 **Contributions:** Tarvo Metspalu — dashboard and tests, 25%.
 Kristel Saul — tests and pipeline improvements, 25%.
 Laura Jõgi — pipeline implementation and integration, 25%.
-Kadi Liiskivi — tests and documentation, 25%.
+Kadi-Liis Kivi — tests and documentation, 25%.

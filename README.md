@@ -27,7 +27,7 @@ If version 185 is unavailable from Kaggle, use the [saved CSVs and validation re
 |---|---|---:|
 | Laura Jõgi | Pipeline implementation and integration | 25% |
 | Kristel Saul | Tests and pipeline improvements | 25% |
-| Kadi Liiskivi | Tests and documentation | 25% |
+| Kadi-Liis Kivi | Tests and documentation | 25% |
 | Tarvo Metspalu | Dashboard and tests | 25% |
 | **Total** | | **100%** |
 
