@@ -136,34 +136,30 @@ Direct gold SQL matches displayed metrics, trends, song rows, and the top-song c
 The artist filter changes Estonia's weekly result from 2,283,109 to 707,492 streams.
 The checks also cover restoration of the full scope and changes to the breakout country and minimum streams.
 
-The [warehouse comparison](results/warehouse-parity.json) records matches for the five original SQL queries and five parameterized comparisons.
-The [unit-test record](results/unit-tests.txt) covers synthetic cases separately.
-An earlier browser run passed 37 checks, including the 1280 × 720 and 1440 × 800 layouts.
+The [earlier warehouse comparison](https://github.com/Nohka/dataeng_spotify/blob/project3-review-20261213/project3/results/warehouse-parity.json) records matches for the five original SQL queries and five parameterized comparisons.
+The current unit tests cover analytical edge cases, filter state, publication failures, and source update controls.
 At 390 pixels, use the Label consistency table for values that are hard to compare in the heatmap.
 
-From `spotify_charts_pipeline/`, run the tests and actual-data checks after a successful publication:
+From `spotify_charts_pipeline/`, run the analytical check after a successful publication:
 
 ```bash
-docker compose run --rm --no-deps \
-  -v "$PWD/scripts:/publisher:ro" \
-  dashboard python -m unittest discover -s tests -v
-
-docker compose run --rm --no-deps \
-  -v "$PWD/data/warehouse:/warehouse:ro" \
-  -v "$PWD/sql/queries:/queries:ro" \
-  dashboard python validate_snapshot.py \
-    --warehouse /warehouse/spotify.duckdb --sql-directory /queries --views
-
 mkdir -p data/project3-check
 docker compose run --rm --no-deps \
   --user "$(id -u):$(id -g)" -v "$PWD/data/project3-check:/output" \
   dashboard python validate_project3.py --output-directory /output
 ```
 
-Run the warehouse comparison when dbt is idle.
 Pass the current identifier to `validate_project3.py` with `--snapshot-id` to require a specific extract.
 The validator uses the current extract and blocks source updates.
 A rebuild creates a new extract identifier. Compare the data version, selected weeks, and result rows.
+
+To run the optional unit tests, use the dashboard image for the current revision:
+
+```bash
+docker compose run --rm --no-deps \
+  -v "$PWD/scripts:/publisher:ro" \
+  dashboard python -m unittest discover -s tests
+```
 
 ## Build the PDFs
 

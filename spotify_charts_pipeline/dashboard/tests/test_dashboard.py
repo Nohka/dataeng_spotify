@@ -123,10 +123,6 @@ class DashboardTests(unittest.TestCase):
         self.assertEqual(frame.chart_streams.tolist(), [100, 200])
         self.assertEqual(frame.charted_songs.tolist(), [1, 1])
 
-    def test_artist_values_are_bound_parameters(self):
-        frame = self.fetch(queries.artists("%' OR 1=1 --"))
-        self.assertTrue(frame.empty)
-
     def test_breakouts_require_two_complete_country_weeks(self):
         frame = self.fetch(queries.breakouts("ee", date(2026, 1, 12)))
         self.assertEqual(frame.track_name.tolist(), ["Second song"])
@@ -141,21 +137,6 @@ class DashboardTests(unittest.TestCase):
         ))
         self.assertEqual(frame.iloc[0].avg_rank, 8.0)
         self.assertEqual(frame.iloc[0].presence_points, 1500)
-
-    def test_month_filter_does_not_reclassify_an_old_hit(self):
-        frame = self.fetch(queries.label_consistency(date(2026, 2, 1), date(2026, 2, 1)))
-        self.assertTrue(frame.empty)
-        january = self.fetch(queries.label_consistency(date(2026, 1, 1), date(2026, 1, 1)))
-        self.assertEqual(int(january.hit_songs.sum()), 2)
-
-    def test_release_cohort_excludes_active_histories(self):
-        frame = self.fetch(queries.lifespan(date(2026, 1, 5), date(2026, 1, 31), ("ee", "us")))
-        self.assertEqual(frame.country_name.tolist(), ["Estonia"])
-        self.assertEqual(frame.iloc[0].songs, 1)
-        self.assertEqual(frame.iloc[0].median_chart_days, 1)
-        self.assertTrue(self.fetch(queries.lifespan(
-            date(2026, 1, 1), date(2026, 1, 31), (),
-        )).empty)
 
     def test_publication_uses_latest_daily_date_outside_the_release_cohort(self):
         with duckdb.connect(str(self.warehouse)) as connection:

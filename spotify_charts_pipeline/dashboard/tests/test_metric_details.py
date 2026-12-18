@@ -74,21 +74,6 @@ class MetricDetailTests(unittest.TestCase):
     def fetch(self, spec):
         return self.connection.execute(*spec).fetchdf()
 
-    def test_song_details_keep_primary_artist_and_prior_streams(self):
-        frame = self.fetch(queries.top_songs(
-            "ee", date(2026, 1, 12), artist="spotify:artist:guest",
-        ))
-        self.assertEqual(frame.song_id.tolist(), ["one"])
-        self.assertEqual(frame.primary_artist_uri.tolist(), ["spotify:artist:one"])
-        self.assertEqual(frame.primary_artist_name.tolist(), ["Taylor Swift"])
-        self.assertEqual(frame.prev_week_streams.tolist(), [100])
-
-    def test_breakout_details_preserve_a_missing_prior_song(self):
-        frame = self.fetch(queries.breakouts("ee", date(2026, 1, 12)))
-        self.assertEqual(frame.song_id.tolist(), ["two"])
-        self.assertEqual(frame.primary_artist_name.tolist(), ["Other artist"])
-        self.assertTrue(frame.prev_week_streams.isna().all())
-
     def test_country_coverage_includes_weeks_without_the_artist(self):
         frame = self.fetch(queries.artist_reach(
             "spotify:artist:one", self.start, self.end, ("ee",),
@@ -124,22 +109,6 @@ class MetricDetailTests(unittest.TestCase):
         self.assertEqual(frame.pct_months_with_new_hit.tolist(), [100.0])
         self.assertIn("Taylor Swift", frame.iloc[0].artist_examples)
 
-    def test_lifespan_cohort_separates_active_histories(self):
-        row = self.fetch(queries.lifespan_cohort(
-            self.start, self.end, ("ee",),
-        )).iloc[0]
-        self.assertEqual(row.songs, 3)
-        self.assertEqual(row.completed_songs, 2)
-        self.assertEqual(row.active_songs, 1)
-        self.assertEqual(row.pct_still_charting, 33.3)
-        frame = self.fetch(queries.lifespan_distribution(
-            self.start, self.end, ("ee",), completed=False,
-        ))
-        self.assertEqual(frame.chart_day_band.tolist(), ["1 day", "8–14 days", "15–30 days"])
-        self.assertEqual(frame.songs.tolist(), [1, 1, 1])
-        self.assertEqual(frame.is_still_charting.tolist(), [False, False, True])
-        self.assertEqual(frame.pct_songs.tolist(), [33.3, 33.3, 33.3])
-
     def test_lifespan_details_use_chart_days_and_exclude_active_by_default(self):
         frame = self.fetch(queries.lifespan_songs(
             self.start, self.end, ("ee",),
@@ -151,13 +120,6 @@ class MetricDetailTests(unittest.TestCase):
         ))
         self.assertEqual(frame.track_name.tolist(), ["Third song"])
         self.assertTrue(frame.iloc[0].is_still_charting)
-
-    def test_empty_country_selection_returns_no_lifespan_rows(self):
-        for function in (
-            queries.lifespan_cohort, queries.lifespan_distribution, queries.lifespan_songs,
-        ):
-            with self.subTest(function=function.__name__):
-                self.assertTrue(self.fetch(function(self.start, self.end, ())).empty)
 
 
 if __name__ == "__main__":

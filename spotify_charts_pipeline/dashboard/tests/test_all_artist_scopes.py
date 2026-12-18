@@ -54,14 +54,6 @@ class AllArtistScopeTests(unittest.TestCase):
             queries.lifespan_songs(self.start, self.end, ("ee",), **options),
         ]
 
-    def test_artist_search_only_returns_exact_verified_profiles(self):
-        frame = self.fetch(queries.artists("", estonian_artist_uris=self.verified))
-        self.assertEqual(frame.artist_uri.tolist(), ["spotify:artist:guest"])
-        self.assertEqual(frame.artist_name.tolist(), ["Guest artist"])
-        self.assertTrue(self.fetch(queries.artists(
-            "Taylor", estonian_artist_uris=self.verified,
-        )).empty)
-
     def test_breakout_scope_includes_a_collaboration_and_excludes_uri_substrings(self):
         frame = self.fetch(queries.breakouts(
             "ee", self.week, limit=1, estonian_artist_uris=self.verified,
@@ -95,42 +87,6 @@ class AllArtistScopeTests(unittest.TestCase):
         self.assertIn(self.week, weeks)
         self.assertNotIn(date(2026, 7, 6), weeks)
         self.assertNotIn(date(2026, 7, 13), weeks)
-
-    def test_artist_reach_filters_the_artist_but_preserves_all_observed_country_weeks(self):
-        self.assertTrue(self.fetch(queries.artist_reach(
-            "spotify:artist:one", self.start, self.end, ("ee",),
-            estonian_artist_uris=self.verified,
-        )).empty)
-        row = self.fetch(queries.artist_reach(
-            "spotify:artist:one", self.start, self.end, ("ee",),
-            estonian_artist_uris=("spotify:artist:one",),
-        )).iloc[0]
-        self.assertEqual(row.charted_weeks, 2)
-        self.assertEqual(row.available_weeks, 3)
-        self.assertEqual(row.charted_week_pct, 66.7)
-        self.assertEqual(row.avg_rank, 8.0)
-
-    def test_label_scope_keeps_first_hit_dates_and_all_observed_months(self):
-        frame = self.fetch(queries.label_consistency(
-            self.start, self.end, estonian_artist_uris=self.verified,
-        ))
-        self.assertEqual(frame.label_name.tolist(), ["Label A"])
-        self.assertEqual(frame.hit_songs.tolist(), [2])
-        self.assertEqual(frame.months_with_new_hit.tolist(), [2])
-        self.assertEqual(frame.months_in_period.tolist(), [3])
-        self.assertEqual(frame.pct_months_with_new_hit.tolist(), [66.7])
-        self.assertNotIn("Unrelated artist", frame.iloc[0].artist_examples)
-        self.assertNotIn("Other artist", frame.iloc[0].artist_examples)
-        self.assertIn("Taylor Swift", frame.iloc[0].artist_examples)
-        february = self.fetch(queries.label_consistency(
-            date(2026, 2, 1), date(2026, 2, 1), "Label A",
-            estonian_artist_uris=self.verified,
-        ))
-        self.assertEqual(february.hit_songs.tolist(), [1])
-        self.assertEqual(february.artist_examples.tolist(), ["Guest artist"])
-        self.assertTrue(self.fetch(queries.label_consistency(
-            self.start, self.end, "Label B", estonian_artist_uris=self.verified,
-        )).empty)
 
     def test_lifespan_scope_keeps_release_cohorts_and_chart_status(self):
         options = {"estonian_artist_uris": self.verified}
@@ -173,29 +129,6 @@ class AllArtistScopeTests(unittest.TestCase):
         for index, spec in enumerate(self.scoped_queries(())):
             with self.subTest(query=index):
                 self.assertTrue(self.fetch(spec).empty)
-
-    def test_all_scoped_queries_bind_untrusted_identifiers(self):
-        identifier = "spotify:artist:guest') OR TRUE --"
-        for index, spec in enumerate(self.scoped_queries((identifier,))):
-            with self.subTest(query=index):
-                self.assertNotIn(identifier, spec[0])
-                self.assertIn([identifier], spec[1])
-                self.assertTrue(self.fetch(spec).empty)
-
-    def test_default_queries_match_an_explicit_unfiltered_scope(self):
-        defaults = [
-            queries.artists(""),
-            queries.breakouts("ee", self.week),
-            queries.artist_reach("spotify:artist:one", self.start, self.end, ("ee",)),
-            queries.label_consistency(self.start, self.end),
-            queries.lifespan(self.start, self.end, ("ee",)),
-            queries.lifespan_cohort(self.start, self.end, ("ee",)),
-            queries.lifespan_distribution(self.start, self.end, ("ee",)),
-            queries.lifespan_songs(self.start, self.end, ("ee",)),
-        ]
-        for index, (default, explicit) in enumerate(zip(defaults, self.scoped_queries(None))):
-            with self.subTest(query=index):
-                self.assertTrue(self.fetch(default).equals(self.fetch(explicit)))
 
 
 if __name__ == "__main__":

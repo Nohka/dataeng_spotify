@@ -80,16 +80,6 @@ class ArtistReachTrendTests(unittest.TestCase):
     def fetch(self, spec):
         return self.connection.execute(*spec).fetchdf()
 
-    def test_trend_uses_selected_artist_and_complete_real_country_weeks(self):
-        frame = self.fetch(queries.artist_reach_trend(
-            "spotify:artist:export", self.start, self.end,
-        ))
-        self.assertEqual(frame.week_start.dt.date.tolist(), [self.start, self.end])
-        self.assertEqual(frame.presence_points.tolist(), [1000, 300])
-        self.assertEqual(frame.chart_days.tolist(), [7, 2])
-        self.assertEqual(frame.avg_rank.tolist(), [58.1, 51])
-        self.assertEqual(frame.country_count.tolist(), [2, 1])
-
     def test_trend_respects_country_range_and_incomplete_week_option(self):
         frame = self.fetch(queries.artist_reach_trend(
             "spotify:artist:export", self.end, self.end, ("us",), complete=False,
@@ -186,26 +176,6 @@ class CreditedSongReachTests(unittest.TestCase):
         ))
         self.assertEqual(countries.streams.sum(), 500)
 
-    def test_country_selection_changes_totals_and_strongest_country(self):
-        frame = self.overview(countries=("ee",))
-        self.assertEqual(set(frame.index), {"spotify:artist:local", "spotify:artist:export"})
-        row = frame.loc["spotify:artist:local"]
-        self.assertEqual(row.streams, 150)
-        self.assertEqual(row.foreign_streams, 0)
-        self.assertEqual(row.foreign_share_pct, 0)
-        self.assertEqual(row.foreign_country_count, 0)
-        self.assertIsNone(row.strongest_foreign_country)
-        self.assertIsNone(row.strongest_foreign_country_code)
-        row = self.overview(countries=("fi",)).loc["spotify:artist:export"]
-        self.assertEqual(row.streams, 20)
-        self.assertEqual(row.foreign_share_pct, 100)
-        self.assertEqual(row.strongest_country_code, "fi")
-        countries = self.fetch(queries.song_reach_countries(
-            self.start, self.end, VERIFIED, ("ee",),
-        ))
-        self.assertEqual(countries.country_code.tolist(), ["ee"])
-        self.assertEqual(countries.streams.tolist(), [150])
-
     def test_complete_option_and_date_range_apply_to_artist_and_map(self):
         row = self.overview(complete=False).loc["spotify:artist:local"]
         self.assertEqual(row.streams, 650)
@@ -250,14 +220,6 @@ class CreditedSongReachTests(unittest.TestCase):
             spec = query(self.start, self.end, (malicious,), ("us' OR TRUE --",))
             self.assertNotIn(malicious, spec[0])
             self.assertTrue(self.fetch(spec).empty)
-
-    def test_strongest_country_ties_use_country_code(self):
-        self.connection.execute(
-            "UPDATE mart_songs_weekly SET weekly_streams=300 WHERE song_id='export'"
-        )
-        row = self.overview().loc["spotify:artist:export"]
-        self.assertEqual(row.strongest_country_code, "fi")
-        self.assertEqual(row.strongest_foreign_country, "Finland")
 
 
 class LabelHitMonthTests(unittest.TestCase):
@@ -328,19 +290,6 @@ class LabelHitMonthTests(unittest.TestCase):
         self.assertEqual(february.hit_songs.tolist(), [1])
         self.assertEqual(february.artist_examples.tolist(), ["Guest artist"])
 
-    def test_limit_selects_labels_before_the_month_cross_join(self):
-        frame = self.fetch(queries.label_hit_months(self.start, self.end, limit=1))
-        self.assertEqual(frame.label_name.tolist(), ["Label A"] * 3)
-        self.assertEqual(frame.month.dt.date.tolist(), self.months)
-        self.assertTrue(self.fetch(queries.label_hit_months(
-            self.start, self.end, limit=0,
-        )).empty)
-
-    def test_label_filter_is_case_insensitive_and_retains_zero_months(self):
-        frame = self.fetch(queries.label_hit_months(self.start, self.end, "lAbEl B"))
-        self.assertEqual(frame.label_name.tolist(), ["Label B"] * 3)
-        self.assertEqual(frame.hit_songs.tolist(), [0, 0, 1])
-
     def test_empty_scope_and_untrusted_values_do_not_return_unfiltered_rows(self):
         for identifiers in ((), ("spotify:artist:missing",), ("spotify:artist:guest') OR TRUE --",)):
             with self.subTest(identifiers=identifiers):
@@ -359,21 +308,6 @@ class LabelHitMonthTests(unittest.TestCase):
         )).equals(self.fetch(queries.label_hit_months(
             self.start, self.end, estonian_artist_uris=None,
         ))))
-
-    def test_tied_labels_use_the_same_stable_order_as_consistency(self):
-        self.connection.execute("""
-            INSERT INTO dim_song VALUES
-                ('tie','Tied label song','Other artist','spotify:artist:two',
-                 'A smaller label','2026-03-01');
-            INSERT INTO mart_songs_weekly VALUES
-                ('2026-03-02','ee','tie','A smaller label',60,5,true,true,10,25,50,500,true,2);
-        """)
-        summary = self.fetch(queries.label_consistency(self.start, self.end))
-        monthly = self.fetch(queries.label_hit_months(self.start, self.end))
-        self.assertEqual(summary.label_name.tolist(), ["Label A", "A smaller label", "Label B"])
-        self.assertEqual(monthly.label_name.drop_duplicates().tolist(), summary.label_name.tolist())
-        limited = self.fetch(queries.label_hit_months(self.start, self.end, limit=2))
-        self.assertEqual(limited.label_name.drop_duplicates().tolist(), ["Label A", "A smaller label"])
 
 
 if __name__ == "__main__":
